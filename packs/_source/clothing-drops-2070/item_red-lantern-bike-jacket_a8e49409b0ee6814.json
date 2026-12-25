@@ -1,0 +1,62 @@
+{
+  "_id": "a8e49409b0ee6814",
+  "_key": "!items!a8e49409b0ee6814",
+  "name": "Red Lantern Bike Jacket",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/red-lantern-bike-jacket.svg",
+  "system": {
+    "description": {
+      "value": "<p>Red riding leather with a paper lantern across the back that glows when you brake. Real Claws find it sweet.</p>"
+    },
+    "type": "jacket",
+    "style": "gangColors",
+    "price": {
+      "market": 50
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 4500,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "jacket",
+        "iconKind": "jacket-biker",
+        "colors": {
+          "primary": "#c8102e",
+          "accent": "#111111"
+        },
+        "vibe": {
+          "rebel": 1,
+          "flashy": 1
+        },
+        "formality": 2,
+        "material": "leather",
+        "layer": 3,
+        "faction": {
+          "red_lanterns": 55,
+          "tyger_claws": 20
+        }
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "gangColors",
+        "faction": "tyger-claws"
+      }
+    }
+  }
+}

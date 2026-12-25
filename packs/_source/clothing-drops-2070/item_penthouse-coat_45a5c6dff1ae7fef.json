@@ -1,0 +1,59 @@
+{
+  "_id": "45a5c6dff1ae7fef",
+  "_key": "!items!45a5c6dff1ae7fef",
+  "name": "Overlook Penthouse Coat",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/penthouse-coat.svg",
+  "system": {
+    "description": {
+      "value": "<p>White, in a city that rains soot. That's the whole message.</p>"
+    },
+    "type": "jacket",
+    "style": "highFashion",
+    "brand": "Overlook",
+    "price": {
+      "market": 1000
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 3500,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "coat",
+        "iconKind": "coat",
+        "brand": "overlook",
+        "colors": {
+          "primary": "#f4f1ea",
+          "accent": "#0f1430"
+        },
+        "vibe": {
+          "elegant": 2,
+          "sharp": 1
+        },
+        "formality": 4,
+        "fit": "tailored",
+        "layer": 4
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "highFashion"
+      }
+    }
+  }
+}

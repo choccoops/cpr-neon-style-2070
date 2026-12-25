@@ -1,0 +1,58 @@
+{
+  "_id": "1207ffa2c947ee69",
+  "_key": "!items!1207ffa2c947ee69",
+  "name": "Gilt & Candle Halo Shades",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/halo-shades.svg",
+  "system": {
+    "description": {
+      "value": "<p>Round gold mirrors with a thin ring of light behind the rim. In a photograph you look forgiven.</p>"
+    },
+    "type": "mirrorshades",
+    "style": "urbanFlash",
+    "brand": "Gilt & Candle",
+    "price": {
+      "market": 500
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 2100,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "mirrorshades",
+        "iconKind": "glasses",
+        "brand": "gilt_and_candle",
+        "colors": {
+          "primary": "#d4a53a",
+          "accent": "#111111"
+        },
+        "vibe": {
+          "cool": 1,
+          "flashy": 1
+        },
+        "formality": 2,
+        "layer": 1
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "neoKitsch"
+      }
+    }
+  }
+}

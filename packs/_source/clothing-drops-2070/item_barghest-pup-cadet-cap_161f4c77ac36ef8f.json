@@ -1,0 +1,61 @@
+{
+  "_id": "161f4c77ac36ef8f",
+  "_key": "!items!161f4c77ac36ef8f",
+  "name": "Barghest Pup Cadet Cap",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/barghest-pup-cadet-cap.svg",
+  "system": {
+    "description": {
+      "value": "<p>An olive cap with a small dog stitched over the peak. Pups get it on the first day of drill and lose it the first time they cry.</p>"
+    },
+    "type": "hats",
+    "style": "gangColors",
+    "price": {
+      "market": 10
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 4600,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "hat",
+        "iconKind": "hat-cap",
+        "colors": {
+          "primary": "#4b5340",
+          "accent": "#111111"
+        },
+        "vibe": {
+          "sharp": 1,
+          "rugged": 1
+        },
+        "formality": 2,
+        "layer": 1,
+        "faction": {
+          "barghest_pups": 55,
+          "barghest": 20
+        }
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "gangColors",
+        "faction": "barghest"
+      }
+    }
+  }
+}

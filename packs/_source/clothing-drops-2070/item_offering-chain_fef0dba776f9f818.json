@@ -1,0 +1,59 @@
+{
+  "_id": "fef0dba776f9f818",
+  "_key": "!items!fef0dba776f9f818",
+  "name": "Gilt & Candle Offering Chain",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/offering-chain.svg",
+  "system": {
+    "description": {
+      "value": "<p>Heavy smart-metal links that warm to your skin. Tradition says you give one away before you die. Tradition doesn't say to whom, so sleep lightly.</p>"
+    },
+    "type": "jewelry",
+    "style": "urbanFlash",
+    "brand": "Gilt & Candle",
+    "price": {
+      "market": 5000
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 2000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "necklace",
+        "iconKind": "chain",
+        "brand": "gilt_and_candle",
+        "colors": {
+          "primary": "#d4a53a",
+          "accent": "#8e1b3a"
+        },
+        "vibe": {
+          "flashy": 2,
+          "elegant": 1
+        },
+        "formality": 3,
+        "material": "chrome",
+        "layer": 1
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "neoKitsch"
+      }
+    }
+  }
+}

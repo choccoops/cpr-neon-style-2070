@@ -1,0 +1,65 @@
+{
+  "_id": "fe42929e2c6f654c",
+  "_key": "!items!fe42929e2c6f654c",
+  "name": "Loudmouth Shout Hoodie",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/loudmouth-01/shout-hoodie.svg",
+  "system": {
+    "description": {
+      "value": "<p>An open mouth fills the whole back, all teeth. The hood is cut big enough to go over headphones, because the first customers complained.</p>"
+    },
+    "type": "top",
+    "style": "genericChic",
+    "brand": "Loudmouth",
+    "price": {
+      "market": 20
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "8ec744d84ce176b1",
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "loudmouth-01",
+        "scSlot": "overshirt",
+        "iconKind": "hoodie",
+        "brand": "loudmouth",
+        "colors": {
+          "primary": "#ff3fa4",
+          "accent": "#ffe14d"
+        },
+        "vibe": {
+          "flashy": 1,
+          "rebel": 1
+        },
+        "formality": 1,
+        "fit": "oversized",
+        "pattern": "graphic",
+        "material": "knit",
+        "layer": 2,
+        "faction": {
+          "g4": 40
+        }
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "kitsch",
+        "faction": "mox"
+      }
+    }
+  }
+}

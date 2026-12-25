@@ -1,0 +1,58 @@
+{
+  "_id": "9d7a8666c9410ca7",
+  "_key": "!items!9d7a8666c9410ca7",
+  "name": "Dryside Platform Scarf",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/platform-scarf.svg",
+  "system": {
+    "description": {
+      "value": "<p>Red, long and scratchy, sold from a cart at the top of the station steps on the first cold day of the year.</p>"
+    },
+    "type": "hats",
+    "style": "genericChic",
+    "brand": "Dryside",
+    "price": {
+      "market": 10
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 800,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "scarf",
+        "iconKind": "scarf",
+        "brand": "dryside",
+        "colors": {
+          "primary": "#c44536",
+          "accent": "#d9dde2"
+        },
+        "vibe": {
+          "cute": 1
+        },
+        "formality": 1,
+        "material": "knit",
+        "layer": 2
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "kitsch"
+      }
+    }
+  }
+}

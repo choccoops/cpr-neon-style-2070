@@ -1,0 +1,507 @@
+{
+  "format": "ncsoa-content-pack",
+  "version": 1,
+  "id": "free-city-basics-2070-01",
+  "name": "Free City Basics 2070",
+  "release": "1.0.0",
+  "note": "58 pieces the Free City wears to work, to church and to the next county: six house labels, and one or two honest pieces for the crews and companies that had none. A piece with somebody's mark on it doesn't make you one of them. Unofficial fan content.",
+  "custom": {
+    "brands": {
+      "dryside": {
+        "label": "Dryside",
+        "tier": "massMarket",
+        "styleAffinity": {
+          "genericChic": 8
+        },
+        "districtAffinity": {
+          "DOWNTOWN": 2,
+          "WELLSPRINGS": 3
+        },
+        "heatProfile": 2,
+        "recognition": "known",
+        "counterfeit": {
+          "exists": false,
+          "replicaTiers": []
+        },
+        "vibe": {
+          "cool": 1,
+          "rugged": 1
+        },
+        "motto": "You'll be fine.",
+        "lore": "Rain gear for a city with acid drizzle, sold in stations, by people who are also waiting for a train.",
+        "signaturePieces": [
+          "the Drizzle Shell"
+        ],
+        "homebrew": true
+      },
+      "quorum": {
+        "label": "Quorum",
+        "tier": "premium",
+        "styleAffinity": {
+          "businesswear": 10
+        },
+        "districtAffinity": {
+          "CORPORATE_PLAZA": 5,
+          "CHARTER_HILL": 4,
+          "THE_GLEN": 4
+        },
+        "heatProfile": 3,
+        "recognition": "known",
+        "counterfeit": {
+          "exists": true,
+          "replicaTiers": [
+            "premiumReplica"
+          ]
+        },
+        "vibe": {
+          "sharp": 2,
+          "elegant": 1
+        },
+        "motto": "You were asked to attend.",
+        "lore": "Suits for people who sit in the meeting and don't speak. The cut is severe and the label is inside, where only your tailor and your mugger will see it.",
+        "signaturePieces": [
+          "the Standing Collar Coat"
+        ],
+        "homebrew": true
+      },
+      "gilt_and_candle": {
+        "label": "Gilt & Candle",
+        "tier": "premium",
+        "styleAffinity": {
+          "urbanFlash": 9
+        },
+        "districtAffinity": {
+          "VISTA_DEL_REY": 5,
+          "THE_GLEN": 3,
+          "WELLSPRINGS": 3
+        },
+        "heatProfile": 4,
+        "recognition": "known",
+        "counterfeit": {
+          "exists": true,
+          "replicaTiers": [
+            "streetKnockoff"
+          ]
+        },
+        "vibe": {
+          "elegant": 2,
+          "flashy": 2
+        },
+        "motto": "Come as you're blessed.",
+        "lore": "A Heywood family workshop that used to embroider altar cloths. They still do. The jackets pay for it.",
+        "signaturePieces": [
+          "the Vigil Jacket"
+        ],
+        "homebrew": true
+      },
+      "secondhand_sun": {
+        "label": "Secondhand Sun",
+        "tier": "street",
+        "styleAffinity": {
+          "bagLadyChic": 9
+        },
+        "districtAffinity": {
+          "COASTVIEW": 5,
+          "WEST_WIND": 5
+        },
+        "heatProfile": 1,
+        "recognition": "niche",
+        "counterfeit": {
+          "exists": false,
+          "replicaTiers": []
+        },
+        "vibe": {
+          "scrappy": 2,
+          "rugged": 1
+        },
+        "motto": "The view was included.",
+        "lore": "A Pacifica co-op that cuts clothes from what the resorts left behind: sails, awnings, banners for a season that never opened.",
+        "signaturePieces": [
+          "the Sail Coat"
+        ],
+        "homebrew": true
+      },
+      "mile_marker": {
+        "label": "Mile Marker",
+        "tier": "street",
+        "styleAffinity": {
+          "nomadLeathers": 10
+        },
+        "districtAffinity": {
+          "BADLANDS": 5,
+          "LAGUNA_BEND": 3
+        },
+        "heatProfile": 1,
+        "recognition": "niche",
+        "counterfeit": {
+          "exists": false,
+          "replicaTiers": []
+        },
+        "vibe": {
+          "rugged": 3
+        },
+        "motto": "Ask how far it's come.",
+        "lore": "Not a company. A stamp, used by a few camps on work they'd sign their name to. It's traded, mended and handed down, and very rarely sold.",
+        "signaturePieces": [
+          "the Dust Coat"
+        ],
+        "homebrew": true
+      },
+      "overlook": {
+        "label": "Overlook",
+        "tier": "luxury",
+        "styleAffinity": {
+          "highFashion": 12
+        },
+        "districtAffinity": {
+          "NORTH_OAK": 5,
+          "CORPORATE_PLAZA": 4,
+          "CHARTER_HILL": 3
+        },
+        "heatProfile": 7,
+        "recognition": "iconic",
+        "counterfeit": {
+          "exists": true,
+          "replicaTiers": [
+            "streetKnockoff",
+            "premiumReplica"
+          ]
+        },
+        "vibe": {
+          "elegant": 3,
+          "cool": 1
+        },
+        "motto": "Seen from above.",
+        "lore": "Eveningwear with no price on the tag. If you turn the tag over to look, a very kind person will help you find the door.",
+        "signaturePieces": [
+          "the Skyline Gown"
+        ],
+        "homebrew": true
+      }
+    }
+  },
+  "shops": [
+    {
+      "id": "jinguji-floor",
+      "name": "Jinguji Floor",
+      "note": "Jinguji, Downtown. Staff read your outfit before you speak. Priced for people who don't ask.",
+      "priceModifier": 1.2,
+      "stock": {
+        "count": 6,
+        "manual": [],
+        "query": {
+          "sources": [
+            "cpr-neon-style-2070.clothing-drops-2070",
+            "cpr-neon-hub.fashion-2070"
+          ],
+          "types": [
+            "clothing"
+          ],
+          "styles": [],
+          "brands": [
+            "overlook",
+            "gilt_and_candle",
+            "jinguji"
+          ],
+          "slots": [],
+          "priceMin": null,
+          "priceMax": null,
+          "nameContains": ""
+        }
+      }
+    },
+    {
+      "id": "the-view-atrium",
+      "name": "The View Atrium",
+      "note": "The View, Corporate Plaza. Glass, water features, and guards dressed as concierges.",
+      "priceModifier": 1.1,
+      "stock": {
+        "count": 8,
+        "manual": [],
+        "query": {
+          "sources": [
+            "cpr-neon-style-2070.clothing-drops-2070"
+          ],
+          "types": [
+            "clothing"
+          ],
+          "styles": [],
+          "brands": [
+            "overlook",
+            "quorum"
+          ],
+          "slots": [],
+          "priceMin": null,
+          "priceMax": null,
+          "nameContains": ""
+        }
+      }
+    },
+    {
+      "id": "bulwark-concourse",
+      "name": "Bulwark Concourse",
+      "note": "Bulwark, Wellsprings. The mall your mother means when she says the mall.",
+      "priceModifier": 1,
+      "stock": {
+        "count": 12,
+        "manual": [],
+        "query": {
+          "sources": [
+            "cpr-neon-style-2070.clothing-drops-2070"
+          ],
+          "types": [
+            "clothing"
+          ],
+          "styles": [],
+          "brands": [
+            "dryside",
+            "quorum"
+          ],
+          "slots": [],
+          "priceMin": null,
+          "priceMax": null,
+          "nameContains": ""
+        }
+      }
+    },
+    {
+      "id": "roundabout-stall",
+      "name": "Roundabout Stall",
+      "note": "Kabuki Roundabout. Cash, no receipts, and the Claws have already had their cut.",
+      "priceModifier": 0.9,
+      "stock": {
+        "count": 10,
+        "manual": [],
+        "query": {
+          "sources": [
+            "cpr-neon-style-2070.clothing-drops-2070",
+            "cpr-neon-hub.fashion-2070"
+          ],
+          "types": [
+            "clothing"
+          ],
+          "styles": [
+            "genericChic"
+          ],
+          "brands": [],
+          "slots": [],
+          "priceMin": null,
+          "priceMax": 50,
+          "nameContains": ""
+        }
+      }
+    },
+    {
+      "id": "sonora-sunday",
+      "name": "Sonora Sunday",
+      "note": "Mercado Sonora, Vista del Rey, after the last service. Prices are fair, because the Valentinos check.",
+      "priceModifier": 1,
+      "stock": {
+        "count": 10,
+        "manual": [],
+        "query": {
+          "sources": [
+            "cpr-neon-style-2070.clothing-drops-2070"
+          ],
+          "types": [
+            "clothing"
+          ],
+          "styles": [],
+          "brands": [
+            "gilt_and_candle",
+            "dryside"
+          ],
+          "slots": [],
+          "priceMin": null,
+          "priceMax": null,
+          "nameContains": ""
+        }
+      }
+    },
+    {
+      "id": "eden-plaza-surplus",
+      "name": "Eden Plaza Surplus",
+      "note": "Eden Plaza, Occupied Zone. Sold by the crate, no NUSA marks. Anything with a company's name on it is stolen: take those off the rail if you don't want the players in uniform.",
+      "priceModifier": 0.8,
+      "stock": {
+        "count": 6,
+        "manual": [],
+        "query": {
+          "sources": [
+            "cpr-neon-style-2070.clothing-drops-2070",
+            "cpr-neon-hub.fashion-2070"
+          ],
+          "types": [
+            "clothing"
+          ],
+          "styles": [
+            "businesswear"
+          ],
+          "brands": [],
+          "slots": [],
+          "priceMin": null,
+          "priceMax": 500,
+          "nameContains": ""
+        }
+      }
+    },
+    {
+      "id": "the-commons-swap",
+      "name": "The Commons Swap",
+      "note": "The Commons, Rancho Coronado. Trade accepted. So are apologies.",
+      "priceModifier": 1,
+      "stock": {
+        "count": 8,
+        "manual": [],
+        "query": {
+          "sources": [
+            "cpr-neon-style-2070.clothing-drops-2070",
+            "cpr-neon-hub.fashion-2070"
+          ],
+          "types": [
+            "clothing"
+          ],
+          "styles": [
+            "bagLadyChic",
+            "genericChic"
+          ],
+          "brands": [],
+          "slots": [],
+          "priceMin": null,
+          "priceMax": 50,
+          "nameContains": ""
+        }
+      }
+    },
+    {
+      "id": "camp-tailgate",
+      "name": "Camp Tailgate",
+      "note": "Aldecaldo Camp, off the back of a truck. Only for Nomads, or friends somebody will answer for. Free, or a fair swap.",
+      "priceModifier": 1,
+      "stock": {
+        "count": 6,
+        "manual": [],
+        "query": {
+          "sources": [
+            "cpr-neon-style-2070.clothing-drops-2070"
+          ],
+          "types": [
+            "clothing"
+          ],
+          "styles": [],
+          "brands": [
+            "mile_marker"
+          ],
+          "slots": [],
+          "priceMin": null,
+          "priceMax": null,
+          "nameContains": ""
+        }
+      }
+    }
+  ],
+  "trends": [
+    {
+      "id": "rain-season",
+      "name": "Rain Season",
+      "note": "Three weeks of drizzle. Everyone wants a hood and nobody wants silk.",
+      "active": false,
+      "styles": {
+        "genericChic": 1.1,
+        "highFashion": 0.95
+      }
+    },
+    {
+      "id": "accord-anniversary",
+      "name": "Accord Anniversary",
+      "note": "Uniform cuts sell. Colors stay in the wardrobe while the cameras are out.",
+      "active": false,
+      "styles": {
+        "businesswear": 1.1,
+        "gangColors": 0.9
+      }
+    }
+  ],
+  "uniforms": [
+    {
+      "id": "trauma-team-ground",
+      "name": "Trauma Team ground crew",
+      "note": "Three pieces, at least one of them really theirs. The marked piece does the work; a suit in the right color doesn't.",
+      "group": {
+        "type": "faction",
+        "key": "trauma_team"
+      },
+      "hard": {
+        "items": []
+      },
+      "soft": {
+        "styles": {},
+        "chrome": [],
+        "factionGear": [
+          "trauma_team"
+        ],
+        "minPieces": 3
+      }
+    },
+    {
+      "id": "danger-gal-field",
+      "name": "Danger Gal field kit",
+      "note": "Three pieces, at least one of them really theirs. The marked piece does the work; a suit in the right color doesn't.",
+      "group": {
+        "type": "faction",
+        "key": "danger_gal"
+      },
+      "hard": {
+        "items": []
+      },
+      "soft": {
+        "styles": {},
+        "chrome": [],
+        "factionGear": [
+          "danger_gal"
+        ],
+        "minPieces": 3
+      }
+    },
+    {
+      "id": "barghest-field",
+      "name": "Barghest field dress",
+      "note": "Three pieces, at least one of them really theirs. The marked piece does the work; a suit in the right color doesn't.",
+      "group": {
+        "type": "faction",
+        "key": "barghest"
+      },
+      "hard": {
+        "items": []
+      },
+      "soft": {
+        "styles": {},
+        "chrome": [],
+        "factionGear": [
+          "barghest"
+        ],
+        "minPieces": 3
+      }
+    },
+    {
+      "id": "ncpd-duty",
+      "name": "NCPD duty uniform",
+      "note": "Three pieces, at least one of them really theirs. The marked piece does the work; a suit in the right color doesn't.",
+      "group": {
+        "type": "faction",
+        "key": "ncpd"
+      },
+      "hard": {
+        "items": []
+      },
+      "soft": {
+        "styles": {},
+        "chrome": [],
+        "factionGear": [
+          "ncpd"
+        ],
+        "minPieces": 3
+      }
+    }
+  ]
+}

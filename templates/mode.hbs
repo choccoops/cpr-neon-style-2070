@@ -1,0 +1,31 @@
+<section class="ns-mode">
+  {{#unless ready}}
+    <p class="ns-warn">{{localize "NEONSTYLE.Mode.NoSoa"}}</p>
+  {{else}}
+    <p class="ns-state {{#if on}}ns-on{{/if}}">
+      <i class="fa-solid {{#if on}}fa-toggle-on{{else}}fa-toggle-off{{/if}}" aria-hidden="true"></i>
+      {{#if on}}{{localize "NEONSTYLE.Mode.IsOn"}}{{else}}{{localize "NEONSTYLE.Mode.IsOff"}}{{/if}}
+    </p>
+    {{#if on}}
+      <ul>
+        <li>{{placedText}}</li>
+        <li>{{hiddenText}}</li>
+        <li>{{localize "NEONSTYLE.Mode.Since"}} {{since}}</li>
+      </ul>
+      {{#if stale}}<p class="ns-warn">{{localize "NEONSTYLE.Mode.Stale"}}</p>{{/if}}
+    {{else}}
+      <p>{{localize "NEONSTYLE.Mode.WhatItDoes"}}</p>
+      {{#if carriedText}}<p>{{carriedText}}</p>{{/if}}
+    {{/if}}
+    <p class="hint">{{localize "NEONSTYLE.Mode.Options"}}</p>
+    <footer class="form-footer">
+      {{#if on}}
+        <button type="button" data-action="disable"><i class="fa-solid fa-clock-rotate-left" aria-hidden="true"></i> {{localize "NEONSTYLE.Mode.TurnOff"}}</button>
+        <button type="button" data-action="enable"><i class="fa-solid fa-rotate" aria-hidden="true"></i> {{localize "NEONSTYLE.Mode.Update"}}</button>
+        <button type="button" data-action="restore" data-tooltip="NEONSTYLE.Mode.RestoreHint"><i class="fa-solid fa-box-archive" aria-hidden="true"></i> {{localize "NEONSTYLE.Mode.Restore"}}</button>
+      {{else}}
+        <button type="button" data-action="enable"><i class="fa-solid fa-city" aria-hidden="true"></i> {{localize "NEONSTYLE.Mode.TurnOn"}}</button>
+      {{/if}}
+    </footer>
+  {{/unless}}
+</section>

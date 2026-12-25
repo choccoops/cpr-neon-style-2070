@@ -1,0 +1,59 @@
+{
+  "_id": "03ba9dc172694e5c",
+  "_key": "!items!03ba9dc172694e5c",
+  "name": "Secondhand Sun Patched Trousers",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/patched-trousers.svg",
+  "system": {
+    "description": {
+      "value": "<p>Awning canvas at the knees, deckchair stripe at the seat. There may be some trousers under there.</p>"
+    },
+    "type": "bottoms",
+    "style": "bagLadyChic",
+    "brand": "Secondhand Sun",
+    "price": {
+      "market": 0
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 2500,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "pants",
+        "iconKind": "pants-cargo",
+        "brand": "secondhand_sun",
+        "colors": {
+          "primary": "#4f7d7a",
+          "accent": "#6b5b45"
+        },
+        "vibe": {
+          "scrappy": 1
+        },
+        "formality": 1,
+        "fit": "loose",
+        "condition": "worn",
+        "layer": 1
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "entropism"
+      }
+    }
+  }
+}

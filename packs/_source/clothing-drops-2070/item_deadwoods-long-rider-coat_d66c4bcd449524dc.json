@@ -1,0 +1,61 @@
+{
+  "_id": "d66c4bcd449524dc",
+  "_key": "!items!d66c4bcd449524dc",
+  "name": "DeadWoods Long Rider Coat",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/deadwoods-long-rider-coat.svg",
+  "system": {
+    "description": {
+      "value": "<p>Brown oilcloth to the ankle, red lining, slit for a horse the gang doesn't have. It swings beautifully when you turn round slowly, so they do that a lot.</p>"
+    },
+    "type": "jacket",
+    "style": "gangColors",
+    "price": {
+      "market": 50
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 3800,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "coat",
+        "iconKind": "coat-duster",
+        "colors": {
+          "primary": "#6b4a2f",
+          "accent": "#b22234"
+        },
+        "vibe": {
+          "rugged": 1,
+          "menacing": 1
+        },
+        "formality": 2,
+        "layer": 4,
+        "faction": {
+          "deadwoods": 40,
+          "sixth_street": 20
+        }
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "gangColors",
+        "faction": "sixth-street"
+      }
+    }
+  }
+}

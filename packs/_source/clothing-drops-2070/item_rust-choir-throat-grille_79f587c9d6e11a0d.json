@@ -1,0 +1,62 @@
+{
+  "_id": "79f587c9d6e11a0d",
+  "_key": "!items!79f587c9d6e11a0d",
+  "name": "Rust Choir Throat Grille",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/rust-choir-throat-grille.svg",
+  "system": {
+    "description": {
+      "value": "<p>A salvaged speaker grille on a collar, sealed with rust and varnish. This one is only a grille: it hums if you do. The Choir's own are wired in.</p>"
+    },
+    "type": "jewelry",
+    "style": "gangColors",
+    "price": {
+      "market": 50
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 4400,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "choker",
+        "iconKind": "choker",
+        "colors": {
+          "primary": "#8a4b2a",
+          "accent": "#8c8c8c"
+        },
+        "vibe": {
+          "eerie": 2,
+          "menacing": 1
+        },
+        "formality": 2,
+        "condition": "worn",
+        "layer": 1,
+        "faction": {
+          "rust_choir": 55,
+          "maelstrom": 20
+        }
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "gangColors",
+        "faction": "maelstrom"
+      }
+    }
+  }
+}

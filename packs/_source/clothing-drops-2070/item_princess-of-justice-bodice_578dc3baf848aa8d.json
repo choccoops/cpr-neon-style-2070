@@ -1,0 +1,60 @@
+{
+  "_id": "578dc3baf848aa8d",
+  "_key": "!items!578dc3baf848aa8d",
+  "name": "Princess of Justice Bodice",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/princess-of-justice-bodice.svg",
+  "system": {
+    "description": {
+      "value": "<p>Pink satin, gold braid, and boning you could hang a car door on. The tiara is sold separately. The attitude isn't sold at all.</p>"
+    },
+    "type": "top",
+    "style": "gangColors",
+    "price": {
+      "market": 70
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 4000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "bodysuit",
+        "iconKind": "top-corset",
+        "colors": {
+          "primary": "#ff8ad8",
+          "accent": "#ffd700"
+        },
+        "vibe": {
+          "cute": 2,
+          "flashy": 1
+        },
+        "formality": 2,
+        "layer": 1,
+        "faction": {
+          "princesses_of_justice": 55
+        }
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "gangColors",
+        "faction": "valentinos"
+      }
+    }
+  }
+}

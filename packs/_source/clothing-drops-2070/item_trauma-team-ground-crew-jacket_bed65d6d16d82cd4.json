@@ -1,0 +1,59 @@
+{
+  "_id": "bed65d6d16d82cd4",
+  "_key": "!items!bed65d6d16d82cd4",
+  "name": "Trauma Team Ground Crew Jacket",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/trauma-team-ground-crew-jacket.svg",
+  "system": {
+    "description": {
+      "value": "<p>White with green flashing, for the people who fuel the AV and never fly in it. Not armor: a jacket. People will still get out of your way, and then ask you to save someone.</p>"
+    },
+    "type": "jacket",
+    "style": "businesswear",
+    "price": {
+      "market": 500
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 5100,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "jacket",
+        "iconKind": "jacket-military",
+        "colors": {
+          "primary": "#e8eaed",
+          "accent": "#2fae66"
+        },
+        "vibe": {
+          "sharp": 1,
+          "rugged": 1
+        },
+        "formality": 2,
+        "layer": 3,
+        "faction": {
+          "trauma_team": 55
+        }
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "neoMilitarism"
+      }
+    }
+  }
+}

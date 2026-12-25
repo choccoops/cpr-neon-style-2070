@@ -1,0 +1,57 @@
+{
+  "_id": "00603b4808f1d7be",
+  "_key": "!items!00603b4808f1d7be",
+  "name": "Gilt & Candle Sunday Shirt",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/sunday-shirt.svg",
+  "system": {
+    "description": {
+      "value": "<p>Cream, pearl buttons, a stitched border at the collar. Good for church, court and meeting her father.</p>"
+    },
+    "type": "top",
+    "style": "urbanFlash",
+    "brand": "Gilt & Candle",
+    "price": {
+      "market": 50
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 1800,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "shirt",
+        "iconKind": "shirt",
+        "brand": "gilt_and_candle",
+        "colors": {
+          "primary": "#f1e3c6",
+          "accent": "#8e1b3a"
+        },
+        "vibe": {
+          "elegant": 1
+        },
+        "formality": 3,
+        "layer": 1
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "neoKitsch"
+      }
+    }
+  }
+}

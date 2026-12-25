@@ -1,0 +1,59 @@
+{
+  "_id": "5e949d6fad008e35",
+  "_key": "!items!5e949d6fad008e35",
+  "name": "Dryside Commuter Poncho",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/commuter-poncho.svg",
+  "system": {
+    "description": {
+      "value": "<p>One size, meaning too big. It covers you, your bag and most of the person beside you on the platform.</p>"
+    },
+    "type": "jacket",
+    "style": "genericChic",
+    "brand": "Dryside",
+    "price": {
+      "market": 50
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "cloak",
+        "iconKind": "cloak-poncho",
+        "brand": "dryside",
+        "colors": {
+          "primary": "#7fd1c7",
+          "accent": "#2b2f36"
+        },
+        "vibe": {
+          "scrappy": 1
+        },
+        "formality": 1,
+        "fit": "oversized",
+        "material": "ripstop",
+        "layer": 4
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "kitsch"
+      }
+    }
+  }
+}

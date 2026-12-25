@@ -1,0 +1,45 @@
+{
+  "NEONSTYLE": {
+    "Settings": {
+      "Mode": {
+        "Name": "2070 mode",
+        "Label": "Open 2070 mode",
+        "Hint": "Sets Style Over All's 2045 gangs, districts and venues aside and puts the Free City in their place. One click puts 2045 back."
+      },
+      "KeepGenericVenues": {
+        "Name": "Keep generic venues in 2070 mode",
+        "Hint": "Leaves Style Over All's venues that belong to no year (dive bar, ripperdoc, capsule hotel) in the venue list. If 2070 mode is already on, press Update there after changing this."
+      },
+      "Keep2045Brands": {
+        "Name": "Keep 2045 labels in 2070 mode",
+        "Hint": "Leaves Style Over All's own 2045 fashion labels recognizable. Kiroshi, Militech and Arasaka always stay. If 2070 mode is already on, press Update there after changing this."
+      }
+    },
+    "Mode": {
+      "Title": "2070 Mode",
+      "IsOn": "It's 2070.",
+      "IsOff": "It's still 2045.",
+      "WhatItDoes": "Turning this on hides Style Over All's 2045 gangs, districts and venues, sets the Streets of 2045 pack aside if you imported it, takes the 2045 lines out of the street feed, and brings in the Free City and both clothing drops. Anything you made yourself stays.",
+      "Options": "Generic venues and 2045 labels can be kept: see this module's settings.",
+      "TurnOn": "Go to 2070",
+      "TurnOff": "Back to 2045",
+      "Update": "Update",
+      "Since": "Last changed:",
+      "Restore": "Restore backup",
+      "RestoreHint": "If something looks wrong: put back exactly what was there before 2070 mode, dropping every change made since.",
+      "RestoreConfirm": "This puts Style Over All's factions, districts, venues, brands, shops, trends, uniforms and street feed back exactly as they were before 2070 mode. Any change made to them since then is lost. Restore the backup?",
+      "Stale": "This module has been updated since you turned 2070 mode on. Press Update to bring the new version in. Your own changes stay.",
+      "HiddenCount": "{count} built-in 2045 entries hidden",
+      "PlacedCount": "{factions} factions, {districts} districts, {venues} venues and {brands} brands from 2070",
+      "Carried": "Your changes to {count} 2070 entries are saved and come back with it.",
+      "Kept": "You had already made or changed these yourself, so they were left alone ({count}): {list}",
+      "DoneOn": "Welcome to the Free City. Style Over All is in 2070.",
+      "DoneOff": "Style Over All is back in 2045.",
+      "GMOnly": "Only the GM can change 2070 mode.",
+      "NoSoa": "Night City: Style Over All isn't active, so there's nothing to change.",
+      "NoPack": "Couldn't read {file}. Reinstall Neon Style 2070 and try again. Nothing was changed.",
+      "NoBuiltIns": "This version of Style Over All keeps its lists somewhere new ({missing}), so 2045 can't be hidden safely. Nothing was changed.",
+      "Offer": "Neon Style 2070 is ready, and Style Over All is still set in 2045. Turn on 2070 mode in this module's settings."
+    }
+  }
+}

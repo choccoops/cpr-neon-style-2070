@@ -1,0 +1,413 @@
+{
+  "format": "ncsoa-drop",
+  "version": 1,
+  "id": "loudmouth-01",
+  "name": "Loudmouth: Rooftop Season",
+  "release": "1.0.0",
+  "note": "Kabuki rooftop streetwear that started as knock-offs and got better than the originals. The shop is on a different roof every week. Unofficial fan content.",
+  "brands": {
+    "loudmouth": {
+      "label": "Loudmouth",
+      "tier": "street",
+      "styleAffinity": {
+        "genericChic": 8,
+        "urbanFlash": 5
+      },
+      "districtAffinity": {
+        "KABUKI": 5,
+        "LITTLE_CHINA": 3
+      },
+      "heatProfile": 4,
+      "recognition": "known",
+      "counterfeit": {
+        "exists": true,
+        "replicaTiers": [
+          "streetKnockoff"
+        ]
+      },
+      "vibe": {
+        "flashy": 2,
+        "cute": 1,
+        "rebel": 2
+      },
+      "motto": "Say it louder.",
+      "lore": "It began as fake Tokyo streetwear, run up on a stolen loom by friends of the G4. Then the fakes got good. Now somebody is faking Loudmouth, and Loudmouth is flattered, then furious.",
+      "signaturePieces": [
+        "the Echo Jacket",
+        "the First Run shell"
+      ],
+      "homebrew": true
+    }
+  },
+  "shops": [
+    {
+      "id": "loudmouth-roof",
+      "name": "Loudmouth, This Week's Roof",
+      "note": "A tarp, a rail, a speaker and somebody watching the stairs. Finding it is a job in itself. The First Run shell is only here if you put it here: add it by hand. The Big Sister Patch is never for sale.",
+      "priceModifier": 1,
+      "stock": {
+        "count": 6,
+        "manual": [],
+        "query": {
+          "sources": [
+            "cpr-neon-style-2070.clothing-drops-2070"
+          ],
+          "types": [
+            "clothing"
+          ],
+          "styles": [],
+          "brands": [
+            "loudmouth"
+          ],
+          "slots": [
+            "jacket",
+            "overshirt",
+            "shirt",
+            "pants",
+            "shoes",
+            "hat",
+            "glasses"
+          ],
+          "priceMin": null,
+          "priceMax": null,
+          "nameContains": ""
+        }
+      }
+    }
+  ],
+  "trends": [],
+  "uniforms": [],
+  "table2070": {
+    "name": "What's left on the rack",
+    "formula": "1d10",
+    "description": "Loudmouth, after the crowd has been through it.",
+    "results": [
+      {
+        "range": [
+          1,
+          2
+        ],
+        "key": "static-tee",
+        "note": "In your size."
+      },
+      {
+        "range": [
+          3,
+          3
+        ],
+        "key": "shout-hoodie"
+      },
+      {
+        "range": [
+          4,
+          4
+        ],
+        "key": "drop-crotch-cargos",
+        "note": "One pocket is already painted."
+      },
+      {
+        "range": [
+          5,
+          5
+        ],
+        "key": "jump-platforms"
+      },
+      {
+        "range": [
+          6,
+          6
+        ],
+        "key": "cans"
+      },
+      {
+        "range": [
+          7,
+          7
+        ],
+        "key": "second-face-visor"
+      },
+      {
+        "range": [
+          8,
+          8
+        ],
+        "key": "echo-jacket",
+        "note": "Somebody else is reaching for it."
+      },
+      {
+        "range": [
+          9,
+          9
+        ],
+        "key": "rooftop-shell",
+        "note": "Numbered. The asking price doubles."
+      },
+      {
+        "range": [
+          10,
+          10
+        ],
+        "text": "Nothing. The Kimen-Gumi are on the stairs."
+      }
+    ]
+  },
+  "items": [
+    {
+      "key": "echo-jacket",
+      "name": "Loudmouth Echo Jacket",
+      "slot": "jacket",
+      "icon": "jacket-techwear",
+      "style": "urbanFlash",
+      "style2070": "neoKitsch",
+      "price": 500,
+      "colors": {
+        "primary": "#ff3fa4",
+        "accent": "#00e5d0"
+      },
+      "vibe": {
+        "flashy": 2,
+        "cool": 1
+      },
+      "formality": 2,
+      "layer": 3,
+      "fit": "oversized",
+      "pattern": "glitch",
+      "material": "smart",
+      "hubFaction": "mox",
+      "styleData": {
+        "faction": {
+          "g4": 40,
+          "the_mox": 20
+        }
+      },
+      "description": "<p>Volume bars run down both sleeves and jump with the noise of the street. Stand by a speaker and you light the wall. Stand very still in an alley and they show your breathing.</p>",
+      "brand": "loudmouth"
+    },
+    {
+      "key": "shout-hoodie",
+      "name": "Loudmouth Shout Hoodie",
+      "slot": "overshirt",
+      "icon": "hoodie",
+      "style": "genericChic",
+      "style2070": "kitsch",
+      "price": 20,
+      "colors": {
+        "primary": "#ff3fa4",
+        "accent": "#ffe14d"
+      },
+      "vibe": {
+        "flashy": 1,
+        "rebel": 1
+      },
+      "formality": 1,
+      "layer": 2,
+      "fit": "oversized",
+      "material": "knit",
+      "pattern": "graphic",
+      "hubFaction": "mox",
+      "styleData": {
+        "faction": {
+          "g4": 40
+        }
+      },
+      "description": "<p>An open mouth fills the whole back, all teeth. The hood is cut big enough to go over headphones, because the first customers complained.</p>",
+      "brand": "loudmouth"
+    },
+    {
+      "key": "static-tee",
+      "name": "Loudmouth Static Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "genericChic",
+      "style2070": "kitsch",
+      "price": 20,
+      "colors": {
+        "primary": "#ffe14d",
+        "accent": "#111111"
+      },
+      "vibe": {
+        "flashy": 1,
+        "cute": 1
+      },
+      "formality": 1,
+      "layer": 1,
+      "fit": "loose",
+      "pattern": "holo",
+      "hubFaction": "mox",
+      "styleData": {
+        "faction": {
+          "g4": 20
+        }
+      },
+      "description": "<p>The print is a blur until you move. Then it's a cartoon mouth, mid-swear. Teachers hate it, which is most of the marketing.</p>",
+      "brand": "loudmouth"
+    },
+    {
+      "key": "drop-crotch-cargos",
+      "name": "Loudmouth Drop-Crotch Cargos",
+      "slot": "pants",
+      "icon": "pants-baggy",
+      "style": "genericChic",
+      "style2070": "kitsch",
+      "price": 50,
+      "colors": {
+        "primary": "#111111",
+        "accent": "#00e5d0"
+      },
+      "vibe": {
+        "rebel": 1,
+        "cool": 1
+      },
+      "formality": 1,
+      "layer": 1,
+      "fit": "loose",
+      "material": "ripstop",
+      "hubFaction": "mox",
+      "styleData": {
+        "faction": {
+          "g4": 20
+        }
+      },
+      "description": "<p>Six pockets, each cut to hold a spray can without rattling. They also hold magazines, which nobody designed and everybody noticed.</p>",
+      "brand": "loudmouth"
+    },
+    {
+      "key": "jump-platforms",
+      "name": "Loudmouth Jump Platforms",
+      "slot": "shoes",
+      "icon": "shoes-platform",
+      "style": "genericChic",
+      "style2070": "kitsch",
+      "price": 20,
+      "colors": {
+        "primary": "#ffffff",
+        "accent": "#ff3fa4"
+      },
+      "vibe": {
+        "cute": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "layer": 1,
+      "hubFaction": "mox",
+      "styleData": {
+        "faction": {
+          "g4": 20
+        }
+      },
+      "description": "<p>A foam sole four fingers thick, and wide enough to bolt over a Skate Foot cover. They don't make you jump further. They make it look better when you miss.</p>",
+      "brand": "loudmouth"
+    },
+    {
+      "key": "cans",
+      "name": "Loudmouth Cans",
+      "slot": "hat",
+      "icon": "headphones",
+      "style": "genericChic",
+      "style2070": "kitsch",
+      "price": 10,
+      "colors": {
+        "primary": "#00e5d0",
+        "accent": "#ff3fa4"
+      },
+      "vibe": {
+        "cute": 1,
+        "cool": 1
+      },
+      "formality": 1,
+      "layer": 1,
+      "hubFaction": "mox",
+      "styleData": {
+        "faction": {
+          "g4": 40
+        }
+      },
+      "description": "<p>Headphones with nothing in them but a light ring. Your music is in your head anyway. These are so other people know.</p>",
+      "brand": "loudmouth"
+    },
+    {
+      "key": "second-face-visor",
+      "name": "Loudmouth Second Face Visor",
+      "slot": "glasses",
+      "icon": "glasses-visor",
+      "style": "genericChic",
+      "style2070": "kitsch",
+      "price": 20,
+      "colors": {
+        "primary": "#00e5d0",
+        "accent": "#ffe14d"
+      },
+      "vibe": {
+        "cute": 1,
+        "eerie": 1
+      },
+      "formality": 1,
+      "layer": 1,
+      "pattern": "holo",
+      "hubFaction": "mox",
+      "styleData": {
+        "faction": {
+          "g4": 20
+        }
+      },
+      "description": "<p>Big cartoon eyes play over yours and blink when they feel like it. It hides your eyes. It doesn't hide your face, whatever the seller tells you.</p>",
+      "brand": "loudmouth"
+    },
+    {
+      "key": "big-sister-patch",
+      "name": "Loudmouth Big Sister Patch",
+      "slot": "patch",
+      "icon": "patch",
+      "style": "gangColors",
+      "style2070": "gangColors",
+      "price": 10,
+      "cprType": "hats",
+      "colors": {
+        "primary": "#ff3fa4",
+        "accent": "#111111"
+      },
+      "vibe": {
+        "rebel": 1
+      },
+      "formality": 2,
+      "layer": 1,
+      "hubFaction": "mox",
+      "styleData": {
+        "faction": {
+          "the_mox": 55
+        }
+      },
+      "description": "<p>Lizzie, winking, with a Loudmouth grin. The Mox hand these over; they never go on the rail. Wear one you didn't earn and somebody will ask who gave it to you, and wait for the answer.</p>",
+      "brand": "loudmouth"
+    },
+    {
+      "key": "rooftop-shell",
+      "name": "Loudmouth Rooftop Shell, First Run",
+      "slot": "coat",
+      "icon": "coat-raincoat",
+      "style": "urbanFlash",
+      "style2070": "neoKitsch",
+      "price": 500,
+      "colors": {
+        "primary": "#ff3fa4",
+        "accent": "#ffe14d"
+      },
+      "vibe": {
+        "flashy": 2,
+        "cool": 2
+      },
+      "formality": 2,
+      "layer": 4,
+      "fit": "oversized",
+      "material": "ripstop",
+      "hubFaction": "mox",
+      "styleData": {
+        "faction": {
+          "g4": 40
+        }
+      },
+      "description": "<p>Forty made, numbered inside the collar. The lining is a map of every roof the shop has used, including the ones that have since been demolished.</p>",
+      "brand": "loudmouth"
+    }
+  ]
+}

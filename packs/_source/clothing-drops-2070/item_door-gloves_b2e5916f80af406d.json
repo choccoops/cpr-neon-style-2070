@@ -1,0 +1,59 @@
+{
+  "_id": "b2e5916f80af406d",
+  "_key": "!items!b2e5916f80af406d",
+  "name": "Quorum Door Gloves",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/door-gloves.svg",
+  "system": {
+    "description": {
+      "value": "<p>Thin black gloves for people who open doors for a living, and for people who go through them uninvited.</p>"
+    },
+    "type": "hats",
+    "style": "businesswear",
+    "brand": "Quorum",
+    "price": {
+      "market": 500
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 1500,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "gloves",
+        "iconKind": "gloves",
+        "brand": "quorum",
+        "colors": {
+          "primary": "#0d0f13",
+          "accent": "#0d0f13"
+        },
+        "vibe": {
+          "sharp": 1,
+          "menacing": 1
+        },
+        "formality": 3,
+        "material": "leather",
+        "layer": 1
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "neoMilitarism"
+      }
+    }
+  }
+}

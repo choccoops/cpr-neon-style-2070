@@ -1,0 +1,337 @@
+{
+  "_id": "YtJNRTdvVsDsPn0X",
+  "_key": "!journal!YtJNRTdvVsDsPn0X",
+  "name": "Style Over All in 2070",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "_id": "fDk01BjVqOK7RYrS",
+      "_key": "!journal.pages!YtJNRTdvVsDsPn0X.fDk01BjVqOK7RYrS",
+      "name": "THREE SECONDS",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<h3><strong>SUPPLEMENT 01 // 装い</strong></h3><h3>THE STREET READS YOU BEFORE YOU TALK</h3><p>WORDS BY // DOC MAGS Editor, medicine &amp; chrome • FURY Editor, Solo of Fortune 2070 • SABLE • STOP SIGN NCPD MaxTac, Purge veteran</p><p><em>HOUSE RULE • FOR CORE RULES CH.05, CH.06 AND CH.14, ITEM COMPENDIUM CH.03</em></p><p>You've got about three seconds. That's how long a doorman, a Claw or a bored cop looks at you before they decide what you are. They don't see your sheet. They see a jacket.</p><p>The Item Compendium tells you what clothes cost. This chapter tells you what they do. It's short, because clothes do four things: they fit a place or they don't, they claim a side, they get you through a door, and they help you be somebody else. Everything here works at a table with pencils. If your GM runs Foundry with Night City: Style Over All, the module does the adding up, using the same rules.</p><p>This is optional. If nobody at your table cares about trousers, skip it, and wear trousers.</p><blockquote><p>// STOP SIGN: Bro wore a Lizzie patch to Ho-Oh. For the <em>patch</em>, bro.</p></blockquote><h2>THE SHORT VERSION</h2><ul><li><strong>Do I fit?</strong> Add up the district's number for every piece you're wearing. +4 or better, you fit: +1 to the talking Skills there. −4 or worse, you stand out.</li><li><strong>Whose side am I on?</strong> Two pieces in a faction's colors plus one real sign, and people read you as theirs. Including the people who hate them.</li><li><strong>Can I get in?</strong> Every door has a dress code. Break a rule and you're out. Come close and you talk your way in with COOL + <strong>Wardrobe &amp; Style</strong>.</li><li><strong>Can I be someone else?</strong> COOL + <strong>Acting</strong>. The costume helps against people looking at the clothes. It doesn't help against people looking at you.</li></ul>",
+        "format": 1,
+        "markdown": null
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "src": null,
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "system": {}
+    },
+    {
+      "_id": "C73UpVWuHQLwsQ3f",
+      "_key": "!journal.pages!YtJNRTdvVsDsPn0X.C73UpVWuHQLwsQ3f",
+      "name": "FIVE THINGS THEY SEE",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p><em>HOUSE RULE • CORE P.193</em></p><h3><strong>WORDS BY // STOP SIGN</strong></h3><p>I've stood on a lot of corners looking at a lot of people. You think cops look at faces? Bro. Faces are the <em>last</em> thing. Here's the list, in order.</p><ol><li><strong>What you look like.</strong> Street, suit, nomad, trouble. One word. That's the word that goes out on the radio.</li><li><strong>Whether you fit.</strong> A guy in a Quorum coat in Corporate Plaza is furniture. Same guy in Vista del Rey is lunch.</li><li><strong>Whether you're worth noticing.</strong> Glowing jacket, gold, blood, a hat with lights in it. That's how I find you again.</li><li><strong>How dangerous you look.</strong> Not how dangerous you are. I look at hands, then coats, then chrome.</li><li><strong>Whether I can see your face.</strong> If I can't, now I'm interested.</li></ol><h3>FINDING YOU IN A CROWD</h3><table><thead><tr><th>How you're dressed</th><th>INT + Perception DV to pick you out</th></tr></thead><tbody><tr><td>Nothing to remember: plain, clean, forgettable</td><td>DV17</td></tr><tr><td>A few details somebody could describe</td><td>DV15</td></tr><tr><td>Loud, expensive or in colors</td><td>DV13</td></tr><tr><td>A walking billboard: light-up, blood, a crowd's worth of gold</td><td>DV9</td></tr></tbody></table><p>This is for someone scanning a crowd or a camera feed for you when you aren't sneaking. If you are, use the Awareness Ladder (Core Rules, Chapter 06) and leave this alone.</p><p><strong>Looking like trouble.</strong> If you're openly carrying heavy weapons, wearing obvious armor, or showing combat chrome, and at least two of those are true, you get +1 to Facedowns (Core Rules, Chapter 14). You also get searched first. It's a package deal.</p><p><strong>Being recognized.</strong> Reputation works as written: they roll under it on 1d10 when they meet you. At Reputation 7 or more they know you on sight, unless your face is covered.</p><blockquote><p>// STOP SIGN: Mask up and they don't know you. Mask up in a bank and they don't know you <em>and</em> they shoot you. Context, bro.</p></blockquote>",
+        "format": 1,
+        "markdown": null
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "src": null,
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "system": {}
+    },
+    {
+      "_id": "e3K4HulyTvnZ5OTz",
+      "_key": "!journal.pages!YtJNRTdvVsDsPn0X.e3K4HulyTvnZ5OTz",
+      "name": "THE SEVEN LOOKS",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p><em>ITEM COMPENDIUM P.87 • HOUSE RULE</em></p><h3><strong>WORDS BY // DOC MAGS</strong></h3><p>You know the list: Entropism, Nomad Leathers, Kitsch, Neo-Militarism, Neo-Kitsch, High Fashion and Gang Colors. The Item Compendium (Chapter 03) has what each looks like and what it costs. Those prices haven't moved. What the table doesn't tell you is what to pay for a scarf.</p><p><strong>Accessories cost what a hat costs.</strong> Gloves, scarves, ties, belts, patches, badges, masks and anything else that isn't on the table: use the Hats price of the style.</p><p><strong>One-piece costs what it replaces.</strong> A dress, a robe, a kimono, a bodysuit: the style's Top price plus its Bottoms price. It also counts as both for a full outfit.</p><p><strong>A coat is a jacket.</strong> So is a vest worn over a shirt, a cloak or a poncho.</p><h3>ACCESSORIES AND ONE-PIECE</h3><table><thead><tr><th>Style</th><th>Accessory</th><th>One-piece</th><th>Full outfit (top, bottom, footwear, jewelry)</th></tr></thead><tbody><tr><td>Entropism</td><td>Free</td><td>Free</td><td>Free</td></tr><tr><td>Nomad Leathers</td><td>Free</td><td>Free</td><td>Free, and only for Nomads</td></tr><tr><td>Kitsch</td><td>10eb</td><td>70eb</td><td>140eb</td></tr><tr><td>Gang Colors</td><td>10eb</td><td>70eb</td><td>140eb</td></tr><tr><td>Neo-Militarism</td><td>500eb</td><td>550eb</td><td>6,050eb</td></tr><tr><td>Neo-Kitsch</td><td>500eb</td><td>550eb</td><td>6,050eb</td></tr><tr><td>High Fashion</td><td>5,000eb</td><td>1,500eb</td><td>56,500eb</td></tr></tbody></table><p>Read that last column again before you spend your 800eb. Two looks fit inside it with everything on. The dear ones fit if you leave the jewelry for later.</p><h3>DRESSED ON 800EB</h3><table><thead><tr><th>Who you want to be</th><th>What you buy</th><th>Cost</th></tr></thead><tbody><tr><td>A local, anywhere in Watson</td><td>Two full Kitsch outfits, a jacket, two hats, and change for three Light Tattoos</td><td>650eb</td></tr><tr><td>Somebody's assistant</td><td>Quorum shirt and trousers, Kitsch shoes under the desk, a Kitsch raincoat</td><td>620eb</td></tr><tr><td>Going out in Heywood</td><td>Neo-Kitsch shirt and shoes, Kitsch trousers and jacket, shades off a cart</td><td>670eb</td></tr><tr><td>Prospect</td><td>Gang Colors, head to foot, with a jacket. Ask first</td><td>190eb</td></tr><tr><td>Off the road, or off the grid</td><td>Nomad Leathers or Entropism. Put the 800eb into Fashionware instead</td><td>Free</td></tr></tbody></table><blockquote><p>// DOC MAGS: Three Light Tattoos is 300eb, no Humanity, and +2 to Wardrobe &amp; Style for the rest of your life. Cheapest personality on the market.</p></blockquote><p><strong>Fakes, armor and light.</strong> A garment reads as the style it looks like, not the one it is. A Zhukova Dirk is Kitsch. Torrell and Chiang is Neo-Militarism. Masetto Holo-Wear is whatever you paid for last, right up until somebody sets off an EMP.</p>",
+        "format": 1,
+        "markdown": null
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "src": null,
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "system": {}
+    },
+    {
+      "_id": "bF6Z3OS6Pq4FIUPn",
+      "_key": "!journal.pages!YtJNRTdvVsDsPn0X.bF6Z3OS6Pq4FIUPn",
+      "name": "DRESSING THE ZONE",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p><em>HOUSE RULE • THREAT ZONES 2070</em></p><h3><strong>WORDS BY // SABLE</strong></h3><p>I've been thrown out of better places than you've been let into. It was never my manners. It was always the shoes.</p><p>Every district has a number for each look, from +3 (they'd marry you) to −3 (they'd bury you). Count each piece you're wearing, hats and all. Add it up.</p><h3>FITTING IN</h3><table><thead><tr><th>Total</th><th>What it means</th></tr></thead><tbody><tr><td>+4 or better</td><td><strong>You fit.</strong> +1 to Conversation, Persuasion, Bribery and Trading Checks with people from the district. It's a complementary bonus: you get one such +1 on a Check, not several</td></tr><tr><td>−3 to +3</td><td>Nobody cares</td></tr><tr><td>−4 or worse</td><td><strong>You stand out.</strong> No penalty by default. The GM may raise a DV by 2 when it matters: a crowd that closes up, a guard who was bored until now</td></tr></tbody></table><p>Two pieces are rarely enough to fit anywhere. That's the point. Four are.</p><h3>WHAT THE DISTRICT LIKES</h3><table><thead><tr><th>District</th><th>SC</th><th>Entropism</th><th>Nomad Leathers</th><th>Kitsch</th><th>Neo-Militarism</th><th>Neo-Kitsch</th><th>High Fashion</th><th>Gang Colors</th></tr></thead><tbody><tr><td>Corporate Plaza</td><td>9</td><td>−3</td><td>−2</td><td>−1</td><td>+3</td><td>+1</td><td>+3</td><td>−3</td></tr><tr><td>Downtown</td><td>7</td><td>−1</td><td>−1</td><td>+1</td><td>+2</td><td>+2</td><td>+2</td><td>−2</td></tr><tr><td>Little China</td><td>6</td><td>+1</td><td>0</td><td>+2</td><td>−1</td><td>+1</td><td>−2</td><td>0</td></tr><tr><td>Kabuki</td><td>6</td><td>+1</td><td>0</td><td>+3</td><td>−1</td><td>+2</td><td>−1</td><td>0</td></tr><tr><td>Northside Industrial</td><td>4</td><td>+2</td><td>+1</td><td>+1</td><td>−1</td><td>−1</td><td>−3</td><td>0</td></tr><tr><td>Arasaka Waterfront</td><td>10</td><td>−3</td><td>−2</td><td>−2</td><td>+3</td><td>0</td><td>+1</td><td>−3</td></tr><tr><td>Japantown</td><td>6</td><td>−2</td><td>−2</td><td>+2</td><td>0</td><td>+3</td><td>+1</td><td>0</td></tr><tr><td>Charter Hill</td><td>8</td><td>−3</td><td>−2</td><td>0</td><td>+3</td><td>+2</td><td>+2</td><td>−3</td></tr><tr><td>North Oak</td><td>10</td><td>−3</td><td>−3</td><td>−2</td><td>+2</td><td>+2</td><td>+3</td><td>−3</td></tr><tr><td>Wellsprings</td><td>6</td><td>+1</td><td>0</td><td>+2</td><td>0</td><td>+1</td><td>−1</td><td>0</td></tr><tr><td>The Glen</td><td>8</td><td>−2</td><td>−2</td><td>0</td><td>+3</td><td>+1</td><td>+2</td><td>−3</td></tr><tr><td>Vista del Rey</td><td>3</td><td>+1</td><td>0</td><td>+2</td><td>−2</td><td>+2</td><td>−1</td><td>+1</td></tr><tr><td>Arroyo</td><td>7</td><td>+2</td><td>+1</td><td>+1</td><td>+1</td><td>−1</td><td>−2</td><td>0</td></tr><tr><td>Rancho Coronado</td><td>5</td><td>+1</td><td>0</td><td>+2</td><td>+1</td><td>−1</td><td>−2</td><td>0</td></tr><tr><td>Coastview</td><td>2</td><td>+3</td><td>+1</td><td>+1</td><td>−2</td><td>−1</td><td>−3</td><td>−1</td></tr><tr><td>West Wind Estate</td><td>2</td><td>+3</td><td>+1</td><td>0</td><td>−2</td><td>−2</td><td>−3</td><td>0</td></tr><tr><td>Occupied Zone</td><td>9</td><td>+1</td><td>−1</td><td>−1</td><td>+2</td><td>−2</td><td>−3</td><td>−2</td></tr><tr><td>Morro Rock Spaceport</td><td>8</td><td>−1</td><td>−1</td><td>0</td><td>+3</td><td>0</td><td>0</td><td>−3</td></tr><tr><td>The Badlands</td><td>3</td><td>+2</td><td>+3</td><td>0</td><td>0</td><td>−2</td><td>−3</td><td>0</td></tr><tr><td>Laguna Bend</td><td>1</td><td>+2</td><td>+3</td><td>0</td><td>0</td><td>−2</td><td>−3</td><td>0</td></tr></tbody></table><p>The road has a rule the table can't show. Nomad Leathers only work for Nomads. On anybody else, count them as 0 in the Badlands, and expect a question about whose jacket that is.</p><h3>DRESS BY THREAT RATING</h3><table><thead><tr><th>Rating</th><th>Where</th><th>Dress</th></tr></thead><tbody><tr><td><strong>Executive</strong></td><td>North Oak</td><td>Cover your chrome. No visible weapons. Dress about 5,000eb or better. Get it wrong and security asks who you're visiting, then stops asking.</td></tr><tr><td><strong>Corporate</strong></td><td>Corporate Plaza, Charter Hill, The Glen, Morro Rock Spaceport</td><td>Cover your chrome. No visible weapons. Dress about 1,000eb or better. Get it wrong and lobbies stall you. A drawn weapon starts the response clock.</td></tr><tr><td><strong>Moderate</strong></td><td>Downtown, Little China, Kabuki, Japantown, Wellsprings, Arroyo, Rancho Coronado</td><td>Any chrome. Keep weapons discreet. More than about 20,000eb on show marks you as a target.</td></tr><tr><td><strong>Combat zone</strong></td><td>Northside Industrial, Vista del Rey, Coastview, West Wind Estate</td><td>Show your chrome and your weapons. More than about 2,000eb on show marks you as a target.</td></tr><tr><td><strong>Extraterritorial</strong></td><td>Arasaka Waterfront</td><td>Cover your chrome. No weapons at all. Wear your badge where it can be seen. Dress about 500eb or better. This is corporate soil and corporate rules apply.</td></tr><tr><td><strong>Occupied</strong></td><td>Occupied Zone</td><td>No weapons, nothing worth looting, no loud colors. Get it wrong and you're searched at the next checkpoint.</td></tr><tr><td><strong>Outskirts</strong></td><td>The Badlands, Laguna Bend</td><td>Anything that survives dust. Clean clothes read as city.</td></tr></tbody></table><blockquote><p>// SABLE: \"More than 20,000eb on show marks you as a target\" is a guideline. I've seen it done for a hat.</p></blockquote><p><strong>Example.</strong> Stop Sign takes his nephew shopping in Kabuki. The kid has a Loudmouth tee, cargos, platforms and a hoodie: four pieces of Kitsch, +3 each, +12. He fits. A stallholder quotes him the local price and he gets +1 to Trading. Next day he wears the same to a cousin's party in North Oak: four pieces at −2 is −8. Nobody says a word. The gate just takes a very long time to open.</p>",
+        "format": 1,
+        "markdown": null
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "src": null,
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "system": {}
+    },
+    {
+      "_id": "mZwt1oLRVhitDvy7",
+      "_key": "!journal.pages!YtJNRTdvVsDsPn0X.mZwt1oLRVhitDvy7",
+      "name": "COLORS",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p><em>HOUSE RULE • CORE RULES CH.14</em></p><h3><strong>WORDS BY // STOP SIGN</strong></h3><p>Everybody thinks colors are about the color. Half this city wears black and red. Arasaka wears black and red. My <em>gym</em> is black and red. One color means nothing. This is how it actually works.</p><p><strong>You read as a faction when all of these are true:</strong></p><ol><li>At least two pieces you're wearing are in their colors, and those are at least a third of your outfit.</li><li>You have one real sign: a patch, a mark, a mask, the piece everybody knows them by.</li><li>The rest of you doesn't argue. A demon mask over a Night Corp suit reads as a costume party.</li></ol><p><strong>Then what?</strong></p><ul><li>Their <strong>rivals</strong> treat you as one of them. Use their Standing with that faction, not with you, until you prove otherwise.</li><li><strong>The faction itself</strong> wants to know who you are. Standing +1 or better with them, you're a friend in the jacket. At 0 or worse you're wearing something you didn't earn, and you have about one sentence.</li><li>A piece they <strong>gave</strong> you is different from a piece you bought. The GM knows which it is. So do they.</li><li><strong>Hiding it</strong> works. A coat over the patch, and it isn't there. A closed coat, bro. Closed.</li></ul><p>Clothes never change your Standing by themselves. What you do in them does.</p><h3>WHO WEARS WHAT</h3><table><thead><tr><th>Faction</th><th>Colors</th><th>The sign</th><th>Don't wear it near</th></tr></thead><tbody><tr><td><strong>Tyger Claws</strong></td><td>Neon red, pink, black</td><td>A lit-up jacket, a tiger, a katana print</td><td>The Mox</td></tr><tr><td><strong>Kimen-Gumi</strong></td><td>Red, black, white</td><td>The demon mask</td><td>The Mox, G4</td></tr><tr><td><strong>Maelstrom</strong></td><td>Blood red, black, bare steel</td><td>Etched metal, red optics, scrap plates</td><td>Scavengers, NCPD</td></tr><tr><td><strong>Valentinos</strong></td><td>Gold, wine, black</td><td>Saints, Santa Muerte, a heavy gold chain</td><td>6th Street</td></tr><tr><td><strong>6th Street</strong></td><td>Old Glory red and blue, olive</td><td>The old American flag, unit patches</td><td>Valentinos, Aldecaldos</td></tr><tr><td><strong>The Mox</strong></td><td>Hot pink, black, purple</td><td>The Lizzie patch</td><td>Tyger Claws</td></tr><tr><td><strong>Animals</strong></td><td>Brown, black, tan</td><td>The pack's animal, claws and fangs</td><td>Nobody in particular</td></tr><tr><td><strong>Voodoo Boys</strong></td><td>Swamp green, black, bone</td><td>A veve, if you're close enough to see it</td><td>Barghest Militia, NetWatch</td></tr><tr><td><strong>Barghest Militia</strong></td><td>Olive, black, dried red</td><td>The black dog; a flag cut off the sleeve</td><td>Voodoo Boys, Arasaka</td></tr><tr><td><strong>Scavengers</strong></td><td>Dirt, rust, scrub green</td><td>A surgical apron. Run</td><td>Anyone</td></tr><tr><td><strong>Aldecaldos</strong></td><td>Dust, brick red, dark brown</td><td>The family patch</td><td>Wraiths, 6th Street</td></tr><tr><td><strong>Wraiths</strong></td><td>Black, gray, rust</td><td>Skulls, bone paint</td><td>Aldecaldos</td></tr><tr><td><strong>Afterlife</strong></td><td>Green, black, chrome</td><td>Something the Afterlife gave you</td><td>Nobody in particular</td></tr><tr><td><strong>NCPD</strong></td><td>Police blue, black, silver</td><td>A badge, a precinct number</td><td>Maelstrom, Scavengers</td></tr><tr><td><strong>MaxTac</strong></td><td>Black, red, gunmetal</td><td>You'd know</td><td>MaxTac</td></tr><tr><td><strong>Arasaka</strong></td><td>Black, red, white</td><td>The crest</td><td>Militech, Barghest Militia</td></tr><tr><td><strong>Militech</strong></td><td>Olive, near-black, brass</td><td>The logo, dog tags</td><td>Arasaka</td></tr><tr><td><strong>Kang Tao</strong></td><td>Jade, gold, black</td><td>The logo</td><td>Biotechnica, Night Corp, Petrochem</td></tr><tr><td><strong>Biotechnica</strong></td><td>Leaf green, white, slate</td><td>A leaf pin, a green badge</td><td>Kang Tao, Night Corp, Petrochem</td></tr><tr><td><strong>Night Corp</strong></td><td>Night blue, black, pale blue</td><td>A crescent, sometimes in the lining</td><td>Kang Tao, Biotechnica, Petrochem</td></tr><tr><td><strong>Petrochem</strong></td><td>Orange, charcoal, white</td><td>The fuel-drop pin</td><td>Kang Tao, Biotechnica, Night Corp</td></tr><tr><td><strong>Lazarus</strong></td><td>Gunmetal, gray, red</td><td>A contractor's lanyard</td><td>Nobody in particular</td></tr><tr><td><strong>Trauma Team</strong></td><td>White, green, red</td><td>The name on the back</td><td>Scavengers, Maelstrom</td></tr><tr><td><strong>Network 54</strong></td><td>Broadcast blue, white, red</td><td>The logo, usually on a mic</td><td>Nobody in particular</td></tr><tr><td><strong>Zetatech</strong></td><td>Teal, navy, light gray</td><td>A product name, probably recalled</td><td>Nobody in particular</td></tr><tr><td><strong>Charter Hill consortium</strong></td><td>Sky blue, white, navy</td><td>A Kiroshi, Dynalar or Rocklin badge</td><td>Nobody in particular</td></tr><tr><td><strong>Delamain</strong></td><td>Black, pale blue, white</td><td>The name in the lining</td><td>Nobody in particular</td></tr><tr><td><strong>Danger Gal</strong></td><td>Pink, black, white</td><td>Cat ears, the paw, the cat's eye</td><td>Nobody in particular</td></tr><tr><td><strong>Continental Brands</strong></td><td>Red, yellow, white</td><td>A mascot. Smiling</td><td>Nobody in particular</td></tr><tr><td><strong>NetWatch</strong></td><td>Midnight, ice blue, gray</td><td>Nothing, on purpose</td><td>Voodoo Boys</td></tr></tbody></table><h3>THE CREWS</h3><table><thead><tr><th>Crew</th><th>Friends of</th><th>Colors</th><th>The sign</th></tr></thead><tbody><tr><td><strong>G4</strong></td><td>The Mox</td><td>Pink, cyan, yellow</td><td>Jet skates, spray cans, anime</td></tr><tr><td><strong>Usagi</strong></td><td>Themselves</td><td>Moon silver, gray, black</td><td>The rabbit</td></tr><tr><td><strong>DeadWoods</strong></td><td>6th Street</td><td>Saddle brown, black, red</td><td>The cowboy hat</td></tr><tr><td><strong>Princesses of Justice</strong></td><td>Valentinos</td><td>Pink, gold, sky blue</td><td>The tiara</td></tr><tr><td><strong>Muses</strong></td><td>Animals</td><td>White, gold, coral</td><td>The toga</td></tr><tr><td><strong>Dirty Hippies</strong></td><td>Voodoo Boys</td><td>Purple, green, orange</td><td>Tie-dye, beads</td></tr><tr><td><strong>Fixie's Couriers</strong></td><td>Themselves</td><td>Hi-vis yellow, black, white</td><td>The wheel</td></tr><tr><td><strong>Rust Choir</strong></td><td>Maelstrom</td><td>Rust, steel, black</td><td>The throat grille</td></tr><tr><td><strong>Red Lanterns</strong></td><td>Tyger Claws</td><td>Red, black, lantern gold</td><td>The lantern</td></tr><tr><td><strong>Pups</strong></td><td>Barghest Militia</td><td>Olive, black, white</td><td>The small dog</td></tr><tr><td><strong>Las Calaveritas</strong></td><td>Valentinos</td><td>White, pink, black</td><td>The sugar skull</td></tr><tr><td><strong>Flickerheads</strong></td><td>Themselves</td><td>White, black, static gray</td><td>White noise, head to foot</td></tr></tbody></table><p>The gangs' looks come from Night City 2070. The colors for corporations and nomads are how this supplement dresses them; change any that don't match your Free City.</p><blockquote><p>// STOP SIGN: You'll notice MaxTac's row says \"you'd know\". Nobody reads as MaxTac by accident. Buy the patch, put it on your fridge. Don't wear it near me.</p></blockquote><p><strong>Uniforms.</strong> A real uniform isn't colors, it's a set. Three marked pieces of the same uniform (jacket, badge, cap; whatever they issue) make a full set. That's worth +1 when you're pretending to be the person who should be in it. See Being Someone Else.</p>",
+        "format": 1,
+        "markdown": null
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "src": null,
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "system": {}
+    },
+    {
+      "_id": "XiYRTvQSiwziIZPv",
+      "_key": "!journal.pages!YtJNRTdvVsDsPn0X.XiYRTvQSiwziIZPv",
+      "name": "DOORS",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p><em>HOUSE RULE • NIGHT CITY 2070</em></p><h3><strong>WORDS BY // FURY</strong></h3><p>A door is a person with a list. Learn the list and the door is just wood.</p><p><strong>How a door decides.</strong> The GM checks the place's rules against what you're wearing and showing.</p><table><thead><tr><th>Result</th><th>When</th><th>What happens</th></tr></thead><tbody><tr><td><strong>In</strong></td><td>You break no rule</td><td>The door opens. Don't slow down</td></tr><tr><td><strong>Wary</strong></td><td>One thing's a bit off: a level under or over the dress code, a concealed gun they can feel, no friend inside</td><td>COOL + <strong>Wardrobe &amp; Style</strong> against the door's DV. Pass and you're in</td></tr><tr><td><strong>Out</strong></td><td>You break a rule: banned weapon on show, chrome where it's banned, wrong colors, two levels off the dress code</td><td>Not today. Fix it, bribe it, or find the side door</td></tr></tbody></table><h3>DRESS LEVELS</h3><table><thead><tr><th>Level</th><th>Looks like</th><th>Door DV</th></tr></thead><tbody><tr><td>1 Casual</td><td>Whatever you slept near</td><td>DV9</td></tr><tr><td>2 Smart</td><td>You looked in a mirror</td><td>DV13</td></tr><tr><td>3 Formal</td><td>Somebody else looked for you</td><td>DV15</td></tr><tr><td>4 Black tie</td><td>High Fashion, or Neo-Kitsch and nerve</td><td>DV17</td></tr></tbody></table><p>As a rule of thumb, Entropism is level 1, Kitsch, Gang Colors and Nomad Leathers are 1 or 2, Neo-Militarism and Neo-Kitsch are 3, and High Fashion is 4. Overdressing counts too. Walk into the Slammer in a gown and everyone will remember you, which is either the plan or the problem.</p><p>This is where the car pays for itself: \"+2 Wardrobe &amp; Style to get into a luxury venue\" goes on this roll. So do Light Tattoos, a superchrome finish and the Platinum Mallbuster.</p><h3>THE LIST</h3><table><thead><tr><th>Place</th><th>District</th><th>Dress</th><th>Guns</th><th>Chrome</th><th>Not welcome</th></tr></thead><tbody><tr><td><strong>The Afterlife</strong></td><td>Little China</td><td>2 Smart</td><td>Fine</td><td>Fine</td><td>Reputation under 3, NCPD, NetWatch, Scavengers, gang colors</td></tr><tr><td><strong>Tom's Diner</strong></td><td>Little China</td><td>1 Casual</td><td>Holstered</td><td>Fine</td><td>—</td></tr><tr><td><strong>Riot</strong></td><td>Little China</td><td>2 Smart</td><td>Hidden, if you must</td><td>Welcome</td><td>suits</td></tr><tr><td><strong>Lizzie's Bar</strong></td><td>Kabuki</td><td>2 Smart</td><td>Hidden, if you must</td><td>Fine</td><td>Tyger Claws, Kimen-Gumi, Red Lanterns</td></tr><tr><td><strong>No-Tell Motel</strong></td><td>Kabuki</td><td>Any</td><td>Holstered</td><td>Fine</td><td>—</td></tr><tr><td><strong>Kabuki Roundabout</strong></td><td>Kabuki</td><td>1 Casual</td><td>Holstered</td><td>Fine</td><td>—</td></tr><tr><td><strong>Ho-Oh</strong></td><td>Kabuki</td><td>3 Formal</td><td>None</td><td>Fine</td><td>The Mox, G4</td></tr><tr><td><strong>Totentanz</strong></td><td>Northside Industrial</td><td>2 Smart</td><td>Fine</td><td>Required</td><td>NCPD, Trauma Team</td></tr><tr><td><strong>Jig-Jig Street</strong></td><td>Japantown</td><td>1 Casual</td><td>Holstered</td><td>Fine</td><td>—</td></tr><tr><td><strong>Cherry Blossom Market</strong></td><td>Japantown</td><td>1 Casual</td><td>Holstered</td><td>Fine</td><td>—</td></tr><tr><td><strong>Clouds</strong></td><td>Japantown</td><td>3 Formal</td><td>None</td><td>Covered</td><td>—</td></tr><tr><td><strong>Highcourt Plaza Hotel</strong></td><td>Japantown</td><td>3 Formal</td><td>Holstered</td><td>Fine</td><td>—</td></tr><tr><td><strong>Red Queen's Race</strong></td><td>Charter Hill</td><td>2 Smart</td><td>None</td><td>Welcome</td><td>—</td></tr><tr><td><strong>Kiroshi Campus</strong></td><td>Charter Hill</td><td>3 Formal</td><td>None</td><td>Fine</td><td>—</td></tr><tr><td><strong>Dynalar Complex</strong></td><td>Charter Hill</td><td>3 Formal</td><td>None</td><td>Fine</td><td>—</td></tr><tr><td><strong>Rocklin Augmentics</strong></td><td>Charter Hill</td><td>3 Formal</td><td>None</td><td>Fine</td><td>—</td></tr><tr><td><strong>North Oak Casino &amp; Country Club</strong></td><td>North Oak</td><td>4 Black tie</td><td>None</td><td>Covered</td><td>gang colors</td></tr><tr><td><strong>Arasaka Estate</strong></td><td>North Oak</td><td>4 Black tie</td><td>None</td><td>Covered</td><td>Militech, Barghest Militia</td></tr><tr><td><strong>Columbarium</strong></td><td>North Oak</td><td>3 Formal</td><td>Holstered</td><td>Fine</td><td>—</td></tr><tr><td><strong>The View</strong></td><td>Corporate Plaza</td><td>3 Formal</td><td>None</td><td>Covered</td><td>—</td></tr><tr><td><strong>Night Corp HQ</strong></td><td>Downtown</td><td>3 Formal</td><td>None</td><td>Covered</td><td>—</td></tr><tr><td><strong>Network 54 HQ</strong></td><td>Downtown</td><td>2 Smart</td><td>None</td><td>Fine</td><td>—</td></tr><tr><td><strong>7th Hell</strong></td><td>Downtown</td><td>2 Smart</td><td>Holstered</td><td>Fine</td><td>—</td></tr><tr><td><strong>Jinguji</strong></td><td>Downtown</td><td>3 Formal</td><td>None</td><td>Fine</td><td>—</td></tr><tr><td><strong>Holy Angels Church</strong></td><td>Downtown</td><td>2 Smart</td><td>Holstered</td><td>Fine</td><td>—</td></tr><tr><td><strong>Short Circuit</strong></td><td>Downtown</td><td>2 Smart</td><td>Hidden, if you must</td><td>Fine</td><td>Tyger Claws, Kimen-Gumi</td></tr><tr><td><strong>Bulwark</strong></td><td>Wellsprings</td><td>1 Casual</td><td>Holstered</td><td>Fine</td><td>—</td></tr><tr><td><strong>Night City Symphony Hall</strong></td><td>Wellsprings</td><td>4 Black tie</td><td>None</td><td>Covered</td><td>—</td></tr><tr><td><strong>The Slammer</strong></td><td>Wellsprings</td><td>1 Casual</td><td>Fine</td><td>Welcome</td><td>—</td></tr><tr><td><strong>El Coyote Cojo</strong></td><td>The Glen</td><td>1 Casual</td><td>Holstered</td><td>Fine</td><td>—</td></tr><tr><td><strong>Embers</strong></td><td>The Glen</td><td>4 Black tie</td><td>None</td><td>Covered</td><td>—</td></tr><tr><td><strong>Club Atlantis</strong></td><td>The Glen</td><td>2 Smart</td><td>Hidden, if you must</td><td>Fine</td><td>—</td></tr><tr><td><strong>World Stock Exchange</strong></td><td>The Glen</td><td>3 Formal</td><td>None</td><td>Covered</td><td>gang colors, Nomad Leathers</td></tr><tr><td><strong>La Catrina</strong></td><td>Vista del Rey</td><td>3 Formal</td><td>Holstered</td><td>Fine</td><td>—</td></tr><tr><td><strong>Mercado Sonora</strong></td><td>Vista del Rey</td><td>1 Casual</td><td>Holstered</td><td>Fine</td><td>—</td></tr><tr><td><strong>Red Dirt</strong></td><td>Arroyo</td><td>1 Casual</td><td>Fine</td><td>Fine</td><td>—</td></tr><tr><td><strong>The Forlorn Hope</strong></td><td>Arroyo</td><td>2 Smart</td><td>Fine</td><td>Fine</td><td>—</td></tr><tr><td><strong>The Armory</strong></td><td>Arroyo</td><td>2 Smart</td><td>Fine</td><td>Fine</td><td>Anyone not 6th Street is Wary, Valentinos, Aldecaldos</td></tr><tr><td><strong>Batty's Hotel</strong></td><td>Coastview</td><td>1 Casual</td><td>Fine</td><td>Fine</td><td>—</td></tr><tr><td><strong>Eden Plaza</strong></td><td>Occupied Zone</td><td>1 Casual</td><td>None</td><td>Fine</td><td>Voodoo Boys, Arasaka</td></tr><tr><td><strong>Black Sapphire</strong></td><td>Occupied Zone</td><td>4 Black tie</td><td>None</td><td>Covered</td><td>Voodoo Boys, Arasaka</td></tr><tr><td><strong>Occupied Zone checkpoint</strong></td><td>Occupied Zone</td><td>Any</td><td>None</td><td>Fine</td><td>Voodoo Boys, Arasaka, gang colors</td></tr><tr><td><strong>Aldecaldo Camp</strong></td><td>The Badlands</td><td>1 Casual</td><td>Fine</td><td>Fine</td><td>Wraiths, 6th Street</td></tr></tbody></table><p><em>Guns: \"holstered\" means nothing on show, a concealed gun is your business. \"None\" means they look. Chrome: \"covered\" means visible cyberlimbs and combat chrome stay under cloth.</em></p><blockquote><p>// FURY: Never argue at the front. If the door says no, thank him, mean it, and go and be someone else.</p></blockquote>",
+        "format": 1,
+        "markdown": null
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "src": null,
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "system": {}
+    },
+    {
+      "_id": "YCd1rHScPHmXVIjQ",
+      "_key": "!journal.pages!YtJNRTdvVsDsPn0X.YCd1rHScPHmXVIjQ",
+      "name": "BEING SOMEONE ELSE",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p><em>CORE RULES CH.05 AND CH.06 • HOUSE RULE</em></p><h3><strong>WORDS BY // FURY</strong></h3><p>There are two halves to a disguise, and people die of mixing them up. One is the face. The other is the part.</p><ul><li><strong>The face</strong> is COOL + <strong>Personal Grooming</strong> against INT + <strong>Perception</strong>, or EMP + <strong>Human Perception</strong> if they know the person. A Professional Disguise Kit is +2. This is make-up, padding and hair. You need it to be a <em>particular</em> somebody.</li><li><strong>The part</strong> is COOL + <strong>Acting</strong>. This is walking like you're late for a shift. You need it to be <em>anybody</em>. Clothes help here.</li></ul><p>Most jobs only need the part. Nobody at a loading dock knows the new guy's face. That's what makes him new.</p><h3>THE DISGUISE ROLL</h3><table><thead><tr><th>They're looking at</th><th>You roll</th><th>They roll</th></tr></thead><tbody><tr><td>The clothes: a guard glancing at a uniform, a doorman, a camera operator</td><td>COOL + <strong>Acting</strong>, with the costume modifier</td><td>INT + <strong>Perception</strong></td></tr><tr><td>You: a conversation, a question, a suspicious sergeant</td><td>COOL + <strong>Acting</strong>, no costume modifier</td><td>EMP + <strong>Human Perception</strong></td></tr></tbody></table><h3>THE COSTUME</h3><table><thead><tr><th>How right it looks</th><th>Modifier</th></tr></thead><tbody><tr><td>Nothing wrong anywhere: colors, cut, chrome and shoes</td><td>+2</td></tr><tr><td>Right, if you don't look twice</td><td>+1</td></tr><tr><td>The right idea</td><td>+0</td></tr><tr><td>Something is plainly wrong: a gang tattoo, the wrong boots</td><td>−2</td></tr><tr><td>You bought the hat</td><td>−4</td></tr><tr><td>A full uniform set (three marked pieces or more)</td><td>+1 more</td></tr></tbody></table><p>Ties go to the one looking. Roll once per person who actually checks, not once per person in the building.</p><p><strong>A Branded Jumpsuit</strong> is a costume with the work done for you. Where it belongs, it gives its own +2 to Acting, and it works against the Awareness Ladder DV. Use that instead of the table, not on top of it.</p><p><strong>When it slips.</strong> Failing doesn't mean shouting. The group goes one step up the Awareness Ladder. At Suspicious you get a question. At Searching you get a supervisor. At Alert the jacket is just a jacket.</p><p><strong>Fur, paint and too much chrome.</strong> You can't act your way out of a Beta Frame. If your body doesn't fit the part, neither do the clothes: count the costume as −4 at best.</p><blockquote><p>// FURY: Half the jobs I ever did, I walked in carrying a box. Get a box. Nobody ever stops the box.</p></blockquote><p><strong>Example.</strong> Sable needs ten minutes on a Trauma Team landing pad. She has the ground crew jacket, a badge and a cap: a full set, and nothing's wrong with it. The gate guard glances at the clothes: she rolls COOL + Acting + 3 against his Perception and walks through. The shift lead asks what happened to Dana. That's a conversation. She rolls COOL + Acting, plain, against Human Perception, and hopes that Dana is somebody people call in sick.</p>",
+        "format": 1,
+        "markdown": null
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "src": null,
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "system": {}
+    },
+    {
+      "_id": "4AO29w8YjxFkoLhq",
+      "_key": "!journal.pages!YtJNRTdvVsDsPn0X.4AO29w8YjxFkoLhq",
+      "name": "LABELS AND FAKES",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p><em>HOUSE RULE</em></p><h3><strong>WORDS BY // DOC MAGS</strong></h3><p>A label costs what its style costs. You aren't paying extra. You're paying to have the right people notice.</p><h3>THE LABELS</h3><table><thead><tr><th>Label</th><th>Style</th><th>Who wears it</th><th>Is there a fake?</th></tr></thead><tbody><tr><td><strong>Loudmouth</strong></td><td>Kitsch, Neo-Kitsch</td><td>G4, the Mox, anyone under twenty in Kabuki</td><td>It started as one. Now it has its own</td></tr><tr><td><strong>Dryside</strong></td><td>Kitsch</td><td>Everybody, when it rains</td><td>Nobody would bother</td></tr><tr><td><strong>Quorum</strong></td><td>Neo-Militarism</td><td>People who sit in the meeting and don't speak</td><td>Good ones</td></tr><tr><td><strong>Gilt &amp; Candle</strong></td><td>Neo-Kitsch</td><td>Heywood on a Sunday, and on a Saturday night</td><td>Bad ones</td></tr><tr><td><strong>Secondhand Sun</strong></td><td>Entropism</td><td>Pacifica</td><td>It's made of trash. Politely, no</td></tr><tr><td><strong>Mile Marker</strong></td><td>Nomad Leathers</td><td>The families who made it</td><td>Try it and see</td></tr><tr><td><strong>Overlook</strong></td><td>High Fashion</td><td>The View, North Oak</td><td>Both kinds</td></tr><tr><td><strong>Jinguji</strong></td><td>High Fashion, Neo-Kitsch</td><td>People photographed leaving Jinguji</td><td>Both kinds</td></tr></tbody></table><p><strong>Knock-offs</strong> cost the Kitsch price and read as the real thing. They fool a crowd. They don't fool someone who looks.</p><h3>SPOTTING A FAKE</h3><table><thead><tr><th>The fake</th><th>COOL + Wardrobe &amp; Style, or INT + Perception up close</th></tr></thead><tbody><tr><td>Street knock-off</td><td>DV13</td></tr><tr><td>Premium replica: ask double the Kitsch price</td><td>DV17</td></tr></tbody></table><p>Get spotted wearing one and the costume modifier drops a step for anyone who was told, and Jinguji's floor staff will be <em>so</em> kind to you.</p><blockquote><p>// DOC MAGS: The stitching's better on the fake Loudmouth than on the real one. Everybody knows. Nobody will say it to a sixteen-year-old with a spray can.</p></blockquote>",
+        "format": 1,
+        "markdown": null
+      },
+      "sort": 800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "src": null,
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "system": {}
+    },
+    {
+      "_id": "yTYACoNB2H16rAvy",
+      "_key": "!journal.pages!YtJNRTdvVsDsPn0X.yTYACoNB2H16rAvy",
+      "name": "BLOOD, RAIN AND LAUNDRY",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p><em>CORE RULES CH.13 • HOUSE RULE</em></p><h3><strong>WORDS BY // DOC MAGS</strong></h3><p>Clothes come in four states: <strong>fine, worn, damaged and bloody</strong>. Get Seriously Wounded and what you had on is worn. Drop to a quarter of your HP and it's bloody. Damaged is for blades, acid and falling off things: the GM's call. Damaged clothes are fine in Coastview and a problem in a lobby: at level 3 and 4 doors, damaged counts as one level down and bloody means you're Out, or in an ambulance.</p><p><strong>Getting it clean.</strong> An evening and a sink takes out blood, if you're quick about it. Mending damage is a <strong>Basic Tech</strong> Check at DV9 for Kitsch and below, DV13 above that. Or pay someone 10eb a piece. The bloody rags of a High Fashion gown are a job for a specialist and a stiff drink.</p><p><strong>Cleansing Matrix Pro Cleaners</strong> (250eb a month) does all of it. Everything you own is fine at the start of each day, and your first Wardrobe &amp; Style Check after leaving home has a Fumble Recovery, as in Core Rules, Chapter 13.</p><p><strong>Platinum Mallbuster</strong> (500eb a month) takes 20% off the prices here, labels included. Its +1 Wardrobe &amp; Style goes on doors and fakes. It doesn't change whether you fit. Coastview doesn't care about your membership.</p><blockquote><p>// DOC MAGS: Cold water for blood. <em>Cold.</em> I've been saying it for forty years.</p></blockquote>",
+        "format": 1,
+        "markdown": null
+      },
+      "sort": 900000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "src": null,
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "system": {}
+    },
+    {
+      "_id": "Kchgdrc10bRvOOBv",
+      "_key": "!journal.pages!YtJNRTdvVsDsPn0X.Kchgdrc10bRvOOBv",
+      "name": "NEW STOCK: LOUDMOUTH, ROOFTOP SEASON",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p><em>9 PIECES • KITSCH AND NEO-KITSCH • KABUKI, IF YOU CAN FIND IT</em></p><p>It began as fake Tokyo streetwear, run up on a stolen loom by friends of the G4. Then the fakes got good. The shop is on a different roof every week. If the whole block can hear it, it fits.</p><p><strong>Echo Jacket</strong> (Neo-Kitsch, 500eb). Volume bars run down both sleeves and jump with the noise of the street. Stand by a speaker and you light the wall. Stand very still in an alley and they show your breathing.</p><p><strong>Shout Hoodie</strong> (Kitsch, 20eb). An open mouth fills the whole back, all teeth. The hood is cut big enough to go over headphones, because the first customers complained.</p><p><strong>Static Tee</strong> (Kitsch, 20eb). The print is a blur until you move. Then it's a cartoon mouth, mid-swear. Teachers hate it, which is most of the marketing.</p><p><strong>Drop-Crotch Cargos</strong> (Kitsch, 50eb). Six pockets, each cut to hold a spray can without rattling. They also hold magazines, which nobody designed and everybody noticed.</p><p><strong>Jump Platforms</strong> (Kitsch, 20eb). A foam sole four fingers thick, and wide enough to bolt over a Skate Foot cover. They don't make you jump further. They make it look better when you miss.</p><p><strong>Cans</strong> (Kitsch, 10eb). Headphones with nothing in them but a light ring. Your music is in your head anyway. These are so other people know.</p><p><strong>Second Face Visor</strong> (Kitsch, 20eb). Big cartoon eyes play over yours and blink when they feel like it. It hides your eyes. It doesn't hide your face, whatever the seller tells you.</p><p><strong>Big Sister Patch</strong> (Gang Colors, 10eb). Lizzie, winking, with a Loudmouth grin. The Mox hand these over; they never go on the rail. Wear one you didn't earn and somebody will ask who gave it to you, and wait for the answer.</p><p><strong>Rooftop Shell, First Run</strong> (Neo-Kitsch, 500eb). Forty made, numbered inside the collar. The lining is a map of every roof the shop has used, including the ones that have since been demolished.</p><p>The whole rail is 1,150eb. Leave the Echo Jacket and the First Run shell for the people who queue, and the other seven come to 150eb. The Big Sister Patch is priced like a patch because that's what it's worth to a thief. The Mox give them out. They're never for sale.</p><h3>WHAT'S LEFT ON THE RACK (1D10)</h3><table><thead><tr><th>Roll</th><th>You find</th></tr></thead><tbody><tr><td>1–2</td><td>Loudmouth Static Tee (20eb). In your size.</td></tr><tr><td>3</td><td>Loudmouth Shout Hoodie (20eb).</td></tr><tr><td>4</td><td>Loudmouth Drop-Crotch Cargos (50eb). One pocket is already painted.</td></tr><tr><td>5</td><td>Loudmouth Jump Platforms (20eb).</td></tr><tr><td>6</td><td>Loudmouth Cans (10eb).</td></tr><tr><td>7</td><td>Loudmouth Second Face Visor (20eb).</td></tr><tr><td>8</td><td>Loudmouth Echo Jacket (500eb). Somebody else is reaching for it.</td></tr><tr><td>9</td><td>Loudmouth Rooftop Shell, First Run (500eb). Numbered. The asking price doubles.</td></tr><tr><td>10</td><td>Nothing. The Kimen-Gumi are on the stairs.</td></tr></tbody></table>",
+        "format": 1,
+        "markdown": null
+      },
+      "sort": 1000000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "src": null,
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "system": {}
+    },
+    {
+      "_id": "Z7hQcU6dkagwdGPL",
+      "_key": "!journal.pages!YtJNRTdvVsDsPn0X.Z7hQcU6dkagwdGPL",
+      "name": "NEW STOCK: FREE CITY BASICS",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p><em>58 PIECES • SIX HOUSE LABELS, AND THE CREWS</em></p><p>What the Free City wears to work, to church and to the next county.</p><h2>DRYSIDE</h2><p><em>Rain gear for a city with acid drizzle, sold in stations, by people who are also waiting for a train.</em></p><p><strong>Drizzle Shell</strong> (Kitsch, 50eb). A yellow raincoat rated for a decade of Night City weather, or two years of actual Night City weather.</p><p><strong>Commuter Poncho</strong> (Kitsch, 50eb). One size, meaning too big. It covers you, your bag and most of the person beside you on the platform.</p><p><strong>Fold-Down Hat</strong> (Kitsch, 10eb). The brim folds down to keep the drizzle out of your collar. It folds back up too, for about a month.</p><p><strong>Haze Mask</strong> (Kitsch, 10eb). A paper-and-plastic filter for bad air days. It stops grit and small talk. It won't stop gas: that takes a real one.</p><p><strong>Puddle Boots</strong> (Kitsch, 20eb). Rubber to the shin. You can walk through whatever that is without having to know.</p><p><strong>Thermal Under</strong> (Kitsch, 20eb). A gray base layer that keeps you warm in an unheated flat. Nobody has ever complimented one, and everybody owns two.</p><p><strong>Work Gloves</strong> (Kitsch, 10eb). Rubber palms, canvas backs. Good for crates and engines. Good for not leaving prints, though the packet doesn't mention it.</p><p><strong>Platform Scarf</strong> (Kitsch, 10eb). Red, long and scratchy, sold from a cart at the top of the station steps on the first cold day of the year.</p><h2>QUORUM</h2><p><em>Suits for people who sit in the meeting and don't speak. The cut is severe and the label is inside, where only your tailor and your mugger will see it.</em></p><p><strong>Standing Collar Coat</strong> (Neo-Militarism, 500eb). The collar holds your chin up for you. Wear it into a lobby and people assume the meeting can't start yet.</p><p><strong>Minutes Shirt</strong> (Neo-Militarism, 50eb). White, pressed, forgettable. Made for the person at the end of the table who writes down what everyone else will deny.</p><p><strong>Pressed Trouser</strong> (Neo-Militarism, 500eb). The crease is woven in and will outlive you. The pockets are sewn shut until you cut them, because Quorum has opinions.</p><p><strong>Lobby Boot</strong> (Neo-Militarism, 500eb). Quiet on marble. The sole was tuned for it. On gravel they sound like anybody's boots.</p><p><strong>Second Chair Tie</strong> (Neo-Militarism, 500eb). Dark red silk, for whoever sits beside the person who matters. It breaks away under load, after an incident nobody at Quorum will discuss.</p><p><strong>Waistcoat</strong> (Neo-Militarism, 500eb). Slate gray, five buttons, a flat inside pocket for a card or something card-shaped. It stops drafts. It doesn't stop bullets.</p><p><strong>Door Gloves</strong> (Neo-Militarism, 500eb). Thin black gloves for people who open doors for a living, and for people who go through them uninvited.</p><h2>GILT &amp; CANDLE</h2><p><em>A Heywood family workshop that used to embroider altar cloths. They still do. The jackets pay for it.</em></p><p><strong>Vigil Jacket</strong> (Neo-Kitsch, 500eb). A wine-dark bomber with gold thread flames climbing from the cuffs. The embroidery is done by hand, by women who also do your cousin's christening gown.</p><p><strong>Procession Dress</strong> (Neo-Kitsch, 550eb). One long wrap of crimson with a gold hem that brushes the floor. You don't walk in it so much as arrive.</p><p><strong>Sunday Shirt</strong> (Neo-Kitsch, 50eb). Cream, pearl buttons, a stitched border at the collar. Good for church, court and meeting her father.</p><p><strong>Wax-Drip Heels</strong> (Neo-Kitsch, 500eb). Resin runs down each heel like candle wax caught mid-drip. They look as if they'll melt before midnight. You'll go first.</p><p><strong>Offering Chain</strong> (Neo-Kitsch, 5,000eb). Heavy smart-metal links that warm to your skin. Tradition says you give one away before you die. Tradition doesn't say to whom, so sleep lightly.</p><p><strong>Halo Shades</strong> (Neo-Kitsch, 500eb). Round gold mirrors with a thin ring of light behind the rim. In a photograph you look forgiven.</p><h2>SECONDHAND SUN</h2><p><em>A Pacifica co-op that cuts clothes from what the resorts left behind: sails, awnings, banners for a season that never opened.</em></p><p><strong>Sail Coat</strong> (Entropism, Free). Cut from a racing sail that was never raced. You can still read half a sponsor across the shoulders.</p><p><strong>Banner Shirt</strong> (Entropism, Free). A shirt made out of a resort's opening-day banner. Yours says GRAND OPEN. Somebody else has the ING.</p><p><strong>Lifejacket</strong> (Entropism, Free). Hotel stock, faded orange, foam gone flat. It won't keep you afloat any more. It's still warm.</p><p><strong>Patched Trousers</strong> (Entropism, Free). Awning canvas at the knees, deckchair stripe at the seat. There may be some trousers under there.</p><p><strong>Odd Boots</strong> (Entropism, Free). A left and a right, from different pairs and arguably different sizes. Matched by someone who tried.</p><p><strong>Cable Bracelet</strong> (Entropism, Free). Braided lift cable, burned smooth at the ends. Children make them on the boardwalk and will take a snack for one.</p><h2>MILE MARKER</h2><p><em>Not a company. A stamp, used by a few camps on work they'd sign their name to. It's traded, mended and handed down, and very rarely sold.</em></p><p><strong>Dust Coat</strong> (Nomad Leathers, Free). Long enough to sleep in, slit high enough to drive in. The stitching at the hem says which camp, if you know how to read it.</p><p><strong>Tire-Tread Jacket</strong> (Nomad Leathers, Free). The shoulders are tire rubber, the rest is hide that never met a cow. Slide down a road in it once and you'll understand the rubber. It isn't rated to stop anything faster than a road.</p><p><strong>Shemagh</strong> (Nomad Leathers, Free). Keeps grit out of your teeth. Also a sling, a strainer, a flag and, on one occasion everybody still talks about, a fan belt.</p><p><strong>Saddle Trousers</strong> (Nomad Leathers, Free). Double-seated for long days on a hard bench. They stand up by themselves by the third week.</p><p><strong>Road Goggles</strong> (Nomad Leathers, Free). Amber lenses in a machined frame. They cut the glare and make every sunset look like the end of something.</p><p><strong>Family Belt</strong> (Nomad Leathers, Free). One stud for each year on the road. Buying a belt with studs already in it is considered very funny.</p><h2>OVERLOOK</h2><p><em>Eveningwear with no price on the tag. If you turn the tag over to look, a very kind person will help you find the door.</em></p><p><strong>Skyline Gown</strong> (High Fashion, 1,500eb). Midnight silk scattered with pinpoint lights, in the pattern of the city seen from a North Oak terrace. The dark patches are accurate too.</p><p><strong>Penthouse Coat</strong> (High Fashion, 1,000eb). White, in a city that rains soot. That's the whole message.</p><p><strong>Quiet Shirt</strong> (High Fashion, 500eb). No logo, no pattern, no visible seams. People who know will know. People who don't will wonder why you're smiling.</p><h2>COLORS, BADGES AND BAD IDEAS</h2><p>A piece with somebody's mark on it doesn't make you one of them. It makes people ask. See Colors.</p><p><strong>Usagi Moon-Silver Kimono</strong> (Neo-Kitsch, 550eb). Moon-silver silk, folded and tied without one crease out of place. A white rabbit runs along the hem and always seems to be a step ahead of you.</p><p><strong>DeadWoods Long Rider Coat</strong> (Gang Colors, 50eb). Brown oilcloth to the ankle, red lining, slit for a horse the gang doesn't have. It swings beautifully when you turn round slowly, so they do that a lot.</p><p><strong>DeadWoods Black Hat</strong> (Gang Colors, 10eb). A black cowboy hat with a red band. Taking one off a DeadWood is a declaration of war, or a proposal.</p><p><strong>Princess of Justice Bodice</strong> (Gang Colors, 70eb). Pink satin, gold braid, and boning you could hang a car door on. The tiara is sold separately. The attitude isn't sold at all.</p><p><strong>Muse Roller Toga</strong> (Gang Colors, 70eb). A white toga pinned with gold and cut short enough to skate in. The Muses will tell you which of the nine you are. Don't argue.</p><p><strong>Hippie Tide Shirt</strong> (Entropism, Free). Tie-dye done in a bathtub with whatever the tide brought in. No two alike, and no two entirely dry.</p><p><strong>Fixie Courier Vest</strong> (Kitsch, 50eb). Hi-vis yellow with Fixie's wheel on the back. The one badge most turf lets through, because everybody is waiting for a parcel. Couriers take it badly if you use it for anything else.</p><p><strong>Rust Choir Throat Grille</strong> (Gang Colors, 50eb). A salvaged speaker grille on a collar, sealed with rust and varnish. This one is only a grille: it hums if you do. The Choir's own are wired in.</p><p><strong>Red Lantern Bike Jacket</strong> (Gang Colors, 50eb). Red riding leather with a paper lantern across the back that glows when you brake. Real Claws find it sweet.</p><p><strong>Barghest Pup Cadet Cap</strong> (Gang Colors, 10eb). An olive cap with a small dog stitched over the peak. Pups get it on the first day of drill and lose it the first time they cry.</p><p><strong>Calaverita Bone Mask</strong> (Gang Colors, 10eb). A white sugar-skull half-mask, painted with pink flowers round the eyes. For when there isn't time to do the face properly, and an apology to the grandmother who'd say there's always time.</p><p><strong>Flickerhead Noise Hoodie</strong> (Gang Colors, 20eb). White-noise print, edge to edge. On a cheap camera it crawls. In person it only gives you a headache.</p><p><strong>Danger Gal Paw Badge</strong> (Neo-Militarism, 500eb). An enamel paw in pink and black, with a license number under it. Yours has a number too. It belongs to somebody, and she'd like it back.</p><p><strong>Danger Gal Sensor-Ear Headset</strong> (Neo-Militarism, 500eb). Cat-ear headset, costume copy. The ears swivel. They can't hear anything. The real ones can hear you being disappointed.</p><p><strong>Trauma Team Ground Crew Jacket</strong> (Neo-Militarism, 500eb). White with green flashing, for the people who fuel the AV and never fly in it. Not armor: a jacket. People will still get out of your way, and then ask you to save someone.</p><p><strong>Network 54 Field Blazer</strong> (Neo-Kitsch, 500eb). Broadcast blue, cut to look right from the waist up. There's a mic loop on the lapel and a pocket for the statement you're about to read out.</p><p><strong>Zetatech Demo Shirt</strong> (Kitsch, 20eb). Teal, soft, printed with the name of a product that was recalled. Zetatech gave away ten thousand. You can't have paid for it, and yet.</p><p><strong>Kiroshi Showroom Glasses</strong> (Neo-Kitsch, 500eb). The display frame from a Kiroshi counter, with that shimmer on the glass and no optics behind it. You see exactly as well as you did before.</p><p><strong>Delamain Guest Umbrella Coat</strong> (Neo-Militarism, 500eb). Black, with a pale blue lining and a hood like a small umbrella. Delamain lends them to stranded fares. It remembers every one, and is too polite to mention it more than twice a year.</p><p><strong>MaxTac Memorial Patch</strong> (Gang Colors, 10eb). A black patch with a red bar and a date. Civilians sell them outside funerals. Cops notice who's wearing one, and don't like most of the answers.</p><p><strong>Afterlife Coaster Pendant</strong> (Gang Colors, 50eb). A corner of an Afterlife coaster, sealed in resin, on a cord. Given, not sold. If you did buy it, don't say so in there.</p><p><strong>NC Dam Hi-Vis</strong> (Neo-Militarism, 500eb). Orange and silver, NC DAM LTD across the back. It gets you through one gate in Laguna Bend, and a lot of silence in every bar out there.</p><p>None of these is armor, whatever it looks like. To put plates in one, fit a Mimic Clothing Kit (Item Compendium, Chapter 03) to a jacket or a top.</p><h3>WHERE IT'S SOLD</h3><table><thead><tr><th>Shop</th><th>District</th><th>What's on the rail</th></tr></thead><tbody><tr><td>Jinguji Floor</td><td>Downtown</td><td>Overlook, Gilt &amp; Candle, Jinguji</td></tr><tr><td>The View Atrium</td><td>Corporate Plaza</td><td>Overlook, Quorum</td></tr><tr><td>Bulwark Concourse</td><td>Wellsprings</td><td>Dryside, Quorum</td></tr><tr><td>Roundabout Stall</td><td>Kabuki</td><td>Anything Kitsch, and whatever fell off something</td></tr><tr><td>Sonora Sunday</td><td>Vista del Rey</td><td>Gilt &amp; Candle, Dryside</td></tr><tr><td>Eden Plaza Surplus</td><td>Occupied Zone</td><td>Neo-Militarism by the crate, marks filed off</td></tr><tr><td>The Commons Swap</td><td>Rancho Coronado</td><td>Entropism and Kitsch, for trade</td></tr><tr><td>Camp Tailgate</td><td>The Badlands</td><td>Mile Marker. Nomads, or friends of Nomads</td></tr></tbody></table><h3>WHAT'S IN THE BAG? (1D12)</h3><table><thead><tr><th>Roll</th><th>You find</th></tr></thead><tbody><tr><td>1</td><td>Dryside Haze Mask (10eb).</td></tr><tr><td>2</td><td>Dryside Work Gloves (10eb).</td></tr><tr><td>3</td><td>Dryside Platform Scarf (10eb).</td></tr><tr><td>4</td><td>Dryside Drizzle Shell (50eb).</td></tr><tr><td>5</td><td>Secondhand Sun Odd Boots (Free).</td></tr><tr><td>6</td><td>Secondhand Sun Banner Shirt (Free).</td></tr><tr><td>7</td><td>Quorum Minutes Shirt (50eb).</td></tr><tr><td>8</td><td>Fixie Courier Vest (50eb).</td></tr><tr><td>9</td><td>Zetatech Demo Shirt (20eb).</td></tr><tr><td>10</td><td>A piece of some crew's colors. The GM picks whose, and how recently they lost it.</td></tr><tr><td>11</td><td>Gilt &amp; Candle Offering Chain (5,000eb). Probably stolen.</td></tr><tr><td>12</td><td>A corporate jacket with the name tag still on.</td></tr></tbody></table>",
+        "format": 1,
+        "markdown": null
+      },
+      "sort": 1100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "src": null,
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "system": {}
+    },
+    {
+      "_id": "Yaqc1fytSabC3GXa",
+      "_key": "!journal.pages!YtJNRTdvVsDsPn0X.Yaqc1fytSabC3GXa",
+      "name": "FOR THE GM",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p><em>THE WHOLE CHAPTER ON ONE PAGE</em></p><table><thead><tr><th>Question</th><th>Answer</th></tr></thead><tbody><tr><td>Do they fit?</td><td>District number × pieces. +4 fits: +1 Conversation, Persuasion, Bribery, Trading. −4 stands out: your call, usually DV +2</td></tr><tr><td>Who do they look like?</td><td>Two pieces and a third of the outfit in the colors, plus one real sign</td></tr><tr><td>Can they get in?</td><td>No broken rule: in. Slightly off: COOL + Wardrobe &amp; Style, DV9/13/15/17 by dress level. Broken rule: out</td></tr><tr><td>Can they pass?</td><td>COOL + Acting. Against Perception, add the costume (+2 to −4, +1 for a full set). Against Human Perception, don't</td></tr><tr><td>Is it their face?</td><td>COOL + Personal Grooming, +2 with a Disguise Kit</td></tr><tr><td>Do they look dangerous?</td><td>Two of: heavy weapons, obvious armor, combat chrome. +1 Facedown</td></tr><tr><td>Is it a fake?</td><td>DV13 street, DV17 premium</td></tr><tr><td>Who can find them?</td><td>Perception DV17 plain, 15, 13 loud, 9 billboard</td></tr></tbody></table><p><strong>When not to use it.</strong> Don't check fit for every noodle order. Check it when the crew arrives somewhere new, when they want something from someone, and when they've dressed for the job and deserve to have it matter.</p><p><strong>Give, don't take.</strong> The best use of this chapter is saying yes. A player who describes the coat should get the +1.</p><p><strong>With Foundry.</strong> The Neon Style 2070 module ships everything in this supplement: factions, districts, venues, both drops and the two roll tables. Turn on <em>2070 mode</em> in its settings to set Style Over All's 2045 gangs and districts aside; the same button brings them back. Two numbers differ slightly from the page, because the module has its own scale: a fake is found at 12 or 16 rather than DV13 or DV17 (Style Over All's Tuning tab can change that), and door and mending rolls are up to you: the module says how a door sees them, and leaves the dice to the table.</p>",
+        "format": 1,
+        "markdown": null
+      },
+      "sort": 1200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "src": null,
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "system": {}
+    }
+  ]
+}

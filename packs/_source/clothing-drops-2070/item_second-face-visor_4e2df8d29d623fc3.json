@@ -1,0 +1,63 @@
+{
+  "_id": "4e2df8d29d623fc3",
+  "_key": "!items!4e2df8d29d623fc3",
+  "name": "Loudmouth Second Face Visor",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/loudmouth-01/second-face-visor.svg",
+  "system": {
+    "description": {
+      "value": "<p>Big cartoon eyes play over yours and blink when they feel like it. It hides your eyes. It doesn't hide your face, whatever the seller tells you.</p>"
+    },
+    "type": "glasses",
+    "style": "genericChic",
+    "brand": "Loudmouth",
+    "price": {
+      "market": 20
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "8ec744d84ce176b1",
+  "sort": 700,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "loudmouth-01",
+        "scSlot": "glasses",
+        "iconKind": "glasses-visor",
+        "brand": "loudmouth",
+        "colors": {
+          "primary": "#00e5d0",
+          "accent": "#ffe14d"
+        },
+        "vibe": {
+          "cute": 1,
+          "eerie": 1
+        },
+        "formality": 1,
+        "pattern": "holo",
+        "layer": 1,
+        "faction": {
+          "g4": 20
+        }
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "kitsch",
+        "faction": "mox"
+      }
+    }
+  }
+}

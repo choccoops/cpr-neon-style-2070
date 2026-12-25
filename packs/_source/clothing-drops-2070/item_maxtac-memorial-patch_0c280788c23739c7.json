@@ -1,0 +1,55 @@
+{
+  "_id": "0c280788c23739c7",
+  "_key": "!items!0c280788c23739c7",
+  "name": "MaxTac Memorial Patch",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/maxtac-memorial-patch.svg",
+  "system": {
+    "description": {
+      "value": "<p>A black patch with a red bar and a date. Civilians sell them outside funerals. Cops notice who's wearing one, and don't like most of the answers.</p>"
+    },
+    "type": "hats",
+    "style": "gangColors",
+    "price": {
+      "market": 10
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 5600,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "patch",
+        "iconKind": "patch",
+        "colors": {
+          "primary": "#111111",
+          "accent": "#c8102e"
+        },
+        "vibe": {
+          "menacing": 1
+        },
+        "formality": 2,
+        "layer": 1
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "gangColors"
+      }
+    }
+  }
+}

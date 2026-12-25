@@ -1,0 +1,66 @@
+{
+  "_id": "7024540fa5b928e6",
+  "_key": "!items!7024540fa5b928e6",
+  "name": "Loudmouth Echo Jacket",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/loudmouth-01/echo-jacket.svg",
+  "system": {
+    "description": {
+      "value": "<p>Volume bars run down both sleeves and jump with the noise of the street. Stand by a speaker and you light the wall. Stand very still in an alley and they show your breathing.</p>"
+    },
+    "type": "jacket",
+    "style": "urbanFlash",
+    "brand": "Loudmouth",
+    "price": {
+      "market": 500
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "8ec744d84ce176b1",
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "loudmouth-01",
+        "scSlot": "jacket",
+        "iconKind": "jacket-techwear",
+        "brand": "loudmouth",
+        "colors": {
+          "primary": "#ff3fa4",
+          "accent": "#00e5d0"
+        },
+        "vibe": {
+          "flashy": 2,
+          "cool": 1
+        },
+        "formality": 2,
+        "fit": "oversized",
+        "pattern": "glitch",
+        "material": "smart",
+        "layer": 3,
+        "faction": {
+          "g4": 40,
+          "the_mox": 20
+        }
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "neoKitsch",
+        "faction": "mox"
+      }
+    }
+  }
+}

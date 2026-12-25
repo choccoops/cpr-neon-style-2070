@@ -1,0 +1,58 @@
+{
+  "_id": "e1af3af6ef92a52b",
+  "_key": "!items!e1af3af6ef92a52b",
+  "name": "Mile Marker Road Goggles",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/road-goggles.svg",
+  "system": {
+    "description": {
+      "value": "<p>Amber lenses in a machined frame. They cut the glare and make every sunset look like the end of something.</p>"
+    },
+    "type": "glasses",
+    "style": "nomadLeathers",
+    "brand": "Mile Marker",
+    "price": {
+      "market": 0
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 3200,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "glasses",
+        "iconKind": "glasses-goggles",
+        "brand": "mile_marker",
+        "colors": {
+          "primary": "#2a2622",
+          "accent": "#d09a3a"
+        },
+        "vibe": {
+          "rugged": 1,
+          "cool": 1
+        },
+        "formality": 1,
+        "layer": 1
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "nomadLeathers"
+      }
+    }
+  }
+}

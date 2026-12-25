@@ -1,0 +1,57 @@
+{
+  "_id": "79bd310011ac3293",
+  "_key": "!items!79bd310011ac3293",
+  "name": "Dryside Puddle Boots",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/puddle-boots.svg",
+  "system": {
+    "description": {
+      "value": "<p>Rubber to the shin. You can walk through whatever that is without having to know.</p>"
+    },
+    "type": "footwear",
+    "style": "genericChic",
+    "brand": "Dryside",
+    "price": {
+      "market": 20
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 500,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "boots",
+        "iconKind": "boots",
+        "brand": "dryside",
+        "colors": {
+          "primary": "#2b2f36",
+          "accent": "#ffd23f"
+        },
+        "vibe": {
+          "rugged": 1
+        },
+        "formality": 1,
+        "layer": 1
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "kitsch"
+      }
+    }
+  }
+}

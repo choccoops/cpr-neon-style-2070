@@ -1,0 +1,60 @@
+{
+  "_id": "2c4315b42ad95810",
+  "_key": "!items!2c4315b42ad95810",
+  "name": "Gilt & Candle Procession Dress",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/procession-dress.svg",
+  "system": {
+    "description": {
+      "value": "<p>One long wrap of crimson with a gold hem that brushes the floor. You don't walk in it so much as arrive.</p>"
+    },
+    "type": "top",
+    "style": "urbanFlash",
+    "brand": "Gilt & Candle",
+    "price": {
+      "market": 550
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 1700,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "dress",
+        "iconKind": "dress-wrap",
+        "brand": "gilt_and_candle",
+        "colors": {
+          "primary": "#8e1b3a",
+          "accent": "#d4a53a"
+        },
+        "vibe": {
+          "elegant": 2,
+          "sexy": 1
+        },
+        "formality": 3,
+        "fit": "tailored",
+        "material": "silk",
+        "layer": 1
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "neoKitsch"
+      }
+    }
+  }
+}

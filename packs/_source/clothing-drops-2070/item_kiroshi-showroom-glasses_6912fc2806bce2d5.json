@@ -1,0 +1,59 @@
+{
+  "_id": "6912fc2806bce2d5",
+  "_key": "!items!6912fc2806bce2d5",
+  "name": "Kiroshi Showroom Glasses",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/kiroshi-showroom-glasses.svg",
+  "system": {
+    "description": {
+      "value": "<p>The display frame from a Kiroshi counter, with that shimmer on the glass and no optics behind it. You see exactly as well as you did before.</p>"
+    },
+    "type": "glasses",
+    "style": "urbanFlash",
+    "price": {
+      "market": 500
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 5400,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "glasses",
+        "iconKind": "glasses",
+        "colors": {
+          "primary": "#0ea5e9",
+          "accent": "#e5e7eb"
+        },
+        "vibe": {
+          "cool": 1,
+          "elegant": 1
+        },
+        "formality": 2,
+        "layer": 1,
+        "faction": {
+          "charter_hill_consortium": 40
+        }
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "neoKitsch"
+      }
+    }
+  }
+}

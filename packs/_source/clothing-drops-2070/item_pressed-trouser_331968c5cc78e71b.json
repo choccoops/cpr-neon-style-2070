@@ -1,0 +1,58 @@
+{
+  "_id": "331968c5cc78e71b",
+  "_key": "!items!331968c5cc78e71b",
+  "name": "Quorum Pressed Trouser",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/pressed-trouser.svg",
+  "system": {
+    "description": {
+      "value": "<p>The crease is woven in and will outlive you. The pockets are sewn shut until you cut them, because Quorum has opinions.</p>"
+    },
+    "type": "bottoms",
+    "style": "businesswear",
+    "brand": "Quorum",
+    "price": {
+      "market": 500
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 1100,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "pants",
+        "iconKind": "pants-slacks",
+        "brand": "quorum",
+        "colors": {
+          "primary": "#1c1f26",
+          "accent": "#3a4252"
+        },
+        "vibe": {
+          "sharp": 1
+        },
+        "formality": 3,
+        "fit": "tailored",
+        "layer": 1
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "neoMilitarism"
+      }
+    }
+  }
+}

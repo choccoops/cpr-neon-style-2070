@@ -1,0 +1,60 @@
+{
+  "_id": "902ad842779be6d4",
+  "_key": "!items!902ad842779be6d4",
+  "name": "Muse Roller Toga",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/muse-roller-toga.svg",
+  "system": {
+    "description": {
+      "value": "<p>A white toga pinned with gold and cut short enough to skate in. The Muses will tell you which of the nine you are. Don't argue.</p>"
+    },
+    "type": "top",
+    "style": "gangColors",
+    "price": {
+      "market": 70
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 4100,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "robe",
+        "iconKind": "dress-wrap",
+        "colors": {
+          "primary": "#ffffff",
+          "accent": "#d4a53a"
+        },
+        "vibe": {
+          "flashy": 2,
+          "elegant": 1
+        },
+        "formality": 2,
+        "layer": 1,
+        "faction": {
+          "the_muses": 55
+        }
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "gangColors",
+        "faction": "animals"
+      }
+    }
+  }
+}

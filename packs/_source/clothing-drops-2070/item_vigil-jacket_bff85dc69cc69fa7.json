@@ -1,0 +1,59 @@
+{
+  "_id": "bff85dc69cc69fa7",
+  "_key": "!items!bff85dc69cc69fa7",
+  "name": "Gilt & Candle Vigil Jacket",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/vigil-jacket.svg",
+  "system": {
+    "description": {
+      "value": "<p>A wine-dark bomber with gold thread flames climbing from the cuffs. The embroidery is done by hand, by women who also do your cousin's christening gown.</p>"
+    },
+    "type": "jacket",
+    "style": "urbanFlash",
+    "brand": "Gilt & Candle",
+    "price": {
+      "market": 500
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 1600,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "jacket",
+        "iconKind": "jacket-bomber",
+        "brand": "gilt_and_candle",
+        "colors": {
+          "primary": "#5b1030",
+          "accent": "#d4a53a"
+        },
+        "vibe": {
+          "flashy": 1,
+          "elegant": 1
+        },
+        "formality": 2,
+        "material": "silk",
+        "layer": 3
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "neoKitsch"
+      }
+    }
+  }
+}

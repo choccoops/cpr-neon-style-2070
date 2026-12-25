@@ -1,0 +1,62 @@
+{
+  "_id": "5a372c962fbdec3e",
+  "_key": "!items!5a372c962fbdec3e",
+  "name": "Loudmouth Cans",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/loudmouth-01/cans.svg",
+  "system": {
+    "description": {
+      "value": "<p>Headphones with nothing in them but a light ring. Your music is in your head anyway. These are so other people know.</p>"
+    },
+    "type": "hats",
+    "style": "genericChic",
+    "brand": "Loudmouth",
+    "price": {
+      "market": 10
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "8ec744d84ce176b1",
+  "sort": 600,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "loudmouth-01",
+        "scSlot": "hat",
+        "iconKind": "headphones",
+        "brand": "loudmouth",
+        "colors": {
+          "primary": "#00e5d0",
+          "accent": "#ff3fa4"
+        },
+        "vibe": {
+          "cute": 1,
+          "cool": 1
+        },
+        "formality": 1,
+        "layer": 1,
+        "faction": {
+          "g4": 40
+        }
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "kitsch",
+        "faction": "mox"
+      }
+    }
+  }
+}

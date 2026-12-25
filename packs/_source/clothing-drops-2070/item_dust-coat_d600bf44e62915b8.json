@@ -1,0 +1,59 @@
+{
+  "_id": "d600bf44e62915b8",
+  "_key": "!items!d600bf44e62915b8",
+  "name": "Mile Marker Dust Coat",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/dust-coat.svg",
+  "system": {
+    "description": {
+      "value": "<p>Long enough to sleep in, slit high enough to drive in. The stitching at the hem says which camp, if you know how to read it.</p>"
+    },
+    "type": "jacket",
+    "style": "nomadLeathers",
+    "brand": "Mile Marker",
+    "price": {
+      "market": 0
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 2800,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "coat",
+        "iconKind": "coat-duster",
+        "brand": "mile_marker",
+        "colors": {
+          "primary": "#8a6a45",
+          "accent": "#3d3428"
+        },
+        "vibe": {
+          "rugged": 2
+        },
+        "formality": 1,
+        "fit": "loose",
+        "condition": "worn",
+        "layer": 4
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "nomadLeathers"
+      }
+    }
+  }
+}

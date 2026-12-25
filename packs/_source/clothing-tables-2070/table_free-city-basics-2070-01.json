@@ -1,0 +1,213 @@
+{
+  "_id": "e26541f516255bcc",
+  "_key": "!tables!e26541f516255bcc",
+  "name": "What's in the bag?",
+  "img": "icons/svg/d20-black.svg",
+  "description": "<p>A bag of clothes from a locker, a back seat or somebody who won't be needing it.</p>",
+  "formula": "1d12",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "night-city-style-over-all": {
+      "drop": "free-city-basics-2070-01",
+      "release": "1.0.0"
+    }
+  },
+  "results": [
+    {
+      "_id": "9b2bb8e8b8316555",
+      "type": "document",
+      "name": "Dryside Haze Mask",
+      "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/haze-mask.svg",
+      "description": "",
+      "documentUuid": "Compendium.cpr-neon-style-2070.clothing-drops-2070.Item.9294e4a11d1d7dbe",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!e26541f516255bcc.9b2bb8e8b8316555"
+    },
+    {
+      "_id": "1254a89335cda5d3",
+      "type": "document",
+      "name": "Dryside Work Gloves",
+      "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/work-gloves.svg",
+      "description": "",
+      "documentUuid": "Compendium.cpr-neon-style-2070.clothing-drops-2070.Item.a84dbd84f407c6cc",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!e26541f516255bcc.1254a89335cda5d3"
+    },
+    {
+      "_id": "b1711cc6a3b99a11",
+      "type": "document",
+      "name": "Dryside Platform Scarf",
+      "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/platform-scarf.svg",
+      "description": "",
+      "documentUuid": "Compendium.cpr-neon-style-2070.clothing-drops-2070.Item.9d7a8666c9410ca7",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!e26541f516255bcc.b1711cc6a3b99a11"
+    },
+    {
+      "_id": "b7716ceb8e10aea4",
+      "type": "document",
+      "name": "Dryside Drizzle Shell",
+      "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/drizzle-shell.svg",
+      "description": "",
+      "documentUuid": "Compendium.cpr-neon-style-2070.clothing-drops-2070.Item.a99f40051a724783",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!e26541f516255bcc.b7716ceb8e10aea4"
+    },
+    {
+      "_id": "a9f816df1c9d0508",
+      "type": "document",
+      "name": "Secondhand Sun Odd Boots",
+      "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/odd-boots.svg",
+      "description": "",
+      "documentUuid": "Compendium.cpr-neon-style-2070.clothing-drops-2070.Item.9a9cd8a16d790708",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!e26541f516255bcc.a9f816df1c9d0508"
+    },
+    {
+      "_id": "bce69a493b63d4f5",
+      "type": "document",
+      "name": "Secondhand Sun Banner Shirt",
+      "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/banner-shirt.svg",
+      "description": "",
+      "documentUuid": "Compendium.cpr-neon-style-2070.clothing-drops-2070.Item.040466c339dd7a42",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!e26541f516255bcc.bce69a493b63d4f5"
+    },
+    {
+      "_id": "b825a7045f6014a4",
+      "type": "document",
+      "name": "Quorum Minutes Shirt",
+      "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/minutes-shirt.svg",
+      "description": "",
+      "documentUuid": "Compendium.cpr-neon-style-2070.clothing-drops-2070.Item.f0e92dfd11b8317b",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!e26541f516255bcc.b825a7045f6014a4"
+    },
+    {
+      "_id": "8aa338f9f7c32afd",
+      "type": "document",
+      "name": "Fixie Courier Vest",
+      "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/fixie-courier-vest.svg",
+      "description": "",
+      "documentUuid": "Compendium.cpr-neon-style-2070.clothing-drops-2070.Item.b518bcfad616c12a",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!e26541f516255bcc.8aa338f9f7c32afd"
+    },
+    {
+      "_id": "161446c23cfd4e29",
+      "type": "document",
+      "name": "Zetatech Demo Shirt",
+      "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/zetatech-demo-shirt.svg",
+      "description": "",
+      "documentUuid": "Compendium.cpr-neon-style-2070.clothing-drops-2070.Item.269a05dc597af800",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!e26541f516255bcc.161446c23cfd4e29"
+    },
+    {
+      "_id": "6b7a3bc556cd8e12",
+      "type": "text",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "description": "A piece of some crew's colors. The GM picks whose, and how recently they lost it.",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!e26541f516255bcc.6b7a3bc556cd8e12"
+    },
+    {
+      "_id": "f93033c0f28fd201",
+      "type": "document",
+      "name": "Gilt & Candle Offering Chain",
+      "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/offering-chain.svg",
+      "description": "Probably stolen.",
+      "documentUuid": "Compendium.cpr-neon-style-2070.clothing-drops-2070.Item.fef0dba776f9f818",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!e26541f516255bcc.f93033c0f28fd201"
+    },
+    {
+      "_id": "461fb8675f2fae9d",
+      "type": "text",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "description": "A corporate jacket with the name tag still on.",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!e26541f516255bcc.461fb8675f2fae9d"
+    }
+  ]
+}

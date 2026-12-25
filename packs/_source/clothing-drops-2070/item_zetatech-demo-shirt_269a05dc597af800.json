@@ -1,0 +1,58 @@
+{
+  "_id": "269a05dc597af800",
+  "_key": "!items!269a05dc597af800",
+  "name": "Zetatech Demo Shirt",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/zetatech-demo-shirt.svg",
+  "system": {
+    "description": {
+      "value": "<p>Teal, soft, printed with the name of a product that was recalled. Zetatech gave away ten thousand. You can't have paid for it, and yet.</p>"
+    },
+    "type": "top",
+    "style": "genericChic",
+    "price": {
+      "market": 20
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 5300,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "shirt",
+        "iconKind": "shirt",
+        "colors": {
+          "primary": "#2dd4bf",
+          "accent": "#111827"
+        },
+        "vibe": {
+          "cute": 1
+        },
+        "formality": 1,
+        "layer": 1,
+        "faction": {
+          "zetatech": 40
+        }
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "kitsch"
+      }
+    }
+  }
+}

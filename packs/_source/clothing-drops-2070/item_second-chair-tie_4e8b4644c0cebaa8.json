@@ -1,0 +1,58 @@
+{
+  "_id": "4e8b4644c0cebaa8",
+  "_key": "!items!4e8b4644c0cebaa8",
+  "name": "Quorum Second Chair Tie",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/second-chair-tie.svg",
+  "system": {
+    "description": {
+      "value": "<p>Dark red silk, for whoever sits beside the person who matters. It breaks away under load, after an incident nobody at Quorum will discuss.</p>"
+    },
+    "type": "hats",
+    "style": "businesswear",
+    "brand": "Quorum",
+    "price": {
+      "market": 500
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 1300,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "tie",
+        "iconKind": "tie",
+        "brand": "quorum",
+        "colors": {
+          "primary": "#7a1f2b",
+          "accent": "#1c1f26"
+        },
+        "vibe": {
+          "sharp": 1
+        },
+        "formality": 3,
+        "material": "silk",
+        "layer": 1
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "neoMilitarism"
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "_id": "78ef51e727f31613",
+  "_key": "!items!78ef51e727f31613",
+  "name": "Calaverita Bone Mask",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/calaverita-bone-mask.svg",
+  "system": {
+    "description": {
+      "value": "<p>A white sugar-skull half-mask, painted with pink flowers round the eyes. For when there isn't time to do the face properly, and an apology to the grandmother who'd say there's always time.</p>"
+    },
+    "type": "hats",
+    "style": "gangColors",
+    "price": {
+      "market": 10
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 4700,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "mask",
+        "iconKind": "mask",
+        "colors": {
+          "primary": "#ffffff",
+          "accent": "#e0457b"
+        },
+        "vibe": {
+          "eerie": 1,
+          "cute": 1
+        },
+        "formality": 2,
+        "layer": 2,
+        "faction": {
+          "las_calaveritas": 55,
+          "valentinos": 20
+        }
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "gangColors",
+        "faction": "valentinos"
+      }
+    }
+  }
+}

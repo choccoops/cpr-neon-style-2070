@@ -1,0 +1,59 @@
+{
+  "_id": "60c068b1a80c7f0a",
+  "_key": "!items!60c068b1a80c7f0a",
+  "name": "Secondhand Sun Lifejacket",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/lifejacket.svg",
+  "system": {
+    "description": {
+      "value": "<p>Hotel stock, faded orange, foam gone flat. It won't keep you afloat any more. It's still warm.</p>"
+    },
+    "type": "jacket",
+    "style": "bagLadyChic",
+    "brand": "Secondhand Sun",
+    "price": {
+      "market": 0
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 2400,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "vest",
+        "iconKind": "vest-puffer",
+        "brand": "secondhand_sun",
+        "colors": {
+          "primary": "#e07b39",
+          "accent": "#6b6f73"
+        },
+        "vibe": {
+          "scrappy": 1,
+          "rugged": 1
+        },
+        "formality": 1,
+        "condition": "worn",
+        "layer": 2
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "entropism"
+      }
+    }
+  }
+}

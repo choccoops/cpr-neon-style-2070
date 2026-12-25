@@ -1,0 +1,57 @@
+{
+  "_id": "a84dbd84f407c6cc",
+  "_key": "!items!a84dbd84f407c6cc",
+  "name": "Dryside Work Gloves",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/work-gloves.svg",
+  "system": {
+    "description": {
+      "value": "<p>Rubber palms, canvas backs. Good for crates and engines. Good for not leaving prints, though the packet doesn't mention it.</p>"
+    },
+    "type": "hats",
+    "style": "genericChic",
+    "brand": "Dryside",
+    "price": {
+      "market": 10
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 700,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "gloves",
+        "iconKind": "gloves",
+        "brand": "dryside",
+        "colors": {
+          "primary": "#6b5b45",
+          "accent": "#2b2f36"
+        },
+        "vibe": {
+          "rugged": 1
+        },
+        "formality": 1,
+        "layer": 1
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "kitsch"
+      }
+    }
+  }
+}

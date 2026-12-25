@@ -1,0 +1,8 @@
+/* 2070 mode window. Foundry's own colours, with the family's pink for "on". */
+.neon-style-2070 .ns-mode { display: flex; flex-direction: column; gap: 0.6rem; }
+.neon-style-2070 .ns-mode p { margin: 0; }
+.neon-style-2070 .ns-state { font-size: 1.15rem; font-weight: bold; }
+.neon-style-2070 .ns-state.ns-on i { color: #ff2a6d; }
+.neon-style-2070 .ns-warn { border-left: 3px solid #ff2a6d; padding-left: 0.6rem; }
+.neon-style-2070 .form-footer { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.neon-style-2070 .form-footer button { flex: 1 1 8rem; }

@@ -1,0 +1,59 @@
+{
+  "_id": "b18cbe3f97fcfd2d",
+  "_key": "!items!b18cbe3f97fcfd2d",
+  "name": "Quorum Standing Collar Coat",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/standing-collar-coat.svg",
+  "system": {
+    "description": {
+      "value": "<p>The collar holds your chin up for you. Wear it into a lobby and people assume the meeting can't start yet.</p>"
+    },
+    "type": "jacket",
+    "style": "businesswear",
+    "brand": "Quorum",
+    "price": {
+      "market": 500
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 900,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "coat",
+        "iconKind": "jacket-highcollar",
+        "brand": "quorum",
+        "colors": {
+          "primary": "#1c1f26",
+          "accent": "#8c96a3"
+        },
+        "vibe": {
+          "sharp": 2,
+          "menacing": 1
+        },
+        "formality": 3,
+        "fit": "tailored",
+        "layer": 4
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "neoMilitarism"
+      }
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "_id": "040466c339dd7a42",
+  "_key": "!items!040466c339dd7a42",
+  "name": "Secondhand Sun Banner Shirt",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/banner-shirt.svg",
+  "system": {
+    "description": {
+      "value": "<p>A shirt made out of a resort's opening-day banner. Yours says GRAND OPEN. Somebody else has the ING.</p>"
+    },
+    "type": "top",
+    "style": "bagLadyChic",
+    "brand": "Secondhand Sun",
+    "price": {
+      "market": 0
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 2300,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "shirt",
+        "iconKind": "shirt",
+        "brand": "secondhand_sun",
+        "colors": {
+          "primary": "#d46a3a",
+          "accent": "#4f7d7a"
+        },
+        "vibe": {
+          "scrappy": 1,
+          "rebel": 1
+        },
+        "formality": 1,
+        "condition": "worn",
+        "layer": 1
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "entropism"
+      }
+    }
+  }
+}

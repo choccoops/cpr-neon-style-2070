@@ -1,0 +1,59 @@
+{
+  "_id": "7f1ca85bb9cd03e1",
+  "_key": "!items!7f1ca85bb9cd03e1",
+  "name": "Delamain Guest Umbrella Coat",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/delamain-guest-umbrella-coat.svg",
+  "system": {
+    "description": {
+      "value": "<p>Black, with a pale blue lining and a hood like a small umbrella. Delamain lends them to stranded fares. It remembers every one, and is too polite to mention it more than twice a year.</p>"
+    },
+    "type": "jacket",
+    "style": "businesswear",
+    "price": {
+      "market": 500
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 5500,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "coat",
+        "iconKind": "coat",
+        "colors": {
+          "primary": "#111111",
+          "accent": "#7dd3fc"
+        },
+        "vibe": {
+          "elegant": 1,
+          "sharp": 1
+        },
+        "formality": 3,
+        "layer": 4,
+        "faction": {
+          "delamain": 40
+        }
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "neoMilitarism"
+      }
+    }
+  }
+}

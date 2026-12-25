@@ -1,0 +1,60 @@
+{
+  "_id": "b518bcfad616c12a",
+  "_key": "!items!b518bcfad616c12a",
+  "name": "Fixie Courier Vest",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/fixie-courier-vest.svg",
+  "system": {
+    "description": {
+      "value": "<p>Hi-vis yellow with Fixie's wheel on the back. The one badge most turf lets through, because everybody is waiting for a parcel. Couriers take it badly if you use it for anything else.</p>"
+    },
+    "type": "jacket",
+    "style": "genericChic",
+    "price": {
+      "market": 50
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 4300,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "vest",
+        "iconKind": "vest-hivis",
+        "colors": {
+          "primary": "#d6ff3f",
+          "accent": "#1a1a1a"
+        },
+        "vibe": {
+          "rugged": 1,
+          "cool": 1
+        },
+        "formality": 1,
+        "material": "reflective",
+        "layer": 2,
+        "faction": {
+          "fixies_couriers": 55
+        }
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "kitsch"
+      }
+    }
+  }
+}

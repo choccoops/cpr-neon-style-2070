@@ -1,0 +1,58 @@
+{
+  "_id": "6e9e2938f392acfe",
+  "_key": "!items!6e9e2938f392acfe",
+  "name": "Gilt & Candle Wax-Drip Heels",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/wax-drip-heels.svg",
+  "system": {
+    "description": {
+      "value": "<p>Resin runs down each heel like candle wax caught mid-drip. They look as if they'll melt before midnight. You'll go first.</p>"
+    },
+    "type": "footwear",
+    "style": "urbanFlash",
+    "brand": "Gilt & Candle",
+    "price": {
+      "market": 500
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 1900,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "shoes",
+        "iconKind": "shoes-heels",
+        "brand": "gilt_and_candle",
+        "colors": {
+          "primary": "#f1e3c6",
+          "accent": "#d4a53a"
+        },
+        "vibe": {
+          "sexy": 1,
+          "flashy": 1
+        },
+        "formality": 3,
+        "layer": 1
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "neoKitsch"
+      }
+    }
+  }
+}

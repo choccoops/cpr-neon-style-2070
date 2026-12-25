@@ -1,0 +1,59 @@
+{
+  "_id": "76f512a70a490bda",
+  "_key": "!items!76f512a70a490bda",
+  "name": "Quorum Lobby Boot",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/lobby-boot.svg",
+  "system": {
+    "description": {
+      "value": "<p>Quiet on marble. The sole was tuned for it. On gravel they sound like anybody's boots.</p>"
+    },
+    "type": "footwear",
+    "style": "businesswear",
+    "brand": "Quorum",
+    "price": {
+      "market": 500
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 1200,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "boots",
+        "iconKind": "boots",
+        "brand": "quorum",
+        "colors": {
+          "primary": "#0d0f13",
+          "accent": "#3a4252"
+        },
+        "vibe": {
+          "sharp": 1,
+          "menacing": 1
+        },
+        "formality": 3,
+        "material": "leather",
+        "layer": 1
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "neoMilitarism"
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "_id": "d29642c4f5ab248a",
+  "_key": "!items!d29642c4f5ab248a",
+  "name": "Dryside Thermal Under",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/thermal-under.svg",
+  "system": {
+    "description": {
+      "value": "<p>A gray base layer that keeps you warm in an unheated flat. Nobody has ever complimented one, and everybody owns two.</p>"
+    },
+    "type": "top",
+    "style": "genericChic",
+    "brand": "Dryside",
+    "price": {
+      "market": 20
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 600,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "undershirt",
+        "iconKind": "tank",
+        "brand": "dryside",
+        "colors": {
+          "primary": "#8c96a3",
+          "accent": "#d9dde2"
+        },
+        "formality": 1,
+        "fit": "slim",
+        "material": "knit",
+        "layer": 0
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "kitsch"
+      }
+    }
+  }
+}

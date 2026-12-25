@@ -1,0 +1,61 @@
+{
+  "_id": "327fba7e2753b4f1",
+  "_key": "!items!327fba7e2753b4f1",
+  "name": "Usagi Moon-Silver Kimono",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/usagi-moon-silver-kimono.svg",
+  "system": {
+    "description": {
+      "value": "<p>Moon-silver silk, folded and tied without one crease out of place. A white rabbit runs along the hem and always seems to be a step ahead of you.</p>"
+    },
+    "type": "top",
+    "style": "urbanFlash",
+    "price": {
+      "market": 550
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 3700,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "robe",
+        "iconKind": "robe-kimono",
+        "colors": {
+          "primary": "#c9ced8",
+          "accent": "#6e7480"
+        },
+        "vibe": {
+          "elegant": 2,
+          "eerie": 1
+        },
+        "formality": 4,
+        "fit": "tailored",
+        "material": "silk",
+        "layer": 1,
+        "faction": {
+          "usagi": 55
+        }
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "neoKitsch"
+      }
+    }
+  }
+}

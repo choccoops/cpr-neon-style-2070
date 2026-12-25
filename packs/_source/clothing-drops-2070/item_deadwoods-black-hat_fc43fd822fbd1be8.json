@@ -1,0 +1,60 @@
+{
+  "_id": "fc43fd822fbd1be8",
+  "_key": "!items!fc43fd822fbd1be8",
+  "name": "DeadWoods Black Hat",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/deadwoods-black-hat.svg",
+  "system": {
+    "description": {
+      "value": "<p>A black cowboy hat with a red band. Taking one off a DeadWood is a declaration of war, or a proposal.</p>"
+    },
+    "type": "hats",
+    "style": "gangColors",
+    "price": {
+      "market": 10
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 3900,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "hat",
+        "iconKind": "hat-cowboy",
+        "colors": {
+          "primary": "#1a1a1a",
+          "accent": "#b22234"
+        },
+        "vibe": {
+          "menacing": 1,
+          "cool": 1
+        },
+        "formality": 2,
+        "layer": 1,
+        "faction": {
+          "deadwoods": 40
+        }
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "gangColors",
+        "faction": "sixth-street"
+      }
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "_id": "4b3b534fcdf2b549",
+  "_key": "!items!4b3b534fcdf2b549",
+  "name": "Danger Gal Paw Badge",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/danger-gal-paw-badge.svg",
+  "system": {
+    "description": {
+      "value": "<p>An enamel paw in pink and black, with a license number under it. Yours has a number too. It belongs to somebody, and she'd like it back.</p>"
+    },
+    "type": "hats",
+    "style": "businesswear",
+    "price": {
+      "market": 500
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 4900,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "badge",
+        "iconKind": "pin",
+        "colors": {
+          "primary": "#ff5fa2",
+          "accent": "#111111"
+        },
+        "vibe": {
+          "cute": 1,
+          "sharp": 1
+        },
+        "formality": 2,
+        "print": "paw",
+        "layer": 1,
+        "faction": {
+          "danger_gal": 55
+        }
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "neoMilitarism"
+      }
+    }
+  }
+}

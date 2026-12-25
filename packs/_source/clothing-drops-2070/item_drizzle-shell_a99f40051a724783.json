@@ -1,0 +1,59 @@
+{
+  "_id": "a99f40051a724783",
+  "_key": "!items!a99f40051a724783",
+  "name": "Dryside Drizzle Shell",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/drizzle-shell.svg",
+  "system": {
+    "description": {
+      "value": "<p>A yellow raincoat rated for a decade of Night City weather, or two years of actual Night City weather.</p>"
+    },
+    "type": "jacket",
+    "style": "genericChic",
+    "brand": "Dryside",
+    "price": {
+      "market": 50
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "coat",
+        "iconKind": "coat-raincoat",
+        "brand": "dryside",
+        "colors": {
+          "primary": "#ffd23f",
+          "accent": "#2b2f36"
+        },
+        "vibe": {
+          "cool": 1
+        },
+        "formality": 1,
+        "fit": "loose",
+        "material": "ripstop",
+        "layer": 4
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "kitsch"
+      }
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "_id": "7d6ee19cfb7b1ec7",
+  "_key": "!items!7d6ee19cfb7b1ec7",
+  "name": "Overlook Quiet Shirt",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/quiet-shirt.svg",
+  "system": {
+    "description": {
+      "value": "<p>No logo, no pattern, no visible seams. People who know will know. People who don't will wonder why you're smiling.</p>"
+    },
+    "type": "top",
+    "style": "highFashion",
+    "brand": "Overlook",
+    "price": {
+      "market": 500
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 3600,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "shirt",
+        "iconKind": "shirt",
+        "brand": "overlook",
+        "colors": {
+          "primary": "#f4f1ea",
+          "accent": "#c7d3ff"
+        },
+        "vibe": {
+          "elegant": 1,
+          "cool": 1
+        },
+        "formality": 3,
+        "fit": "tailored",
+        "material": "silk",
+        "layer": 1
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "highFashion"
+      }
+    }
+  }
+}

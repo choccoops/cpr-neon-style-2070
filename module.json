@@ -1,0 +1,116 @@
+{
+  "id": "cpr-neon-style-2070",
+  "title": "Neon Style 2070: Style Over All in the Free City",
+  "description": "Brings Night City: Style Over All into the 2070 setting: its gangs, crews, corporations, districts and doors, two clothing drops, and a 2070 mode that sets the built-in 2045 content aside and puts it back in one click.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Neon Style 2070 contributors"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "cyberpunk-red-core",
+        "type": "system",
+        "compatibility": {
+          "minimum": "0.93.0",
+          "verified": "0.93.2"
+        }
+      }
+    ],
+    "requires": [
+      {
+        "id": "night-city-style-over-all",
+        "type": "module",
+        "compatibility": {
+          "minimum": "0.2.0",
+          "verified": "0.2.3"
+        },
+        "reason": "Reads the clothes. This module only gives it 2070 to read them against."
+      }
+    ],
+    "recommends": [
+      {
+        "id": "cpr-neon-hub",
+        "type": "module",
+        "reason": "Keeps the consequences: Street Cred, Standing, Heat and shopping. Its 2070 styles are on every item here."
+      },
+      {
+        "id": "cpr-neon-market",
+        "type": "module",
+        "reason": "Themed shops to sell the drops from."
+      },
+      {
+        "id": "cpr-neon-combat-manager",
+        "type": "module",
+        "reason": "The city map the venues and Security Codes come from."
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "styles": [
+    "styles/neon-style-2070.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "packs": [
+    {
+      "name": "clothing-drops-2070",
+      "label": "Clothing Drops 2070",
+      "path": "packs/clothing-drops-2070",
+      "type": "Item",
+      "system": "cyberpunk-red-core",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "clothing-tables-2070",
+      "label": "Clothing Drop Tables 2070",
+      "path": "packs/clothing-tables-2070",
+      "type": "RollTable",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "style-over-all-2070",
+      "label": "Style Over All in 2070",
+      "path": "packs/style-over-all-2070",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Neon Style 2070",
+      "sorting": "m",
+      "color": "#ff2a6d",
+      "packs": [
+        "clothing-drops-2070",
+        "clothing-tables-2070",
+        "style-over-all-2070"
+      ]
+    }
+  ],
+  "license": "LICENSE",
+  "readme": "README.md",
+  "changelog": "CHANGELOG.md"
+}

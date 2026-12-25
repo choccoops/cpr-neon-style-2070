@@ -1,0 +1,4207 @@
+{
+  "format": "ncsoa-content-pack",
+  "version": 1,
+  "id": "night-city-2070",
+  "name": "Night City 2070",
+  "release": "1.0.0",
+  "note": "The Free City's gangs, crews, corporations, districts and doors. Unofficial fan content for a private campaign.",
+  "custom": {
+    "factions": {
+      "tyger_claws": {
+        "label": "Tyger Claws",
+        "archetype": "gang_organized",
+        "rivals": [
+          "the_mox"
+        ],
+        "allies": [
+          "kimen_gumi",
+          "red_lanterns"
+        ],
+        "styleModifiers": {
+          "urbanFlash": 0.1,
+          "genericChic": 0.075,
+          "gangColors": 0.075
+        },
+        "chromeOverride": "visible_chrome",
+        "disguiseDifficulty": 2,
+        "palette": [
+          "#ff0033",
+          "#ff2a6d",
+          "#111111"
+        ],
+        "identifiers": "Tyger tattoos, neon-lit jackets, katanas.",
+        "description": "Japantown's landlords and Kabuki's toll collectors. They dress for the street they own, and the street is lit in red.",
+        "signature": {
+          "motifs": [
+            "tyger",
+            "tygers",
+            "tiger",
+            "katana"
+          ],
+          "pieces": [],
+          "brands": [],
+          "chrome": [],
+          "notes": ""
+        },
+        "homebrew": true
+      },
+      "kimen_gumi": {
+        "label": "Kimen-Gumi",
+        "archetype": "gang_organized",
+        "rivals": [
+          "the_mox",
+          "g4"
+        ],
+        "allies": [
+          "tyger_claws"
+        ],
+        "styleModifiers": {
+          "gangColors": 0.163,
+          "urbanFlash": 0.088
+        },
+        "chromeOverride": "visible_chrome",
+        "disguiseDifficulty": 2,
+        "palette": [
+          "#c8102e",
+          "#111111",
+          "#f2f2f2"
+        ],
+        "identifiers": "Demon masks and dark jackets.",
+        "description": "The Claws' licensed muscle in Kabuki. The mask means you're talking to the badge and the gang at once.",
+        "signature": {
+          "motifs": [
+            "kimen-gumi",
+            "oni",
+            "demon mask"
+          ],
+          "pieces": [],
+          "brands": [],
+          "chrome": [],
+          "notes": ""
+        },
+        "homebrew": true
+      },
+      "maelstrom": {
+        "label": "Maelstrom",
+        "archetype": "gang_cult_chrome",
+        "rivals": [
+          "scavvers",
+          "ncpd"
+        ],
+        "allies": [
+          "rust_choir"
+        ],
+        "styleModifiers": {
+          "bagLadyChic": 0.1,
+          "gangColors": 0.075,
+          "genericChic": 0.075
+        },
+        "chromeOverride": "visible_chrome",
+        "disguiseDifficulty": 2,
+        "palette": [
+          "#cc0000",
+          "#1a1a1a",
+          "#8c8c8c"
+        ],
+        "identifiers": "Chrome showing on purpose, red optics, gang marks etched into the metal.",
+        "description": "Northside's chrome cult. The clothes are there to frame the metal, and the metal is there to frighten you.",
+        "signature": {
+          "motifs": [
+            "maelstrom",
+            "etched",
+            "red optics",
+            "scrap plates"
+          ],
+          "pieces": [
+            {
+              "garment": "harness",
+              "style": "bagLadyChic",
+              "note": "a scrap harness"
+            }
+          ],
+          "brands": [],
+          "chrome": [
+            "borgware"
+          ],
+          "notes": ""
+        },
+        "homebrew": true
+      },
+      "valentinos": {
+        "label": "Valentinos",
+        "archetype": "gang_organized",
+        "rivals": [
+          "sixth_street"
+        ],
+        "allies": [
+          "las_calaveritas",
+          "princesses_of_justice"
+        ],
+        "styleModifiers": {
+          "urbanFlash": 0.113,
+          "gangColors": 0.088,
+          "genericChic": 0.05
+        },
+        "disguiseDifficulty": 2,
+        "palette": [
+          "#d4a53a",
+          "#8e1b3a",
+          "#111111"
+        ],
+        "identifiers": "Gold, saints, Santa Muerte and good manners.",
+        "description": "Heywood's family. Pressed shirts, real gold and a saint for every occasion. They notice if you're rude, and if you're scruffy.",
+        "signature": {
+          "motifs": [
+            "valentinos",
+            "valentino",
+            "santa muerte",
+            "saint",
+            "saints"
+          ],
+          "pieces": [
+            {
+              "garment": "chain",
+              "style": "gangColors",
+              "note": "a gold chain"
+            }
+          ],
+          "brands": [],
+          "chrome": [],
+          "notes": ""
+        },
+        "homebrew": true
+      },
+      "sixth_street": {
+        "label": "6th Street",
+        "archetype": "gang_militia",
+        "rivals": [
+          "valentinos",
+          "aldecaldos"
+        ],
+        "allies": [
+          "deadwoods"
+        ],
+        "styleModifiers": {
+          "businesswear": 0.125,
+          "gangColors": 0.075,
+          "bagLadyChic": 0.05
+        },
+        "disguiseDifficulty": 1,
+        "palette": [
+          "#b22234",
+          "#3c3b6e",
+          "#6b7050"
+        ],
+        "identifiers": "Old American flags, surplus camo and unit patches from wars nobody else remembers.",
+        "description": "Santo Domingo's veterans, and the kids who wish they were. The uniform is surplus. The conviction isn't.",
+        "signature": {
+          "motifs": [
+            "6th street",
+            "old glory",
+            "american flag",
+            "old flag",
+            "unit patch",
+            "unit patches"
+          ],
+          "pieces": [],
+          "brands": [],
+          "chrome": [],
+          "notes": ""
+        },
+        "homebrew": true
+      },
+      "the_mox": {
+        "label": "The Mox",
+        "archetype": "gang_booster",
+        "rivals": [
+          "tyger_claws"
+        ],
+        "allies": [
+          "g4"
+        ],
+        "styleModifiers": {
+          "genericChic": 0.125,
+          "gangColors": 0.075,
+          "urbanFlash": 0.05
+        },
+        "disguiseDifficulty": 2,
+        "palette": [
+          "#ff3fa4",
+          "#111111",
+          "#7b2cbf"
+        ],
+        "identifiers": "Pink hair, punk leather, Lizzie's face on a patch, and very good boots.",
+        "description": "Working people who armed themselves. The patch is a promise that somebody will come if you scream.",
+        "signature": {
+          "motifs": [
+            "mox",
+            "lizzie",
+            "lizzie's"
+          ],
+          "pieces": [],
+          "brands": [],
+          "chrome": [],
+          "notes": ""
+        },
+        "homebrew": true
+      },
+      "animals": {
+        "label": "Animals",
+        "archetype": "gang_booster",
+        "rivals": [],
+        "allies": [
+          "the_muses"
+        ],
+        "styleModifiers": {
+          "bagLadyChic": 0.125,
+          "genericChic": 0.075,
+          "gangColors": 0.05
+        },
+        "chromeOverride": "bioware",
+        "disguiseDifficulty": 3,
+        "palette": [
+          "#6b3f1d",
+          "#1a1a1a",
+          "#c9a26b"
+        ],
+        "identifiers": "Huge. Frames, Grafted Muscle, and animal names.",
+        "description": "Gym packs who grow the armor instead of buying it. You can copy the tank top. You can't copy the neck.",
+        "signature": {
+          "motifs": [
+            "animals",
+            "animal name",
+            "pack's animal",
+            "claw",
+            "fang"
+          ],
+          "pieces": [],
+          "brands": [],
+          "chrome": [],
+          "notes": "Colours are this pack's proposal; the books don't give them."
+        },
+        "homebrew": true
+      },
+      "voodoo_boys": {
+        "label": "Voodoo Boys",
+        "archetype": "techie_netrunner",
+        "rivals": [
+          "barghest",
+          "netwatch"
+        ],
+        "allies": [
+          "dirty_hippies"
+        ],
+        "styleModifiers": {
+          "bagLadyChic": 0.15,
+          "genericChic": 0.1
+        },
+        "chromeOverride": "hidden_chrome",
+        "disguiseDifficulty": 3,
+        "palette": [
+          "#1f3d36",
+          "#111111",
+          "#c9b48a"
+        ],
+        "identifiers": "Nothing you would notice. That's the tell.",
+        "description": "Pacifica's Haitian netrunners. Without a veve on show, treat a match as a hunch and let the GM decide.",
+        "signature": {
+          "motifs": [
+            "veve",
+            "veves"
+          ],
+          "pieces": [],
+          "brands": [],
+          "chrome": [],
+          "notes": "Colours are this pack's proposal; the books don't give them."
+        },
+        "homebrew": true
+      },
+      "barghest": {
+        "label": "Barghest Militia",
+        "archetype": "gang_militia",
+        "rivals": [
+          "voodoo_boys",
+          "arasaka"
+        ],
+        "allies": [
+          "barghest_pups"
+        ],
+        "styleModifiers": {
+          "businesswear": 0.175,
+          "gangColors": 0.075
+        },
+        "disguiseDifficulty": 3,
+        "palette": [
+          "#4b5340",
+          "#111111",
+          "#8c1c13"
+        ],
+        "identifiers": "NUSA uniforms with the flags cut off and a black dog's head on the shoulder.",
+        "description": "Hansen's holdouts in the Occupied Zone. It's a real army's uniform with the army removed.",
+        "signature": {
+          "motifs": [
+            "barghest",
+            "black dog",
+            "flag cut off",
+            "flags cut off"
+          ],
+          "pieces": [],
+          "brands": [],
+          "chrome": [],
+          "notes": ""
+        },
+        "homebrew": true
+      },
+      "scavvers": {
+        "label": "Scavengers",
+        "archetype": "streetrat_scavver",
+        "rivals": [
+          "maelstrom",
+          "trauma_team",
+          "ncpd"
+        ],
+        "allies": [],
+        "styleModifiers": {
+          "bagLadyChic": 0.2,
+          "genericChic": 0.05
+        },
+        "chromeOverride": "visible_chrome",
+        "disguiseDifficulty": 1,
+        "palette": [
+          "#5b5148",
+          "#7a1f1f",
+          "#9aa07a"
+        ],
+        "identifiers": "Surgical aprons, and kit that used to be several other people's.",
+        "description": "They sell chrome and didn't buy it. Reading as one of them is dangerous everywhere, including at home.",
+        "signature": {
+          "motifs": [
+            "surgical",
+            "scavengers",
+            "scavs"
+          ],
+          "pieces": [
+            {
+              "garment": "apron",
+              "style": "bagLadyChic",
+              "note": "a surgical apron"
+            }
+          ],
+          "brands": [],
+          "chrome": [],
+          "notes": "Colours are this pack's proposal; the books don't give them."
+        },
+        "homebrew": true
+      },
+      "aldecaldos": {
+        "label": "Aldecaldos",
+        "archetype": "nomad_clan",
+        "rivals": [
+          "badlands_wraiths",
+          "sixth_street"
+        ],
+        "allies": [],
+        "styleModifiers": {
+          "nomadLeathers": 0.225,
+          "bagLadyChic": 0.025
+        },
+        "disguiseDifficulty": 2,
+        "palette": [
+          "#8a6a45",
+          "#b8472a",
+          "#2a2622"
+        ],
+        "identifiers": "Family patches, dusters and a shemagh for the grit.",
+        "description": "The family the city's trade depends on. Patches are given. Wearing one you weren't given is a debt.",
+        "signature": {
+          "motifs": [
+            "aldecaldo",
+            "aldecaldos"
+          ],
+          "pieces": [],
+          "brands": [],
+          "chrome": [],
+          "notes": "Colours are this pack's proposal; the books don't give them."
+        },
+        "homebrew": true
+      },
+      "badlands_wraiths": {
+        "label": "Wraiths",
+        "archetype": "nomad_raider",
+        "rivals": [
+          "aldecaldos"
+        ],
+        "allies": [],
+        "styleModifiers": {
+          "nomadLeathers": 0.125,
+          "bagLadyChic": 0.075,
+          "gangColors": 0.05
+        },
+        "chromeOverride": "visible_chrome",
+        "disguiseDifficulty": 2,
+        "palette": [
+          "#111111",
+          "#8c8c8c",
+          "#7a1f1f"
+        ],
+        "identifiers": "Bone paint, and jackets with the family patches torn off.",
+        "description": "Raiders the families threw out. The pale square where a patch used to be tells you more than the paint does.",
+        "signature": {
+          "motifs": [
+            "wraiths",
+            "bones",
+            "bone-paint",
+            "skull"
+          ],
+          "pieces": [],
+          "brands": [],
+          "chrome": [],
+          "notes": "Colours are this pack's proposal; the books don't give them."
+        },
+        "homebrew": true
+      },
+      "afterlife_regulars": {
+        "label": "Afterlife",
+        "archetype": "solo_merc",
+        "rivals": [],
+        "allies": [],
+        "styleModifiers": {
+          "urbanFlash": 0.1,
+          "genericChic": 0.075,
+          "businesswear": 0.075
+        },
+        "disguiseDifficulty": 3,
+        "palette": [
+          "#16a34a",
+          "#111111",
+          "#c0c4c8"
+        ],
+        "identifiers": "No uniform. A keepsake somebody vouched for, sometimes.",
+        "description": "Edgerunners who drink where the legends are buried. Reputation gets you read as one of them. Clothes don't.",
+        "signature": {
+          "motifs": [
+            "afterlife"
+          ],
+          "pieces": [],
+          "brands": [],
+          "chrome": [],
+          "notes": "Colours are this pack's proposal; the books don't give them."
+        },
+        "homebrew": true
+      },
+      "ncpd": {
+        "label": "NCPD",
+        "archetype": "lawman_beat",
+        "rivals": [
+          "maelstrom",
+          "scavvers"
+        ],
+        "allies": [
+          "max_tac"
+        ],
+        "styleModifiers": {
+          "businesswear": 0.2,
+          "genericChic": 0.05
+        },
+        "disguiseDifficulty": 3,
+        "palette": [
+          "#1f3a93",
+          "#111111",
+          "#d1d5db"
+        ],
+        "identifiers": "Navy uniform, vest, badge.",
+        "description": "The city's police, where the contract says so. The badge does the work; a blue jacket alone gets you a second look.",
+        "signature": {
+          "motifs": [
+            "ncpd",
+            "precinct"
+          ],
+          "pieces": [
+            {
+              "garment": "badge",
+              "style": "businesswear",
+              "note": "a badge"
+            }
+          ],
+          "brands": [],
+          "chrome": [],
+          "notes": "Colours are this pack's proposal; the books don't give them."
+        },
+        "homebrew": true
+      },
+      "max_tac": {
+        "label": "MaxTac",
+        "archetype": "lawman_trauma",
+        "rivals": [],
+        "allies": [
+          "ncpd"
+        ],
+        "styleModifiers": {
+          "businesswear": 0.25
+        },
+        "chromeOverride": "combat_chrome",
+        "disguiseDifficulty": 3,
+        "palette": [
+          "#111111",
+          "#c8102e",
+          "#3a4252"
+        ],
+        "identifiers": "Full kit or nothing.",
+        "description": "Psycho Squad. No single garment reads as MaxTac, and nobody wearing the whole kit needs to be read.",
+        "signature": {
+          "motifs": [],
+          "pieces": [],
+          "brands": [],
+          "chrome": [],
+          "notes": "Colours are this pack's proposal; the books don't give them."
+        },
+        "homebrew": true
+      },
+      "arasaka": {
+        "label": "Arasaka",
+        "archetype": "corpo_suit",
+        "rivals": [
+          "militech",
+          "barghest"
+        ],
+        "allies": [],
+        "styleModifiers": {
+          "businesswear": 0.175,
+          "highFashion": 0.075
+        },
+        "chromeOverride": "hidden_chrome",
+        "disguiseDifficulty": 3,
+        "palette": [
+          "#111111",
+          "#c8102e",
+          "#e8eaed"
+        ],
+        "identifiers": "High collars and the three-branch crest.",
+        "description": "Back in the city by treaty, on its own soil at the Waterfront. Black, severe, and buttoned to the throat.",
+        "signature": {
+          "motifs": [
+            "arasaka"
+          ],
+          "pieces": [],
+          "brands": [
+            "arasaka"
+          ],
+          "chrome": [],
+          "notes": "Colours are this pack's proposal; the books don't give them."
+        },
+        "homebrew": true
+      },
+      "militech": {
+        "label": "Militech",
+        "archetype": "corpo_security",
+        "rivals": [
+          "arasaka"
+        ],
+        "allies": [
+          "lazarus"
+        ],
+        "styleModifiers": {
+          "businesswear": 0.225,
+          "highFashion": 0.025
+        },
+        "chromeOverride": "hidden_chrome",
+        "disguiseDifficulty": 3,
+        "palette": [
+          "#4b5340",
+          "#1c1f26",
+          "#d6b35a"
+        ],
+        "identifiers": "Service jackets and dog tags on people with desks.",
+        "description": "Lost the war for the city and kept an office in it. Everyone there dresses as if the recall order is in the post.",
+        "signature": {
+          "motifs": [
+            "militech",
+            "dog tags"
+          ],
+          "pieces": [],
+          "brands": [
+            "militech"
+          ],
+          "chrome": [],
+          "notes": "Colours are this pack's proposal; the books don't give them."
+        },
+        "homebrew": true
+      },
+      "kang_tao": {
+        "label": "Kang Tao",
+        "archetype": "corpo_suit",
+        "rivals": [
+          "biotechnica",
+          "night_corp",
+          "petrochem"
+        ],
+        "allies": [],
+        "styleModifiers": {
+          "businesswear": 0.15,
+          "highFashion": 0.1
+        },
+        "chromeOverride": "hidden_chrome",
+        "disguiseDifficulty": 2,
+        "palette": [
+          "#0b6e4f",
+          "#d4a53a",
+          "#111111"
+        ],
+        "identifiers": "Mandarin collars and gold trim.",
+        "description": "Smart guns and smarter tailoring. New money on the Plaza, dressed like the oldest.",
+        "signature": {
+          "motifs": [
+            "kang tao"
+          ],
+          "pieces": [],
+          "brands": [],
+          "chrome": [],
+          "notes": "Colours are this pack's proposal; the books don't give them."
+        },
+        "homebrew": true
+      },
+      "biotechnica": {
+        "label": "Biotechnica",
+        "archetype": "techie_corpo",
+        "rivals": [
+          "kang_tao",
+          "night_corp",
+          "petrochem"
+        ],
+        "allies": [],
+        "styleModifiers": {
+          "businesswear": 0.15,
+          "urbanFlash": 0.1
+        },
+        "chromeOverride": "hidden_chrome",
+        "disguiseDifficulty": 2,
+        "palette": [
+          "#3fae5a",
+          "#e8eaed",
+          "#1c1f26"
+        ],
+        "identifiers": "Lab coats and a leaf pin.",
+        "description": "White coats, green badges, and boots that have been somewhere worse.",
+        "signature": {
+          "motifs": [
+            "biotechnica",
+            "green-badged",
+            "leaf pin"
+          ],
+          "pieces": [],
+          "brands": [],
+          "chrome": [],
+          "notes": "Colours are this pack's proposal; the books don't give them."
+        },
+        "homebrew": true
+      },
+      "night_corp": {
+        "label": "Night Corp",
+        "archetype": "corpo_suit",
+        "rivals": [
+          "kang_tao",
+          "biotechnica",
+          "petrochem"
+        ],
+        "allies": [
+          "ncpd"
+        ],
+        "styleModifiers": {
+          "urbanFlash": 0.125,
+          "businesswear": 0.125
+        },
+        "chromeOverride": "hidden_chrome",
+        "disguiseDifficulty": 2,
+        "palette": [
+          "#1b2a6b",
+          "#111111",
+          "#9fb4ff"
+        ],
+        "identifiers": "Midnight blazers with a night-sky lining.",
+        "description": "The city's caretaker, by its own account. Friendly blue, no name badge.",
+        "signature": {
+          "motifs": [
+            "night corp",
+            "crescent"
+          ],
+          "pieces": [],
+          "brands": [],
+          "chrome": [],
+          "notes": "Colours are this pack's proposal; the books don't give them."
+        },
+        "homebrew": true
+      },
+      "petrochem": {
+        "label": "Petrochem",
+        "archetype": "corpo_suit",
+        "rivals": [
+          "kang_tao",
+          "biotechnica",
+          "night_corp"
+        ],
+        "allies": [],
+        "styleModifiers": {
+          "businesswear": 0.2,
+          "highFashion": 0.05
+        },
+        "chromeOverride": "hidden_chrome",
+        "disguiseDifficulty": 2,
+        "palette": [
+          "#e07b00",
+          "#1c1f26",
+          "#f2f2f2"
+        ],
+        "identifiers": "Field coveralls below, good suits above, a fuel-drop pin on both.",
+        "description": "CHOOH2 and everything that burns it. Orange on the site, charcoal in the lift.",
+        "signature": {
+          "motifs": [
+            "petrochem",
+            "fuel-drop"
+          ],
+          "pieces": [],
+          "brands": [],
+          "chrome": [],
+          "notes": "Colours are this pack's proposal; the books don't give them."
+        },
+        "homebrew": true
+      },
+      "lazarus": {
+        "label": "Lazarus",
+        "archetype": "corpo_security",
+        "rivals": [],
+        "allies": [
+          "militech"
+        ],
+        "styleModifiers": {
+          "businesswear": 0.25
+        },
+        "disguiseDifficulty": 2,
+        "palette": [
+          "#2b2f36",
+          "#9aa0a6",
+          "#b22234"
+        ],
+        "identifiers": "Gray contractor kit and an ID lanyard.",
+        "description": "Hired soldiers on North Oak's gates. The gray is on purpose: you're meant to remember the client.",
+        "signature": {
+          "motifs": [
+            "lazarus"
+          ],
+          "pieces": [],
+          "brands": [],
+          "chrome": [],
+          "notes": "Colours are this pack's proposal; the books don't give them."
+        },
+        "homebrew": true
+      },
+      "trauma_team": {
+        "label": "Trauma Team",
+        "archetype": "lawman_trauma",
+        "rivals": [
+          "scavvers",
+          "maelstrom"
+        ],
+        "allies": [],
+        "styleModifiers": {
+          "businesswear": 0.25
+        },
+        "disguiseDifficulty": 3,
+        "palette": [
+          "#e8eaed",
+          "#2fae66",
+          "#c8102e"
+        ],
+        "identifiers": "Flight jumpsuits and the cross.",
+        "description": "Medics with a gunship. People move out of the way of the jacket, which is why people steal the jacket.",
+        "signature": {
+          "motifs": [
+            "trauma team"
+          ],
+          "pieces": [],
+          "brands": [],
+          "chrome": [],
+          "notes": "Colours are this pack's proposal; the books don't give them."
+        },
+        "homebrew": true
+      },
+      "network54": {
+        "label": "Network 54",
+        "archetype": "media_anchor",
+        "rivals": [],
+        "allies": [],
+        "styleModifiers": {
+          "urbanFlash": 0.163,
+          "highFashion": 0.088
+        },
+        "chromeOverride": "hidden_chrome",
+        "disguiseDifficulty": 1,
+        "palette": [
+          "#1f3a93",
+          "#f2f2f2",
+          "#e11d48"
+        ],
+        "identifiers": "A blazer, a mic and a logo pin.",
+        "description": "The news, or the version with a sponsor. Everyone dresses for a camera that might turn round.",
+        "signature": {
+          "motifs": [
+            "network 54"
+          ],
+          "pieces": [],
+          "brands": [],
+          "chrome": [],
+          "notes": "Colours are this pack's proposal; the books don't give them."
+        },
+        "homebrew": true
+      },
+      "zetatech": {
+        "label": "Zetatech",
+        "archetype": "techie_corpo",
+        "rivals": [],
+        "allies": [],
+        "styleModifiers": {
+          "genericChic": 0.163,
+          "businesswear": 0.088
+        },
+        "disguiseDifficulty": 1,
+        "palette": [
+          "#2dd4bf",
+          "#111827",
+          "#e5e7eb"
+        ],
+        "identifiers": "Demo-day shirts and lanyards.",
+        "description": "Hardware people who never stopped dressing for the launch event.",
+        "signature": {
+          "motifs": [
+            "zetatech"
+          ],
+          "pieces": [],
+          "brands": [],
+          "chrome": [],
+          "notes": "Colours are this pack's proposal; the books don't give them."
+        },
+        "homebrew": true
+      },
+      "charter_hill_consortium": {
+        "label": "Charter Hill consortium",
+        "archetype": "techie_corpo",
+        "rivals": [],
+        "allies": [],
+        "styleModifiers": {
+          "businesswear": 0.163,
+          "urbanFlash": 0.088
+        },
+        "chromeOverride": "display_chrome",
+        "disguiseDifficulty": 2,
+        "palette": [
+          "#0ea5e9",
+          "#e5e7eb",
+          "#111827"
+        ],
+        "identifiers": "Showroom glasses, visitor badges and immaculate chrome.",
+        "description": "Kiroshi, Dynalar and Rocklin, who share a hill and a security bill. Staff wear the product.",
+        "signature": {
+          "motifs": [
+            "kiroshi",
+            "dynalar",
+            "rocklin"
+          ],
+          "pieces": [],
+          "brands": [
+            "kiroshi"
+          ],
+          "chrome": [
+            "display_chrome"
+          ],
+          "notes": "Colours are this pack's proposal; the books don't give them."
+        },
+        "homebrew": true
+      },
+      "delamain": {
+        "label": "Delamain",
+        "archetype": "courier_driver",
+        "rivals": [],
+        "allies": [],
+        "styleModifiers": {
+          "businesswear": 0.25
+        },
+        "disguiseDifficulty": 1,
+        "palette": [
+          "#111111",
+          "#7dd3fc",
+          "#e5e7eb"
+        ],
+        "identifiers": "A guest coat, lent to a passenger.",
+        "description": "The staff are cabs. Anyone dressed as Delamain is a customer who kept the coat.",
+        "signature": {
+          "motifs": [
+            "delamain"
+          ],
+          "pieces": [],
+          "brands": [],
+          "chrome": [],
+          "notes": "Colours are this pack's proposal; the books don't give them."
+        },
+        "homebrew": true
+      },
+      "danger_gal": {
+        "label": "Danger Gal",
+        "archetype": "corpo_agent",
+        "rivals": [],
+        "allies": [],
+        "styleModifiers": {
+          "businesswear": 0.163,
+          "genericChic": 0.088
+        },
+        "disguiseDifficulty": 2,
+        "palette": [
+          "#ff5fa2",
+          "#111111",
+          "#f2f2f2"
+        ],
+        "identifiers": "Pink-and-black armorjack, cat-ear headsets and paw badges.",
+        "description": "Detectives in cat ears. The costume is a joke, and the license under it isn't.",
+        "signature": {
+          "motifs": [
+            "danger gal",
+            "cat-ear",
+            "paw",
+            "cat's eye"
+          ],
+          "pieces": [],
+          "brands": [],
+          "chrome": [],
+          "notes": ""
+        },
+        "homebrew": true
+      },
+      "continental_brands": {
+        "label": "Continental Brands",
+        "archetype": "corpo_suit",
+        "rivals": [],
+        "allies": [],
+        "styleModifiers": {
+          "genericChic": 0.163,
+          "businesswear": 0.088
+        },
+        "chromeOverride": "hidden_chrome",
+        "disguiseDifficulty": 1,
+        "palette": [
+          "#e11d48",
+          "#facc15",
+          "#f2f2f2"
+        ],
+        "identifiers": "Mascot pins and promo jackets.",
+        "description": "Kibble, but cheerful. The uniform is a coupon you can wear.",
+        "signature": {
+          "motifs": [
+            "continental brands",
+            "mascot"
+          ],
+          "pieces": [],
+          "brands": [],
+          "chrome": [],
+          "notes": "Colours are this pack's proposal; the books don't give them."
+        },
+        "homebrew": true
+      },
+      "netwatch": {
+        "label": "NetWatch",
+        "archetype": "techie_corponet",
+        "rivals": [
+          "voodoo_boys"
+        ],
+        "allies": [],
+        "styleModifiers": {
+          "businesswear": 0.25
+        },
+        "chromeOverride": "hidden_chrome",
+        "disguiseDifficulty": 3,
+        "palette": [
+          "#0f172a",
+          "#38bdf8",
+          "#9aa0a6"
+        ],
+        "identifiers": "A plain coat with no logo.",
+        "description": "Net police with nobody's permission. If you spotted one, they let you.",
+        "signature": {
+          "motifs": [
+            "netwatch"
+          ],
+          "pieces": [],
+          "brands": [],
+          "chrome": [],
+          "notes": "Colours are this pack's proposal; the books don't give them."
+        },
+        "homebrew": true
+      },
+      "g4": {
+        "label": "G4",
+        "archetype": "gang_party",
+        "rivals": [
+          "usagi",
+          "kimen_gumi"
+        ],
+        "allies": [
+          "the_mox"
+        ],
+        "styleModifiers": {
+          "genericChic": 0.163,
+          "urbanFlash": 0.088
+        },
+        "disguiseDifficulty": 1,
+        "palette": [
+          "#ff3fa4",
+          "#00e5d0",
+          "#ffe14d"
+        ],
+        "identifiers": "Jet skates, big headphones and Tokyo pop streetwear.",
+        "description": "Kabuki's rooftop crew and the Mox's little sisters. You hear the music before you see the paint.",
+        "signature": {
+          "motifs": [
+            "g4",
+            "jet skates",
+            "spray can",
+            "spray cans",
+            "anime"
+          ],
+          "pieces": [],
+          "brands": [
+            "loudmouth"
+          ],
+          "chrome": [],
+          "notes": ""
+        },
+        "homebrew": true
+      },
+      "usagi": {
+        "label": "Usagi",
+        "archetype": "gang_poser",
+        "rivals": [
+          "g4"
+        ],
+        "allies": [],
+        "styleModifiers": {
+          "urbanFlash": 0.163,
+          "highFashion": 0.088
+        },
+        "chromeOverride": "fashionware",
+        "disguiseDifficulty": 2,
+        "palette": [
+          "#c9ced8",
+          "#6e7480",
+          "#111111"
+        ],
+        "identifiers": "Bunny Exotics, every one: immaculate kimono or black suits in white, gray and moon-silver.",
+        "description": "Soft fur, long ears, perfect tailoring. Nobody who has met them makes the joke twice.",
+        "signature": {
+          "motifs": [
+            "usagi",
+            "rabbit",
+            "moon-silver"
+          ],
+          "pieces": [
+            {
+              "garment": "robe",
+              "style": "urbanFlash",
+              "note": "an immaculate kimono"
+            }
+          ],
+          "brands": [],
+          "chrome": [],
+          "notes": ""
+        },
+        "homebrew": true
+      },
+      "deadwoods": {
+        "label": "DeadWoods",
+        "archetype": "gang_poser",
+        "rivals": [],
+        "allies": [
+          "sixth_street"
+        ],
+        "styleModifiers": {
+          "gangColors": 0.163,
+          "businesswear": 0.088
+        },
+        "disguiseDifficulty": 1,
+        "palette": [
+          "#6b4a2f",
+          "#1a1a1a",
+          "#b22234"
+        ],
+        "identifiers": "Black hats and long riding coats.",
+        "description": "A posse without a horse between them. 6th Street finds them funny and useful, in that order.",
+        "signature": {
+          "motifs": [
+            "deadwoods",
+            "cowboy",
+            "long rider"
+          ],
+          "pieces": [],
+          "brands": [],
+          "chrome": [],
+          "notes": ""
+        },
+        "homebrew": true
+      },
+      "princesses_of_justice": {
+        "label": "Princesses of Justice",
+        "archetype": "gang_poser",
+        "rivals": [],
+        "allies": [
+          "valentinos"
+        ],
+        "styleModifiers": {
+          "gangColors": 0.163,
+          "urbanFlash": 0.088
+        },
+        "disguiseDifficulty": 1,
+        "palette": [
+          "#ff8ad8",
+          "#ffd700",
+          "#8fd3ff"
+        ],
+        "identifiers": "Heroine costumes and tiaras.",
+        "description": "They fight abusers in full costume. The costume is how people know who to run to.",
+        "signature": {
+          "motifs": [
+            "princess",
+            "princesses",
+            "tiara"
+          ],
+          "pieces": [],
+          "brands": [],
+          "chrome": [],
+          "notes": ""
+        },
+        "homebrew": true
+      },
+      "the_muses": {
+        "label": "Muses",
+        "archetype": "gang_party",
+        "rivals": [],
+        "allies": [
+          "animals"
+        ],
+        "styleModifiers": {
+          "gangColors": 0.163,
+          "genericChic": 0.088
+        },
+        "disguiseDifficulty": 1,
+        "palette": [
+          "#ffffff",
+          "#d4a53a",
+          "#ff7a59"
+        ],
+        "identifiers": "Togas, big hair and roller skates.",
+        "description": "Disco goddesses on wheels, with Animals for friends. It works better than it sounds.",
+        "signature": {
+          "motifs": [
+            "muse",
+            "muses",
+            "toga"
+          ],
+          "pieces": [],
+          "brands": [],
+          "chrome": [],
+          "notes": ""
+        },
+        "homebrew": true
+      },
+      "dirty_hippies": {
+        "label": "Dirty Hippies",
+        "archetype": "gang_party",
+        "rivals": [],
+        "allies": [
+          "voodoo_boys"
+        ],
+        "styleModifiers": {
+          "bagLadyChic": 0.163,
+          "genericChic": 0.088
+        },
+        "disguiseDifficulty": 1,
+        "palette": [
+          "#7a4fbf",
+          "#5fbf6a",
+          "#e0a030"
+        ],
+        "identifiers": "Tie-dye, beads and patience.",
+        "description": "Mellow as ever, and armed. Pacifica's oldest party, still going.",
+        "signature": {
+          "motifs": [
+            "hippie",
+            "hippies",
+            "tie-dye",
+            "beads"
+          ],
+          "pieces": [],
+          "brands": [],
+          "chrome": [],
+          "notes": "Colours are this pack's proposal; the books don't give them."
+        },
+        "homebrew": true
+      },
+      "fixies_couriers": {
+        "label": "Fixie's Couriers",
+        "archetype": "courier_runner",
+        "rivals": [],
+        "allies": [],
+        "styleModifiers": {
+          "genericChic": 0.163,
+          "bagLadyChic": 0.088
+        },
+        "disguiseDifficulty": 1,
+        "palette": [
+          "#d6ff3f",
+          "#1a1a1a",
+          "#f2f2f2"
+        ],
+        "identifiers": "A hi-vis vest and a bike.",
+        "description": "Every gang needs parcels moved, so most turf lets the vest through. Most.",
+        "signature": {
+          "motifs": [
+            "fixie",
+            "fixie's"
+          ],
+          "pieces": [],
+          "brands": [],
+          "chrome": [],
+          "notes": ""
+        },
+        "homebrew": true
+      },
+      "rust_choir": {
+        "label": "Rust Choir",
+        "archetype": "gang_cult_chrome",
+        "rivals": [],
+        "allies": [
+          "maelstrom"
+        ],
+        "styleModifiers": {
+          "bagLadyChic": 0.163,
+          "gangColors": 0.088
+        },
+        "chromeOverride": "visible_chrome",
+        "disguiseDifficulty": 2,
+        "palette": [
+          "#8a4b2a",
+          "#8c8c8c",
+          "#1a1a1a"
+        ],
+        "identifiers": "Throat speakers, and chrome left to rust.",
+        "description": "They sing through salvaged grilles. Maelstrom thinks they're practising to be Maelstrom, and isn't wrong.",
+        "signature": {
+          "motifs": [
+            "rust choir",
+            "throat grille",
+            "throat speaker"
+          ],
+          "pieces": [],
+          "brands": [],
+          "chrome": [],
+          "notes": ""
+        },
+        "homebrew": true
+      },
+      "red_lanterns": {
+        "label": "Red Lanterns",
+        "archetype": "gang_booster",
+        "rivals": [],
+        "allies": [
+          "tyger_claws"
+        ],
+        "styleModifiers": {
+          "gangColors": 0.163,
+          "urbanFlash": 0.088
+        },
+        "disguiseDifficulty": 1,
+        "palette": [
+          "#c8102e",
+          "#111111",
+          "#ffb347"
+        ],
+        "identifiers": "Bike jackets with a lantern on the back.",
+        "description": "Riders who want to be Claws and are being allowed to try.",
+        "signature": {
+          "motifs": [
+            "red lantern",
+            "red lanterns",
+            "lantern"
+          ],
+          "pieces": [],
+          "brands": [],
+          "chrome": [],
+          "notes": ""
+        },
+        "homebrew": true
+      },
+      "barghest_pups": {
+        "label": "Pups",
+        "archetype": "gang_militia",
+        "rivals": [],
+        "allies": [
+          "barghest"
+        ],
+        "styleModifiers": {
+          "gangColors": 0.163,
+          "businesswear": 0.088
+        },
+        "disguiseDifficulty": 1,
+        "palette": [
+          "#4b5340",
+          "#111111",
+          "#d1d5db"
+        ],
+        "identifiers": "Cadet caps and a dog patch they haven't earned yet.",
+        "description": "Kids drilling for Hansen. Be careful how you win a fight with one.",
+        "signature": {
+          "motifs": [
+            "pup",
+            "pups",
+            "cadet"
+          ],
+          "pieces": [],
+          "brands": [],
+          "chrome": [],
+          "notes": ""
+        },
+        "homebrew": true
+      },
+      "las_calaveritas": {
+        "label": "Las Calaveritas",
+        "archetype": "gang_booster",
+        "rivals": [],
+        "allies": [
+          "valentinos"
+        ],
+        "styleModifiers": {
+          "gangColors": 0.163,
+          "urbanFlash": 0.088
+        },
+        "disguiseDifficulty": 1,
+        "palette": [
+          "#ffffff",
+          "#e0457b",
+          "#111111"
+        ],
+        "identifiers": "Sugar-skull paint, or a mask when there isn't time.",
+        "description": "Valentinos-to-be. The dead are family, so the face is a compliment.",
+        "signature": {
+          "motifs": [
+            "calaverita",
+            "calaveritas",
+            "sugar-skull",
+            "sugar skull"
+          ],
+          "pieces": [],
+          "brands": [],
+          "chrome": [],
+          "notes": ""
+        },
+        "homebrew": true
+      },
+      "flickerheads": {
+        "label": "Flickerheads",
+        "archetype": "gang_cult",
+        "rivals": [],
+        "allies": [],
+        "styleModifiers": {
+          "gangColors": 0.163,
+          "bagLadyChic": 0.088
+        },
+        "disguiseDifficulty": 2,
+        "palette": [
+          "#e6e6e6",
+          "#1a1a1a",
+          "#9aa0a6"
+        ],
+        "identifiers": "White-noise patterns, head to foot.",
+        "description": "They worship the static between channels. Cameras hate them.",
+        "signature": {
+          "motifs": [
+            "flickerhead",
+            "flickerheads",
+            "white-noise",
+            "white noise"
+          ],
+          "pieces": [],
+          "brands": [],
+          "chrome": [],
+          "notes": ""
+        },
+        "homebrew": true
+      }
+    },
+    "districts": {
+      "CORPORATE_PLAZA": {
+        "name": "Corporate Plaza",
+        "type": "corpo",
+        "factions": {
+          "controlling": [],
+          "friendly": [
+            "fixies_couriers"
+          ],
+          "hostile": [
+            "scavvers"
+          ]
+        },
+        "modifiers": {
+          "bagLadyChic": -15,
+          "bohemian": -15,
+          "genericChic": -5,
+          "leisurewear": -5,
+          "asiaPop": -5,
+          "urbanFlash": 5,
+          "businesswear": 15,
+          "highFashion": 15,
+          "nomadLeathers": -10,
+          "gangColors": -15
+        },
+        "flavorText": {
+          "good": "Lift doors open before you reach them. You look like a meeting.",
+          "bad": "Four cameras turn. Somebody with an earpiece starts walking, not quickly."
+        },
+        "palette": [
+          "#0f172a",
+          "#e8eaed",
+          "#38bdf8"
+        ],
+        "statModifiers": {
+          "repWeight": 1,
+          "coolWeight": 1,
+          "groomingWeight": 1
+        },
+        "securityCode": {
+          "level": 9,
+          "responder": "NCPD & tower security",
+          "intensity": "Hardened Heavy"
+        },
+        "streetRules": [
+          "Cover your chrome. No visible weapons.",
+          "Dress about 1,000eb or better.",
+          "Get it wrong and lobbies stall you. A drawn weapon starts the response clock."
+        ],
+        "homebrew": true
+      },
+      "DOWNTOWN": {
+        "name": "Downtown",
+        "type": "mixed",
+        "factions": {
+          "controlling": [],
+          "friendly": [
+            "the_mox",
+            "fixies_couriers"
+          ],
+          "hostile": [
+            "scavvers"
+          ]
+        },
+        "modifiers": {
+          "bagLadyChic": -5,
+          "bohemian": -5,
+          "genericChic": 5,
+          "leisurewear": 5,
+          "asiaPop": 5,
+          "urbanFlash": 10,
+          "businesswear": 10,
+          "highFashion": 10,
+          "nomadLeathers": -5,
+          "gangColors": -10
+        },
+        "flavorText": {
+          "good": "The crowd closes around you and keeps moving. That's a compliment here.",
+          "bad": "Doormen look past you to the person behind."
+        },
+        "palette": [
+          "#1f3a93",
+          "#ff2a6d",
+          "#f2f2f2"
+        ],
+        "statModifiers": {
+          "repWeight": 1,
+          "coolWeight": 1,
+          "groomingWeight": 1
+        },
+        "securityCode": {
+          "level": 7,
+          "responder": "NCPD Precinct 1",
+          "intensity": "Hardened Medium"
+        },
+        "streetRules": [
+          "Any chrome. Keep weapons discreet.",
+          "More than about 20,000eb on show marks you as a target."
+        ],
+        "homebrew": true
+      },
+      "LITTLE_CHINA": {
+        "name": "Little China",
+        "type": "mixed",
+        "factions": {
+          "controlling": [
+            "maelstrom",
+            "the_mox"
+          ],
+          "friendly": [
+            "rust_choir",
+            "g4",
+            "afterlife_regulars",
+            "fixies_couriers"
+          ],
+          "hostile": [
+            "scavvers",
+            "ncpd",
+            "tyger_claws"
+          ]
+        },
+        "modifiers": {
+          "bagLadyChic": 5,
+          "bohemian": 5,
+          "genericChic": 10,
+          "leisurewear": 10,
+          "asiaPop": 10,
+          "urbanFlash": 5,
+          "businesswear": -5,
+          "highFashion": -10,
+          "nomadLeathers": 0,
+          "gangColors": 0
+        },
+        "flavorText": {
+          "good": "The noodle cook nods and doesn't ask who sent you.",
+          "bad": "Conversations stop at your elbow and start again behind you."
+        },
+        "palette": [
+          "#c8102e",
+          "#d4a53a",
+          "#1a1a1a"
+        ],
+        "statModifiers": {
+          "repWeight": 1,
+          "coolWeight": 1,
+          "groomingWeight": 1
+        },
+        "securityCode": {
+          "level": 6,
+          "responder": "NCPD Precinct 3",
+          "intensity": "Hardened Medium"
+        },
+        "streetRules": [
+          "Any chrome. Keep weapons discreet.",
+          "More than about 20,000eb on show marks you as a target."
+        ],
+        "homebrew": true
+      },
+      "KABUKI": {
+        "name": "Kabuki",
+        "type": "mixed",
+        "factions": {
+          "controlling": [
+            "tyger_claws",
+            "the_mox",
+            "kimen_gumi"
+          ],
+          "friendly": [
+            "red_lanterns",
+            "g4",
+            "fixies_couriers"
+          ],
+          "hostile": [
+            "scavvers"
+          ]
+        },
+        "modifiers": {
+          "bagLadyChic": 5,
+          "bohemian": 5,
+          "genericChic": 15,
+          "leisurewear": 15,
+          "asiaPop": 15,
+          "urbanFlash": 10,
+          "businesswear": -5,
+          "highFashion": -5,
+          "nomadLeathers": 0,
+          "gangColors": 0
+        },
+        "flavorText": {
+          "good": "Stallholders shout prices at you, so you pass for a local with money.",
+          "bad": "A demon mask on the corner tilts, following you."
+        },
+        "palette": [
+          "#ff2a6d",
+          "#05d9e8",
+          "#ff0033"
+        ],
+        "statModifiers": {
+          "repWeight": 1,
+          "coolWeight": 1,
+          "groomingWeight": 1
+        },
+        "securityCode": {
+          "level": 6,
+          "responder": "Kimen-Gumi (Tyger Claws)",
+          "intensity": "Hardened Light"
+        },
+        "streetRules": [
+          "Any chrome. Keep weapons discreet.",
+          "More than about 20,000eb on show marks you as a target."
+        ],
+        "homebrew": true
+      },
+      "NORTHSIDE": {
+        "name": "Northside Industrial",
+        "type": "danger",
+        "factions": {
+          "controlling": [
+            "maelstrom"
+          ],
+          "friendly": [
+            "rust_choir",
+            "fixies_couriers"
+          ],
+          "hostile": [
+            "scavvers",
+            "ncpd"
+          ]
+        },
+        "modifiers": {
+          "bagLadyChic": 10,
+          "bohemian": 10,
+          "genericChic": 5,
+          "leisurewear": 5,
+          "asiaPop": 5,
+          "urbanFlash": -5,
+          "businesswear": -5,
+          "highFashion": -15,
+          "nomadLeathers": 5,
+          "gangColors": 0
+        },
+        "flavorText": {
+          "good": "You look like you work here, or like you stopped.",
+          "bad": "Red optics light up in a doorway, one pair at a time."
+        },
+        "palette": [
+          "#8a4b2a",
+          "#8c8c8c",
+          "#cc0000"
+        ],
+        "statModifiers": {
+          "repWeight": 1,
+          "coolWeight": 1,
+          "groomingWeight": 1
+        },
+        "securityCode": {
+          "level": 4,
+          "responder": "Site security only",
+          "intensity": "Medium"
+        },
+        "streetRules": [
+          "Show your chrome and your weapons.",
+          "More than about 2,000eb on show marks you as a target."
+        ],
+        "homebrew": true
+      },
+      "ARASAKA_WATERFRONT": {
+        "name": "Arasaka Waterfront",
+        "type": "military",
+        "register": 3,
+        "factions": {
+          "controlling": [
+            "arasaka"
+          ],
+          "friendly": [],
+          "hostile": [
+            "militech",
+            "barghest",
+            "scavvers"
+          ]
+        },
+        "modifiers": {
+          "bagLadyChic": -15,
+          "bohemian": -15,
+          "genericChic": -10,
+          "leisurewear": -10,
+          "asiaPop": -10,
+          "urbanFlash": 0,
+          "businesswear": 15,
+          "highFashion": 5,
+          "nomadLeathers": -10,
+          "gangColors": -15
+        },
+        "flavorText": {
+          "good": "The guard reads your badge, then your collar, and lets both through.",
+          "bad": "You're asked to wait. The door behind you locks politely."
+        },
+        "palette": [
+          "#111111",
+          "#c8102e",
+          "#e8eaed"
+        ],
+        "statModifiers": {
+          "repWeight": 1,
+          "coolWeight": 1,
+          "groomingWeight": 1
+        },
+        "securityCode": {
+          "level": 10,
+          "responder": "Arasaka Security",
+          "intensity": "Hardened Heavy"
+        },
+        "streetRules": [
+          "Cover your chrome. No weapons at all. Wear your badge where it can be seen.",
+          "Dress about 500eb or better.",
+          "This is corporate soil and corporate rules apply."
+        ],
+        "homebrew": true
+      },
+      "JAPANTOWN": {
+        "name": "Japantown",
+        "type": "mixed",
+        "factions": {
+          "controlling": [
+            "tyger_claws",
+            "the_mox"
+          ],
+          "friendly": [
+            "kimen_gumi",
+            "red_lanterns",
+            "g4",
+            "usagi",
+            "fixies_couriers"
+          ],
+          "hostile": [
+            "scavvers"
+          ]
+        },
+        "modifiers": {
+          "bagLadyChic": -10,
+          "bohemian": -10,
+          "genericChic": 10,
+          "leisurewear": 10,
+          "asiaPop": 10,
+          "urbanFlash": 15,
+          "businesswear": 0,
+          "highFashion": 5,
+          "nomadLeathers": -10,
+          "gangColors": 0
+        },
+        "flavorText": {
+          "good": "Hosts on Jig-Jig Street call you by the wrong name, which means they want you in.",
+          "bad": "A Claw leans off the wall to see what you'll do next."
+        },
+        "palette": [
+          "#ff0033",
+          "#ff2a6d",
+          "#c9ced8"
+        ],
+        "statModifiers": {
+          "repWeight": 1,
+          "coolWeight": 1,
+          "groomingWeight": 1
+        },
+        "securityCode": {
+          "level": 6,
+          "responder": "Kimen-Gumi & NCPD",
+          "intensity": "Hardened Light"
+        },
+        "streetRules": [
+          "Any chrome. Keep weapons discreet.",
+          "More than about 20,000eb on show marks you as a target."
+        ],
+        "homebrew": true
+      },
+      "CHARTER_HILL": {
+        "name": "Charter Hill",
+        "type": "corpo",
+        "factions": {
+          "controlling": [
+            "charter_hill_consortium"
+          ],
+          "friendly": [
+            "fixies_couriers"
+          ],
+          "hostile": [
+            "scavvers"
+          ]
+        },
+        "modifiers": {
+          "bagLadyChic": -15,
+          "bohemian": -15,
+          "genericChic": 0,
+          "leisurewear": 0,
+          "asiaPop": 0,
+          "urbanFlash": 10,
+          "businesswear": 15,
+          "highFashion": 10,
+          "nomadLeathers": -10,
+          "gangColors": -15
+        },
+        "flavorText": {
+          "good": "A sales rep compliments your optics, whether or not you have any.",
+          "bad": "Consortium security would like to help you find the way down the hill."
+        },
+        "palette": [
+          "#0ea5e9",
+          "#e5e7eb",
+          "#111827"
+        ],
+        "statModifiers": {
+          "repWeight": 1,
+          "coolWeight": 1,
+          "groomingWeight": 1
+        },
+        "securityCode": {
+          "level": 8,
+          "responder": "Corporate security consortium",
+          "intensity": "Hardened Medium"
+        },
+        "streetRules": [
+          "Cover your chrome. No visible weapons.",
+          "Dress about 1,000eb or better.",
+          "Get it wrong and lobbies stall you. A drawn weapon starts the response clock."
+        ],
+        "homebrew": true
+      },
+      "NORTH_OAK": {
+        "name": "North Oak",
+        "type": "luxury",
+        "factions": {
+          "controlling": [],
+          "friendly": [
+            "lazarus"
+          ],
+          "hostile": [
+            "scavvers"
+          ]
+        },
+        "modifiers": {
+          "bagLadyChic": -15,
+          "bohemian": -15,
+          "genericChic": -10,
+          "leisurewear": -10,
+          "asiaPop": -10,
+          "urbanFlash": 10,
+          "businesswear": 10,
+          "highFashion": 15,
+          "nomadLeathers": -15,
+          "gangColors": -15
+        },
+        "flavorText": {
+          "good": "The gate opens. Nobody here would be so rude as to check.",
+          "bad": "A gray jacket asks who you're visiting, and writes down the answer."
+        },
+        "palette": [
+          "#f4f1ea",
+          "#0f1430",
+          "#c7a24a"
+        ],
+        "statModifiers": {
+          "repWeight": 1,
+          "coolWeight": 1,
+          "groomingWeight": 1
+        },
+        "securityCode": {
+          "level": 10,
+          "responder": "Lazarus & estate security",
+          "intensity": "Hardened Heavy"
+        },
+        "streetRules": [
+          "Cover your chrome. No visible weapons.",
+          "Dress about 5,000eb or better.",
+          "Get it wrong and security asks who you're visiting, then stops asking."
+        ],
+        "homebrew": true
+      },
+      "WELLSPRINGS": {
+        "name": "Wellsprings",
+        "type": "mixed",
+        "factions": {
+          "controlling": [
+            "valentinos",
+            "animals"
+          ],
+          "friendly": [
+            "las_calaveritas",
+            "princesses_of_justice",
+            "the_muses",
+            "fixies_couriers"
+          ],
+          "hostile": [
+            "sixth_street",
+            "scavvers"
+          ]
+        },
+        "modifiers": {
+          "bagLadyChic": 5,
+          "bohemian": 5,
+          "genericChic": 10,
+          "leisurewear": 10,
+          "asiaPop": 10,
+          "urbanFlash": 5,
+          "businesswear": 0,
+          "highFashion": -5,
+          "nomadLeathers": 0,
+          "gangColors": 0
+        },
+        "flavorText": {
+          "good": "Boardwalk crowd, day off, somebody's cousin. That's you.",
+          "bad": "Two very large people stop spotting each other and look over."
+        },
+        "palette": [
+          "#d4a53a",
+          "#3fae5a",
+          "#c44536"
+        ],
+        "statModifiers": {
+          "repWeight": 1,
+          "coolWeight": 1,
+          "groomingWeight": 1
+        },
+        "securityCode": {
+          "level": 6,
+          "responder": "NCPD Precinct 1 & NCU Security",
+          "intensity": "Hardened Medium"
+        },
+        "streetRules": [
+          "Any chrome. Keep weapons discreet.",
+          "More than about 20,000eb on show marks you as a target."
+        ],
+        "homebrew": true
+      },
+      "THE_GLEN": {
+        "name": "The Glen",
+        "type": "corpo",
+        "factions": {
+          "controlling": [
+            "valentinos"
+          ],
+          "friendly": [
+            "las_calaveritas",
+            "princesses_of_justice",
+            "ncpd",
+            "fixies_couriers"
+          ],
+          "hostile": [
+            "sixth_street",
+            "scavvers"
+          ]
+        },
+        "modifiers": {
+          "bagLadyChic": -10,
+          "bohemian": -10,
+          "genericChic": 0,
+          "leisurewear": 0,
+          "asiaPop": 0,
+          "urbanFlash": 5,
+          "businesswear": 15,
+          "highFashion": 10,
+          "nomadLeathers": -10,
+          "gangColors": -15
+        },
+        "flavorText": {
+          "good": "You could be a councilor's aide. Someone hands you a coffee by mistake.",
+          "bad": "The courthouse guard has you empty your pockets twice."
+        },
+        "palette": [
+          "#1c1f26",
+          "#d4a53a",
+          "#e8eaed"
+        ],
+        "statModifiers": {
+          "repWeight": 1,
+          "coolWeight": 1,
+          "groomingWeight": 1
+        },
+        "securityCode": {
+          "level": 8,
+          "responder": "NCPD",
+          "intensity": "Hardened Medium"
+        },
+        "streetRules": [
+          "Cover your chrome. No visible weapons.",
+          "Dress about 1,000eb or better.",
+          "Get it wrong and lobbies stall you. A drawn weapon starts the response clock.",
+          "Exception here: a discreet weapon is overlooked."
+        ],
+        "homebrew": true
+      },
+      "VISTA_DEL_REY": {
+        "name": "Vista del Rey",
+        "type": "danger",
+        "factions": {
+          "controlling": [
+            "valentinos"
+          ],
+          "friendly": [
+            "las_calaveritas",
+            "princesses_of_justice",
+            "fixies_couriers"
+          ],
+          "hostile": [
+            "sixth_street",
+            "scavvers"
+          ]
+        },
+        "modifiers": {
+          "bagLadyChic": 5,
+          "bohemian": 5,
+          "genericChic": 10,
+          "leisurewear": 10,
+          "asiaPop": 10,
+          "urbanFlash": 10,
+          "businesswear": -10,
+          "highFashion": -5,
+          "nomadLeathers": 0,
+          "gangColors": 5
+        },
+        "flavorText": {
+          "good": "An abuela waves you across the street. You're being watched, but kindly.",
+          "bad": "Lowriders slow down on both sides of you."
+        },
+        "palette": [
+          "#d4a53a",
+          "#8e1b3a",
+          "#e0457b"
+        ],
+        "statModifiers": {
+          "repWeight": 1,
+          "coolWeight": 1,
+          "groomingWeight": 1
+        },
+        "securityCode": {
+          "level": 3,
+          "responder": "Valentinos (de facto)",
+          "intensity": "Hardened Light"
+        },
+        "streetRules": [
+          "Show your chrome and your weapons.",
+          "More than about 2,000eb on show marks you as a target."
+        ],
+        "homebrew": true
+      },
+      "ARROYO": {
+        "name": "Arroyo",
+        "type": "industrial",
+        "factions": {
+          "controlling": [
+            "sixth_street",
+            "valentinos"
+          ],
+          "friendly": [
+            "deadwoods",
+            "las_calaveritas",
+            "princesses_of_justice",
+            "aldecaldos",
+            "fixies_couriers"
+          ],
+          "hostile": [
+            "scavvers"
+          ]
+        },
+        "modifiers": {
+          "bagLadyChic": 10,
+          "bohemian": 10,
+          "genericChic": 5,
+          "leisurewear": 5,
+          "asiaPop": 5,
+          "urbanFlash": -5,
+          "businesswear": 5,
+          "highFashion": -10,
+          "nomadLeathers": 5,
+          "gangColors": 0
+        },
+        "flavorText": {
+          "good": "Shift change swallows you whole. You look tired enough.",
+          "bad": "A foreman, a veteran and a vaquero all decide you're somebody else's problem, loudly."
+        },
+        "palette": [
+          "#6b5b45",
+          "#e07b00",
+          "#3c3b6e"
+        ],
+        "statModifiers": {
+          "repWeight": 1,
+          "coolWeight": 1,
+          "groomingWeight": 1
+        },
+        "securityCode": {
+          "level": 7,
+          "responder": "Corporate site security & NCPD",
+          "intensity": "Hardened Medium"
+        },
+        "streetRules": [
+          "Any chrome. Keep weapons discreet.",
+          "More than about 20,000eb on show marks you as a target."
+        ],
+        "homebrew": true
+      },
+      "RANCHO_CORONADO": {
+        "name": "Rancho Coronado",
+        "type": "mixed",
+        "factions": {
+          "controlling": [
+            "sixth_street"
+          ],
+          "friendly": [
+            "deadwoods",
+            "fixies_couriers"
+          ],
+          "hostile": [
+            "valentinos",
+            "aldecaldos",
+            "scavvers"
+          ]
+        },
+        "modifiers": {
+          "bagLadyChic": 5,
+          "bohemian": 5,
+          "genericChic": 10,
+          "leisurewear": 10,
+          "asiaPop": 10,
+          "urbanFlash": -5,
+          "businesswear": 5,
+          "highFashion": -10,
+          "nomadLeathers": 0,
+          "gangColors": 0
+        },
+        "flavorText": {
+          "good": "Someone's dad asks if you caught the game.",
+          "bad": "Curtains move. A pickup with a flag on it does a second lap."
+        },
+        "palette": [
+          "#b22234",
+          "#3c3b6e",
+          "#c9b48a"
+        ],
+        "statModifiers": {
+          "repWeight": 1,
+          "coolWeight": 1,
+          "groomingWeight": 1
+        },
+        "securityCode": {
+          "level": 5,
+          "responder": "6th Street",
+          "intensity": "Hardened Light"
+        },
+        "streetRules": [
+          "Any chrome. Keep weapons discreet.",
+          "More than about 20,000eb on show marks you as a target."
+        ],
+        "homebrew": true
+      },
+      "COASTVIEW": {
+        "name": "Coastview",
+        "type": "danger",
+        "factions": {
+          "controlling": [
+            "voodoo_boys"
+          ],
+          "friendly": [
+            "dirty_hippies",
+            "fixies_couriers"
+          ],
+          "hostile": [
+            "barghest",
+            "netwatch",
+            "scavvers"
+          ]
+        },
+        "modifiers": {
+          "bagLadyChic": 15,
+          "bohemian": 15,
+          "genericChic": 5,
+          "leisurewear": 5,
+          "asiaPop": 5,
+          "urbanFlash": -5,
+          "businesswear": -10,
+          "highFashion": -15,
+          "nomadLeathers": 5,
+          "gangColors": -5
+        },
+        "flavorText": {
+          "good": "Nobody looks at you. In Coastview that's as warm as it gets.",
+          "bad": "Every phone on the block goes quiet, one after another."
+        },
+        "palette": [
+          "#4f7d7a",
+          "#d46a3a",
+          "#1f3d36"
+        ],
+        "statModifiers": {
+          "repWeight": 1,
+          "coolWeight": 1,
+          "groomingWeight": 1
+        },
+        "securityCode": {
+          "level": 2,
+          "responder": "NCPD (withdrawing)",
+          "intensity": "Medium"
+        },
+        "streetRules": [
+          "Show your chrome and your weapons.",
+          "More than about 2,000eb on show marks you as a target.",
+          "Exception here: nobody minds whether your chrome shows."
+        ],
+        "homebrew": true
+      },
+      "WEST_WIND": {
+        "name": "West Wind Estate",
+        "type": "danger",
+        "factions": {
+          "controlling": [
+            "voodoo_boys",
+            "animals"
+          ],
+          "friendly": [
+            "dirty_hippies",
+            "the_muses",
+            "fixies_couriers"
+          ],
+          "hostile": [
+            "barghest",
+            "netwatch",
+            "scavvers"
+          ]
+        },
+        "modifiers": {
+          "bagLadyChic": 15,
+          "bohemian": 15,
+          "genericChic": 0,
+          "leisurewear": 0,
+          "asiaPop": 0,
+          "urbanFlash": -10,
+          "businesswear": -10,
+          "highFashion": -15,
+          "nomadLeathers": 5,
+          "gangColors": 0
+        },
+        "flavorText": {
+          "good": "You look like you have nothing. A squatter offers you soup.",
+          "bad": "You look like you have something."
+        },
+        "palette": [
+          "#4f7d7a",
+          "#6b5b45",
+          "#c9b48a"
+        ],
+        "statModifiers": {
+          "repWeight": 1,
+          "coolWeight": 1,
+          "groomingWeight": 1
+        },
+        "securityCode": {
+          "level": 2,
+          "responder": "None (NCPD drive-through)",
+          "intensity": "Medium"
+        },
+        "streetRules": [
+          "Show your chrome and your weapons.",
+          "More than about 2,000eb on show marks you as a target."
+        ],
+        "homebrew": true
+      },
+      "OCCUPIED_ZONE": {
+        "name": "Occupied Zone",
+        "type": "military",
+        "register": 1,
+        "factions": {
+          "controlling": [
+            "barghest"
+          ],
+          "friendly": [
+            "barghest_pups"
+          ],
+          "hostile": [
+            "voodoo_boys",
+            "arasaka",
+            "scavvers"
+          ]
+        },
+        "modifiers": {
+          "bagLadyChic": 5,
+          "bohemian": 5,
+          "genericChic": -5,
+          "leisurewear": -5,
+          "asiaPop": -5,
+          "urbanFlash": -10,
+          "businesswear": 10,
+          "highFashion": -15,
+          "nomadLeathers": -5,
+          "gangColors": -10
+        },
+        "flavorText": {
+          "good": "The patrol counts you, and counts you as furniture.",
+          "bad": "Papers. Then the coat. Then the lining of the coat."
+        },
+        "palette": [
+          "#4b5340",
+          "#111111",
+          "#8c1c13"
+        ],
+        "statModifiers": {
+          "repWeight": 1,
+          "coolWeight": 1,
+          "groomingWeight": 1
+        },
+        "securityCode": {
+          "level": 9,
+          "responder": "Col. Hansen's NUSA holdouts",
+          "intensity": "Hardened Heavy"
+        },
+        "streetRules": [
+          "No weapons, nothing worth looting, no loud colors.",
+          "Get it wrong and you're searched at the next checkpoint."
+        ],
+        "homebrew": true
+      },
+      "MORRO_ROCK": {
+        "name": "Morro Rock Spaceport",
+        "type": "military",
+        "register": 2,
+        "factions": {
+          "controlling": [],
+          "friendly": [
+            "fixies_couriers"
+          ],
+          "hostile": [
+            "scavvers"
+          ]
+        },
+        "modifiers": {
+          "bagLadyChic": -5,
+          "bohemian": -5,
+          "genericChic": 0,
+          "leisurewear": 0,
+          "asiaPop": 0,
+          "urbanFlash": 0,
+          "businesswear": 15,
+          "highFashion": 0,
+          "nomadLeathers": -5,
+          "gangColors": -15
+        },
+        "flavorText": {
+          "good": "Hard hat, clean boots, somewhere to be. The barrier lifts.",
+          "bad": "Site security wants to see the work order that goes with that outfit."
+        },
+        "palette": [
+          "#e8eaed",
+          "#1f3a93",
+          "#e07b00"
+        ],
+        "statModifiers": {
+          "repWeight": 1,
+          "coolWeight": 1,
+          "groomingWeight": 1
+        },
+        "securityCode": {
+          "level": 8,
+          "responder": "Spaceport construction security",
+          "intensity": "Hardened Medium"
+        },
+        "streetRules": [
+          "Cover your chrome. No visible weapons.",
+          "Dress about 1,000eb or better.",
+          "Get it wrong and lobbies stall you. A drawn weapon starts the response clock.",
+          "Exception here: a discreet weapon is overlooked."
+        ],
+        "homebrew": true
+      },
+      "BADLANDS": {
+        "name": "The Badlands",
+        "type": "wasteland",
+        "factions": {
+          "controlling": [
+            "aldecaldos",
+            "badlands_wraiths"
+          ],
+          "friendly": [
+            "fixies_couriers"
+          ],
+          "hostile": [
+            "sixth_street",
+            "scavvers"
+          ]
+        },
+        "modifiers": {
+          "bagLadyChic": 10,
+          "bohemian": 10,
+          "genericChic": 0,
+          "leisurewear": 0,
+          "asiaPop": 0,
+          "urbanFlash": -10,
+          "businesswear": 0,
+          "highFashion": -15,
+          "nomadLeathers": 15,
+          "gangColors": 0
+        },
+        "flavorText": {
+          "good": "You've got the right dust on. Someone lifts two fingers off the wheel.",
+          "bad": "They can see you from three kilometers, and they're wondering what you're worth."
+        },
+        "palette": [
+          "#8a6a45",
+          "#b8472a",
+          "#c9a26b"
+        ],
+        "statModifiers": {
+          "repWeight": 1,
+          "coolWeight": 1,
+          "groomingWeight": 1
+        },
+        "securityCode": {
+          "level": 3,
+          "responder": "NorCal Highway Patrol & nomad families",
+          "intensity": "Hardened Light"
+        },
+        "streetRules": [
+          "Anything that survives dust.",
+          "Clean clothes read as city."
+        ],
+        "homebrew": true
+      },
+      "LAGUNA_BEND": {
+        "name": "Laguna Bend",
+        "type": "wasteland",
+        "factions": {
+          "controlling": [],
+          "friendly": [
+            "fixies_couriers"
+          ],
+          "hostile": [
+            "scavvers"
+          ]
+        },
+        "modifiers": {
+          "bagLadyChic": 10,
+          "bohemian": 10,
+          "genericChic": 0,
+          "leisurewear": 0,
+          "asiaPop": 0,
+          "urbanFlash": -10,
+          "businesswear": 0,
+          "highFashion": -15,
+          "nomadLeathers": 15,
+          "gangColors": 0
+        },
+        "flavorText": {
+          "good": "Boots, mask, no jewelry. You've read the signs by the water.",
+          "bad": "You're dressed for a lake. This isn't one."
+        },
+        "palette": [
+          "#4f7d7a",
+          "#8a6a45",
+          "#8c96a3"
+        ],
+        "statModifiers": {
+          "repWeight": 1,
+          "coolWeight": 1,
+          "groomingWeight": 1
+        },
+        "securityCode": {
+          "level": 1,
+          "responder": "None",
+          "intensity": "-"
+        },
+        "streetRules": [
+          "Anything that survives dust.",
+          "Clean clothes read as city."
+        ],
+        "homebrew": true
+      }
+    },
+    "gates": {
+      "afterlife": {
+        "name": "The Afterlife",
+        "icon": "fa-skull-crossbones",
+        "description": "A merc bar in an old morgue. Drinks named after dead legends. Rogue holds court in the back.",
+        "district": "LITTLE_CHINA",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [
+            "gangColors"
+          ],
+          "factionCheck": null,
+          "hostileFactions": [
+            "ncpd",
+            "netwatch",
+            "scavvers"
+          ],
+          "hostileTypes": [],
+          "visibleChromePolicy": "tolerated",
+          "visibleWeaponsPolicy": "tolerated",
+          "concealedWeaponsPolicy": "allowed",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "Reputation over price. No gang colors. A voucher helps.",
+          "formality": 2,
+          "likesVibe": [
+            "cool",
+            "menacing"
+          ],
+          "dislikesVibe": [
+            "cute"
+          ],
+          "minCool": null,
+          "minRep": 3,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 8. Guards: Afterlife security (very hard, very private). Weapons stay holstered."
+        },
+        "homebrew": true
+      },
+      "toms_diner": {
+        "name": "Tom's Diner",
+        "icon": "fa-mug-hot",
+        "description": "Twenty-four-hour diner. Synthcaf, real eggs on Sundays. Every fixer in Watson has a regular booth.",
+        "district": "LITTLE_CHINA",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [],
+          "hostileTypes": [],
+          "visibleChromePolicy": null,
+          "visibleWeaponsPolicy": "banned",
+          "concealedWeaponsPolicy": "allowed",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "None. If you don't fit in here, change.",
+          "formality": 1,
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 6. Keep weapons out of sight."
+        },
+        "homebrew": true
+      },
+      "riot": {
+        "name": "Riot",
+        "icon": "fa-guitar",
+        "description": "Live music club. Bands play behind a wire fence for a reason.",
+        "district": "LITTLE_CHINA",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [
+            "businesswear"
+          ],
+          "factionCheck": null,
+          "hostileFactions": [],
+          "hostileTypes": [],
+          "visibleChromePolicy": "preferred",
+          "visibleWeaponsPolicy": "banned",
+          "concealedWeaponsPolicy": "tolerated",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "Loud and dark. No corporate dress.",
+          "formality": 2,
+          "likesVibe": [
+            "rebel",
+            "menacing",
+            "flashy"
+          ],
+          "dislikesVibe": [
+            "sharp"
+          ],
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 5. Weapons are checked at the door."
+        },
+        "homebrew": true
+      },
+      "lizzies_bar": {
+        "name": "Lizzie's Bar",
+        "icon": "fa-martini-glass",
+        "description": "The Mox's home. Braindance booths, a stage, and the best-protected joytoys in Night City. Lizzie's portrait is over the bar. Claws drink elsewhere.",
+        "district": "KABUKI",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [
+            "tyger_claws",
+            "kimen_gumi",
+            "red_lanterns"
+          ],
+          "hostileTypes": [],
+          "visibleChromePolicy": "tolerated",
+          "visibleWeaponsPolicy": "banned",
+          "concealedWeaponsPolicy": "tolerated",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "Tyger Claw signs are turned away. The Mox and the G4 are at home.",
+          "formality": 2,
+          "likesVibe": [
+            "rebel",
+            "sexy",
+            "flashy"
+          ],
+          "dislikesVibe": [
+            "sharp"
+          ],
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 8. Guards: the Mox, Hardened Medium. Weapons are checked at the door."
+        },
+        "homebrew": true
+      },
+      "no_tell_motel": {
+        "name": "No-Tell Motel",
+        "icon": "fa-bed",
+        "description": "Rooms by the hour, no cameras, no questions. A favorite of the Mox for safe handoffs.",
+        "district": "KABUKI",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [],
+          "hostileTypes": [],
+          "visibleChromePolicy": null,
+          "visibleWeaponsPolicy": "banned",
+          "concealedWeaponsPolicy": "allowed",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "None, and nobody saw it.",
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 4. Keep weapons out of sight."
+        },
+        "homebrew": true
+      },
+      "kabuki_roundabout": {
+        "name": "Kabuki Roundabout",
+        "icon": "fa-store",
+        "description": "The biggest open-air market in the city. Food, chrome, stolen goods and anything else you can carry. The Claws take 10%.",
+        "district": "KABUKI",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [],
+          "hostileTypes": [],
+          "visibleChromePolicy": "tolerated",
+          "visibleWeaponsPolicy": "banned",
+          "concealedWeaponsPolicy": "allowed",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "None. The Kimen-Gumi watch the crowd for Mox signs.",
+          "formality": 1,
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 6. Keep weapons out of sight. Staff or regulars notice signs of: The Mox, G4."
+        },
+        "homebrew": true
+      },
+      "ho_oh": {
+        "name": "Ho-Oh",
+        "icon": "fa-dragon",
+        "description": "A Claw-owned club and pachinko hall. The back rooms are where Claw business is done.",
+        "district": "KABUKI",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [
+            "the_mox",
+            "g4"
+          ],
+          "hostileTypes": [],
+          "visibleChromePolicy": "tolerated",
+          "visibleWeaponsPolicy": "banned",
+          "concealedWeaponsPolicy": "banned",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "A Claw club: smart, and no Mox or G4.",
+          "formality": 3,
+          "likesVibe": [
+            "sharp",
+            "elegant",
+            "flashy"
+          ],
+          "dislikesVibe": [
+            "scrappy",
+            "cute"
+          ],
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 8. Guards: Kimen-Gumi, Hardened Medium. No weapons."
+        },
+        "homebrew": true
+      },
+      "totentanz": {
+        "name": "Totentanz",
+        "icon": "fa-skull",
+        "description": "Maelstrom's club, headquarters and garage, all in one building. Industrial music, blood on the floor, chrome everywhere. Neutral ground for buyers, if you keep your hands visible.",
+        "district": "NORTHSIDE",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [
+            "ncpd",
+            "trauma_team"
+          ],
+          "hostileTypes": [],
+          "visibleChromePolicy": "required",
+          "visibleWeaponsPolicy": "tolerated",
+          "concealedWeaponsPolicy": "allowed",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "Visible chrome or stay out.",
+          "formality": 2,
+          "likesVibe": [
+            "menacing",
+            "eerie",
+            "rugged"
+          ],
+          "dislikesVibe": [
+            "cute",
+            "elegant"
+          ],
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 7. Guards: Maelstrom, Hardened Medium. Weapons are fine."
+        },
+        "homebrew": true
+      },
+      "jig_jig_street": {
+        "name": "Jig-Jig Street",
+        "icon": "fa-lightbulb",
+        "description": "Neon, dollhouses, braindance parlors and noodle bars. The Claws' money street.",
+        "district": "JAPANTOWN",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [],
+          "hostileTypes": [],
+          "visibleChromePolicy": null,
+          "visibleWeaponsPolicy": "banned",
+          "concealedWeaponsPolicy": "allowed",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "None. Claw signs and Mox signs are both noticed.",
+          "formality": 1,
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 7. Guards: Tyger Claws, Hardened Light. Keep weapons out of sight. Staff or regulars notice signs of: Tyger Claws, The Mox."
+        },
+        "homebrew": true
+      },
+      "cherry_blossom_market": {
+        "name": "Cherry Blossom Market",
+        "icon": "fa-store",
+        "description": "A glass-roofed market with a real cherry tree. Food, crafts and Claw-blessed fences in the back stalls.",
+        "district": "JAPANTOWN",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [],
+          "hostileTypes": [],
+          "visibleChromePolicy": "tolerated",
+          "visibleWeaponsPolicy": "banned",
+          "concealedWeaponsPolicy": "allowed",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "None.",
+          "formality": 1,
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 7. Keep weapons out of sight."
+        },
+        "homebrew": true
+      },
+      "clouds": {
+        "name": "Clouds",
+        "icon": "fa-cloud",
+        "description": "The most expensive dollhouse in the city. Doll-chipped companions, perfect discretion, and very good blackmail files.",
+        "district": "JAPANTOWN",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [],
+          "hostileTypes": [],
+          "visibleChromePolicy": "banned",
+          "visibleWeaponsPolicy": "banned",
+          "concealedWeaponsPolicy": "banned",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "Smart, with your face visible at reception.",
+          "formality": 3,
+          "likesVibe": [
+            "elegant",
+            "cool"
+          ],
+          "dislikesVibe": [
+            "menacing",
+            "scrappy"
+          ],
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 8. Guards: Tyger Claws, Hardened Medium. No weapons."
+        },
+        "homebrew": true
+      },
+      "highcourt_plaza_hotel": {
+        "name": "Highcourt Plaza Hotel",
+        "icon": "fa-hotel",
+        "description": "Five stars. Corporate guests, Claw-owned bar, and a concierge who can get you anything.",
+        "district": "JAPANTOWN",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [],
+          "hostileTypes": [],
+          "visibleChromePolicy": "tolerated",
+          "visibleWeaponsPolicy": "banned",
+          "concealedWeaponsPolicy": "allowed",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "Smart.",
+          "formality": 3,
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 8. Keep weapons out of sight."
+        },
+        "homebrew": true
+      },
+      "red_queens_race": {
+        "name": "Red Queen's Race",
+        "icon": "fa-flag-checkered",
+        "description": "Corpo bar and racing-sim lounge. Where the hill's junior execs blow off steam and make deals they'll regret.",
+        "district": "CHARTER_HILL",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [],
+          "hostileTypes": [],
+          "visibleChromePolicy": "preferred",
+          "visibleWeaponsPolicy": "banned",
+          "concealedWeaponsPolicy": "banned",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "Showy. Expensive chrome is the point.",
+          "formality": 2,
+          "likesVibe": [
+            "flashy",
+            "cool"
+          ],
+          "dislikesVibe": [
+            "scrappy"
+          ],
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 7. No weapons."
+        },
+        "homebrew": true
+      },
+      "kiroshi_campus": {
+        "name": "Kiroshi Campus",
+        "icon": "fa-eye",
+        "description": "Optics R&D. The campus gift shop sells last year's models at a discount.",
+        "district": "CHARTER_HILL",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [],
+          "hostileTypes": [],
+          "visibleChromePolicy": "tolerated",
+          "visibleWeaponsPolicy": "banned",
+          "concealedWeaponsPolicy": "banned",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "A badge or an appointment.",
+          "formality": 3,
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 10. No weapons."
+        },
+        "homebrew": true
+      },
+      "dynalar_complex": {
+        "name": "Dynalar Complex",
+        "icon": "fa-hand",
+        "description": "Cyberlimbs and prosthetics. Hires test subjects. Pays well. Ask what for.",
+        "district": "CHARTER_HILL",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [],
+          "hostileTypes": [],
+          "visibleChromePolicy": "tolerated",
+          "visibleWeaponsPolicy": "banned",
+          "concealedWeaponsPolicy": "banned",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "A badge or an appointment.",
+          "formality": 3,
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 10. No weapons."
+        },
+        "homebrew": true
+      },
+      "rocklin_augmentics": {
+        "name": "Rocklin Augmentics",
+        "icon": "fa-microchip",
+        "description": "Cyberware manufacturing. Rocklin's prototype clinic is the only one in the city that takes walk-ins.",
+        "district": "CHARTER_HILL",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [],
+          "hostileTypes": [],
+          "visibleChromePolicy": "tolerated",
+          "visibleWeaponsPolicy": "banned",
+          "concealedWeaponsPolicy": "banned",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "A badge or an appointment. The prototype clinic takes walk-ins.",
+          "formality": 3,
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 9. No weapons."
+        },
+        "homebrew": true
+      },
+      "north_oak_casino": {
+        "name": "North Oak Casino & Country Club",
+        "icon": "fa-dice",
+        "description": "The only casino in the hills, with a members-only golf course. Big games in the back.",
+        "district": "NORTH_OAK",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [
+            "gangColors"
+          ],
+          "factionCheck": null,
+          "hostileFactions": [],
+          "hostileTypes": [],
+          "visibleChromePolicy": "banned",
+          "visibleWeaponsPolicy": "banned",
+          "concealedWeaponsPolicy": "banned",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "Evening dress. No gang colors.",
+          "formality": 4,
+          "likesVibe": [
+            "elegant"
+          ],
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 9. No weapons."
+        },
+        "homebrew": true
+      },
+      "arasaka_estate": {
+        "name": "Arasaka Estate",
+        "icon": "fa-torii-gate",
+        "description": "A Japanese garden estate behind three walls. Michiko lives here when she isn't at the Clock Tower. The lights are on in the main house every night.",
+        "district": "NORTH_OAK",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [
+            "militech",
+            "barghest"
+          ],
+          "hostileTypes": [],
+          "visibleChromePolicy": "banned",
+          "visibleWeaponsPolicy": "banned",
+          "concealedWeaponsPolicy": "banned",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "An invitation, and dressed as if you deserved it.",
+          "formality": 4,
+          "likesVibe": [
+            "elegant",
+            "sharp"
+          ],
+          "dislikesVibe": [
+            "flashy",
+            "rebel"
+          ],
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 10. Guards: Arasaka Security, Hardened Heavy. No weapons."
+        },
+        "homebrew": true
+      },
+      "columbarium": {
+        "name": "Columbarium",
+        "icon": "fa-monument",
+        "description": "A cemetery tower for the city's rich dead. Open to visitors by day. I have friends in it. Visit them sometime.",
+        "district": "NORTH_OAK",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [],
+          "hostileTypes": [],
+          "visibleChromePolicy": "tolerated",
+          "visibleWeaponsPolicy": "banned",
+          "concealedWeaponsPolicy": "allowed",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "Dark and quiet. Loud outfits are noticed, not barred.",
+          "formality": 3,
+          "likesVibe": [
+            "elegant"
+          ],
+          "dislikesVibe": [
+            "flashy",
+            "sexy",
+            "cute"
+          ],
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 8. Keep weapons out of sight."
+        },
+        "homebrew": true
+      },
+      "the_view": {
+        "name": "The View",
+        "icon": "fa-gem",
+        "description": "Luxury mall on the ring road. Jinguji's flagship, Kiroshi's optics salon, a restaurant that serves real beef.",
+        "district": "CORPORATE_PLAZA",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [],
+          "hostileTypes": [],
+          "visibleChromePolicy": "banned",
+          "visibleWeaponsPolicy": "banned",
+          "concealedWeaponsPolicy": "banned",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "Look able to pay.",
+          "formality": 3,
+          "dislikesVibe": [
+            "scrappy",
+            "sleazy"
+          ],
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 9. No weapons."
+        },
+        "homebrew": true
+      },
+      "night_corp_hq": {
+        "name": "Night Corp HQ",
+        "icon": "fa-moon",
+        "description": "Black tower, no logo, no public lobby. The NCART control center is in the basement.",
+        "district": "DOWNTOWN",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [],
+          "hostileTypes": [],
+          "visibleChromePolicy": "banned",
+          "visibleWeaponsPolicy": "banned",
+          "concealedWeaponsPolicy": "banned",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "Business dress.",
+          "formality": 3,
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 10. Guards: Night Corp Security, Hardened Heavy. No weapons."
+        },
+        "homebrew": true
+      },
+      "network_54_hq": {
+        "name": "Network 54 HQ",
+        "icon": "fa-tv",
+        "description": "Studios, newsroom and a sixty-meter screen facing the Spaceport Causeway. I was fired here twice.",
+        "district": "DOWNTOWN",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [],
+          "hostileTypes": [],
+          "visibleChromePolicy": "tolerated",
+          "visibleWeaponsPolicy": "banned",
+          "concealedWeaponsPolicy": "banned",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "Camera-ready.",
+          "formality": 2,
+          "likesVibe": [
+            "sharp",
+            "flashy"
+          ],
+          "dislikesVibe": [
+            "scrappy"
+          ],
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 9. No weapons."
+        },
+        "homebrew": true
+      },
+      "seventh_hell": {
+        "name": "7th Hell",
+        "icon": "fa-fire",
+        "description": "Cocktail bar in a church basement. Corpos and crims meet in its booths. The bartender, Moira, has kept the same secrets since 2045.",
+        "district": "DOWNTOWN",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [],
+          "hostileTypes": [],
+          "visibleChromePolicy": "tolerated",
+          "visibleWeaponsPolicy": "banned",
+          "concealedWeaponsPolicy": "allowed",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "Dress up or be interesting.",
+          "formality": 2,
+          "likesVibe": [
+            "cool",
+            "sharp",
+            "eerie"
+          ],
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 7. Keep weapons out of sight."
+        },
+        "homebrew": true
+      },
+      "jinguji": {
+        "name": "Jinguji",
+        "icon": "fa-shirt",
+        "description": "Designer clothing. A jacket costs a month's rent. A good one costs a car.",
+        "district": "DOWNTOWN",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [],
+          "hostileTypes": [],
+          "visibleChromePolicy": "tolerated",
+          "visibleWeaponsPolicy": "banned",
+          "concealedWeaponsPolicy": "banned",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "Staff read your outfit before you speak.",
+          "formality": 3,
+          "likesVibe": [
+            "elegant",
+            "sharp"
+          ],
+          "dislikesVibe": [
+            "scrappy"
+          ],
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 8. No weapons."
+        },
+        "homebrew": true
+      },
+      "holy_angels_church": {
+        "name": "Holy Angels Church",
+        "icon": "fa-church",
+        "description": "Still a church. Soup kitchen on Sundays, sanctuary on bad nights.",
+        "district": "DOWNTOWN",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [],
+          "hostileTypes": [],
+          "visibleChromePolicy": null,
+          "visibleWeaponsPolicy": "banned",
+          "concealedWeaponsPolicy": "allowed",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "Heads covered or bare, both fine. No face masks.",
+          "formality": 2,
+          "likesVibe": [
+            "elegant"
+          ],
+          "dislikesVibe": [
+            "sexy",
+            "menacing"
+          ],
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 6. Keep weapons out of sight."
+        },
+        "homebrew": true
+      },
+      "short_circuit": {
+        "name": "Short Circuit",
+        "icon": "fa-bolt",
+        "description": "Little Europe dance club, now a Mox venue. The best DJs in the city and nobody sells Black Lace on the floor.",
+        "district": "DOWNTOWN",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [
+            "tyger_claws",
+            "kimen_gumi"
+          ],
+          "hostileTypes": [],
+          "visibleChromePolicy": "tolerated",
+          "visibleWeaponsPolicy": "banned",
+          "concealedWeaponsPolicy": "tolerated",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "A Mox dance club. Color welcome.",
+          "formality": 2,
+          "likesVibe": [
+            "flashy",
+            "cute",
+            "sexy"
+          ],
+          "dislikesVibe": [
+            "sharp"
+          ],
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 6. Weapons are checked at the door."
+        },
+        "homebrew": true
+      },
+      "bulwark": {
+        "name": "Bulwark",
+        "icon": "fa-bag-shopping",
+        "description": "Waterfront mall. Middle-class shopping, a boardwalk and a fish market selling real fish at insane prices.",
+        "district": "WELLSPRINGS",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [],
+          "hostileTypes": [],
+          "visibleChromePolicy": "tolerated",
+          "visibleWeaponsPolicy": "banned",
+          "concealedWeaponsPolicy": "allowed",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "None.",
+          "formality": 1,
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 7. Keep weapons out of sight."
+        },
+        "homebrew": true
+      },
+      "symphony_hall": {
+        "name": "Night City Symphony Hall",
+        "icon": "fa-music",
+        "description": "The orchestra still plays. The Philharmonic Vampyres were wiped out in the Purge, but their tags are still on the stage door.",
+        "district": "WELLSPRINGS",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [],
+          "hostileTypes": [],
+          "visibleChromePolicy": "banned",
+          "visibleWeaponsPolicy": "banned",
+          "concealedWeaponsPolicy": "banned",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "Formal.",
+          "formality": 4,
+          "likesVibe": [
+            "elegant"
+          ],
+          "dislikesVibe": [
+            "scrappy",
+            "rebel"
+          ],
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 7. No weapons."
+        },
+        "homebrew": true
+      },
+      "the_slammer": {
+        "name": "The Slammer",
+        "icon": "fa-dumbbell",
+        "description": "A bar in a decommissioned holding facility. The cells are booths. Animals fight night every Friday.",
+        "district": "WELLSPRINGS",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [],
+          "hostileTypes": [],
+          "visibleChromePolicy": "preferred",
+          "visibleWeaponsPolicy": "tolerated",
+          "concealedWeaponsPolicy": "allowed",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "None. Corporate dress is noticed.",
+          "formality": 1,
+          "likesVibe": [
+            "menacing",
+            "rugged"
+          ],
+          "dislikesVibe": [
+            "sharp",
+            "elegant"
+          ],
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 3. Weapons are fine."
+        },
+        "homebrew": true
+      },
+      "el_coyote_cojo": {
+        "name": "El Coyote Cojo",
+        "icon": "fa-beer-mug-empty",
+        "description": "A cantina owned by a Valentino family. Real food, good tequila, and Valentino business at the back tables. Be respectful.",
+        "district": "THE_GLEN",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [],
+          "hostileTypes": [],
+          "visibleChromePolicy": null,
+          "visibleWeaponsPolicy": "banned",
+          "concealedWeaponsPolicy": "allowed",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "Manners. 6th Street signs are noticed.",
+          "formality": 1,
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 7. Guards: Valentinos, Hardened Light. Keep weapons out of sight. Staff or regulars notice signs of: 6th Street."
+        },
+        "homebrew": true
+      },
+      "embers": {
+        "name": "Embers",
+        "icon": "fa-utensils",
+        "description": "A high-class restaurant with real fire grills. Council members eat here, and so do the people who own them.",
+        "district": "THE_GLEN",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [],
+          "hostileTypes": [],
+          "visibleChromePolicy": "banned",
+          "visibleWeaponsPolicy": "banned",
+          "concealedWeaponsPolicy": "banned",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "Formal, by reservation.",
+          "formality": 4,
+          "likesVibe": [
+            "elegant",
+            "sharp"
+          ],
+          "dislikesVibe": [
+            "scrappy",
+            "sleazy"
+          ],
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 8. No weapons."
+        },
+        "homebrew": true
+      },
+      "club_atlantis": {
+        "name": "Club Atlantis",
+        "icon": "fa-fish",
+        "description": "Waterfront club. Underwater theme, actual sharks in the tanks, dirty money in the bathrooms.",
+        "district": "THE_GLEN",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [],
+          "hostileTypes": [],
+          "visibleChromePolicy": "tolerated",
+          "visibleWeaponsPolicy": "banned",
+          "concealedWeaponsPolicy": "tolerated",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "Dressed up.",
+          "formality": 2,
+          "likesVibe": [
+            "flashy",
+            "sexy",
+            "cool"
+          ],
+          "dislikesVibe": [
+            "scrappy"
+          ],
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 7. Weapons are checked at the door."
+        },
+        "homebrew": true
+      },
+      "world_stock_exchange": {
+        "name": "World Stock Exchange",
+        "icon": "fa-chart-line",
+        "description": "The Free City's own exchange since the Accord. Busier than it has ever been.",
+        "district": "THE_GLEN",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [
+            "gangColors",
+            "nomadLeathers"
+          ],
+          "factionCheck": null,
+          "hostileFactions": [],
+          "hostileTypes": [],
+          "visibleChromePolicy": "banned",
+          "visibleWeaponsPolicy": "banned",
+          "concealedWeaponsPolicy": "banned",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "Business dress only.",
+          "formality": 3,
+          "likesVibe": [
+            "sharp"
+          ],
+          "dislikesVibe": [
+            "rebel",
+            "cute"
+          ],
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 10. No weapons."
+        },
+        "homebrew": true
+      },
+      "la_catrina": {
+        "name": "La Catrina",
+        "icon": "fa-cross",
+        "description": "A shrine, chapel and community center. Santa Muerte, saints and candles for the dead. Día de los Muertos starts here.",
+        "district": "VISTA_DEL_REY",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [],
+          "hostileTypes": [],
+          "visibleChromePolicy": null,
+          "visibleWeaponsPolicy": "banned",
+          "concealedWeaponsPolicy": "allowed",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "Respectful. The Valentinos are your hosts.",
+          "formality": 3,
+          "likesVibe": [
+            "elegant"
+          ],
+          "dislikesVibe": [
+            "sleazy",
+            "menacing"
+          ],
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 7. Guards: Valentinos. Keep weapons out of sight."
+        },
+        "homebrew": true
+      },
+      "mercado_sonora": {
+        "name": "Mercado Sonora",
+        "icon": "fa-store",
+        "description": "Food, clothes, guns and gossip under one roof. Prices are fair, because the Valentinos check.",
+        "district": "VISTA_DEL_REY",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [],
+          "hostileTypes": [],
+          "visibleChromePolicy": null,
+          "visibleWeaponsPolicy": "banned",
+          "concealedWeaponsPolicy": "allowed",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "None.",
+          "formality": 1,
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 6. Guards: Valentinos. Keep weapons out of sight."
+        },
+        "homebrew": true
+      },
+      "red_dirt": {
+        "name": "Red Dirt",
+        "icon": "fa-truck-pickup",
+        "description": "Nomad bar by the rail yard. The Aldecaldos drink here. Mind your manners.",
+        "district": "ARROYO",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [],
+          "hostileTypes": [],
+          "visibleChromePolicy": null,
+          "visibleWeaponsPolicy": "tolerated",
+          "concealedWeaponsPolicy": "allowed",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "None. Valentino signs are noticed.",
+          "formality": 1,
+          "likesVibe": [
+            "rugged"
+          ],
+          "dislikesVibe": [
+            "sharp"
+          ],
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 6. Weapons are fine. Staff or regulars notice signs of: Valentinos."
+        },
+        "homebrew": true
+      },
+      "forlorn_hope": {
+        "name": "The Forlorn Hope",
+        "icon": "fa-medal",
+        "description": "Vets' bar since the forties. Neutral ground: 6th Street and Valentino veterans drink at the same counter and don't talk about it.",
+        "district": "ARROYO",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [],
+          "hostileTypes": [],
+          "visibleChromePolicy": null,
+          "visibleWeaponsPolicy": "tolerated",
+          "concealedWeaponsPolicy": "allowed",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "Veterans. Stolen unit patches go badly.",
+          "formality": 2,
+          "likesVibe": [
+            "rugged"
+          ],
+          "dislikesVibe": [
+            "cute",
+            "sleazy"
+          ],
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 7. Weapons stay holstered."
+        },
+        "homebrew": true
+      },
+      "the_armory": {
+        "name": "The Armory",
+        "icon": "fa-gun",
+        "description": "An old National Guard armory. 6th Street's headquarters and arsenal. The General gives speeches from the roof.",
+        "district": "ARROYO",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": "sixth_street",
+          "hostileFactions": [
+            "valentinos",
+            "aldecaldos"
+          ],
+          "hostileTypes": [],
+          "visibleChromePolicy": null,
+          "visibleWeaponsPolicy": "tolerated",
+          "concealedWeaponsPolicy": "allowed",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "6th Street signs, or an escort.",
+          "formality": 2,
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 8. Guards: 6th Street, Hardened Medium. Weapons are fine."
+        },
+        "homebrew": true
+      },
+      "battys_hotel": {
+        "name": "Batty's Hotel",
+        "icon": "fa-umbrella-beach",
+        "description": "A half-finished resort hotel that rents rooms by the night. The owner, Batty, keeps the Voodoo Boys happy and his rooms clean.",
+        "district": "COASTVIEW",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [],
+          "hostileTypes": [],
+          "visibleChromePolicy": null,
+          "visibleWeaponsPolicy": "tolerated",
+          "concealedWeaponsPolicy": "allowed",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "None.",
+          "formality": 1,
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 4. Guards: Voodoo Boys. Weapons are fine."
+        },
+        "homebrew": true
+      },
+      "eden_plaza": {
+        "name": "Eden Plaza",
+        "icon": "fa-warehouse",
+        "description": "A half-built mall turned bazaar. Militech gear with the serial numbers filed off, sold by the crate.",
+        "district": "OCCUPIED_ZONE",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [
+            "voodoo_boys",
+            "arasaka"
+          ],
+          "hostileTypes": [],
+          "visibleChromePolicy": null,
+          "visibleWeaponsPolicy": "banned",
+          "concealedWeaponsPolicy": "banned",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "Barghest patrol it. No NUSA flags.",
+          "formality": 1,
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 7. Guards: Barghest. No weapons."
+        },
+        "homebrew": true
+      },
+      "black_sapphire": {
+        "name": "Black Sapphire",
+        "icon": "fa-champagne-glasses",
+        "description": "An unfinished casino. The officers' club upstairs, the black market downstairs.",
+        "district": "OCCUPIED_ZONE",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [
+            "voodoo_boys",
+            "arasaka"
+          ],
+          "hostileTypes": [],
+          "visibleChromePolicy": "banned",
+          "visibleWeaponsPolicy": "banned",
+          "concealedWeaponsPolicy": "banned",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "Formal, or in uniform.",
+          "formality": 4,
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 8. Guards: Barghest. No weapons."
+        },
+        "homebrew": true
+      },
+      "occupied_zone_checkpoint": {
+        "name": "Occupied Zone checkpoint",
+        "icon": "fa-road-barrier",
+        "description": "Barriers, floodlights and a very slow queue.",
+        "district": "OCCUPIED_ZONE",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [
+            "gangColors"
+          ],
+          "factionCheck": null,
+          "hostileFactions": [
+            "voodoo_boys",
+            "arasaka"
+          ],
+          "hostileTypes": [],
+          "visibleChromePolicy": null,
+          "visibleWeaponsPolicy": "banned",
+          "concealedWeaponsPolicy": "banned",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "Papers first. Any gang's colors are flagged.",
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 9. No weapons."
+        },
+        "homebrew": true
+      },
+      "aldecaldo_camp": {
+        "name": "Aldecaldo Camp",
+        "icon": "fa-campground",
+        "description": "A moving town of trucks, trailers and workshops east of the city. Welcome if you're polite and useful. Their mechanics are the best in California.",
+        "district": "BADLANDS",
+        "criteria": {
+          "minStyleScore": null,
+          "maxStyleScore": null,
+          "minTier": null,
+          "requiredStyles": [],
+          "bannedStyles": [],
+          "factionCheck": null,
+          "hostileFactions": [
+            "badlands_wraiths",
+            "sixth_street"
+          ],
+          "hostileTypes": [],
+          "visibleChromePolicy": null,
+          "visibleWeaponsPolicy": "tolerated",
+          "concealedWeaponsPolicy": "allowed",
+          "minVisibleChrome": null,
+          "maxVisibleChrome": null,
+          "dressCode": "Nomad patches welcome. Unearned ones are an insult.",
+          "formality": 1,
+          "likesVibe": [
+            "rugged"
+          ],
+          "dislikesVibe": [
+            "sharp",
+            "sleazy"
+          ],
+          "minCool": null,
+          "minRep": null,
+          "maxRep": null,
+          "minGrooming": null,
+          "minWS": null,
+          "notes": "Security Code 7. Guards: Aldecaldo Peacekeepers. Weapons stay holstered."
+        },
+        "homebrew": true
+      }
+    },
+    "brands": {
+      "jinguji": {
+        "label": "Jinguji",
+        "tier": "hauteCouture",
+        "styleAffinity": {
+          "highFashion": 10,
+          "urbanFlash": 4
+        },
+        "districtAffinity": {
+          "DOWNTOWN": 4,
+          "CORPORATE_PLAZA": 4
+        },
+        "heatProfile": 7,
+        "recognition": "iconic",
+        "counterfeit": {
+          "exists": true,
+          "replicaTiers": [
+            "streetKnockoff",
+            "premiumReplica"
+          ]
+        },
+        "vibe": {
+          "elegant": 2,
+          "sharp": 1
+        },
+        "motto": "",
+        "lore": "Downtown's designer house. A jacket costs a month's rent. A good one costs a car.",
+        "signaturePieces": [],
+        "homebrew": true
+      },
+      "zhukova": {
+        "label": "Zhukova",
+        "tier": "massMarket",
+        "styleAffinity": {
+          "genericChic": 8
+        },
+        "districtAffinity": {},
+        "heatProfile": 2,
+        "recognition": "known",
+        "counterfeit": {
+          "exists": false,
+          "replicaTiers": []
+        },
+        "vibe": {
+          "rugged": 1,
+          "rebel": 1
+        },
+        "motto": "",
+        "lore": "Makers of the Dirk, the armored jacket that passes for an ordinary bad decision.",
+        "signaturePieces": [],
+        "homebrew": true
+      },
+      "montage": {
+        "label": "Montage",
+        "tier": "premium",
+        "styleAffinity": {
+          "genericChic": 5,
+          "gangColors": 5
+        },
+        "districtAffinity": {},
+        "heatProfile": 2,
+        "recognition": "known",
+        "counterfeit": {
+          "exists": true,
+          "replicaTiers": [
+            "streetKnockoff"
+          ]
+        },
+        "vibe": {
+          "cool": 1,
+          "flashy": 1
+        },
+        "motto": "",
+        "lore": "Clothes that change their mind, sold to people who need to.",
+        "signaturePieces": [],
+        "homebrew": true
+      },
+      "lotos": {
+        "label": "Lotos",
+        "tier": "luxury",
+        "styleAffinity": {
+          "businesswear": 4
+        },
+        "districtAffinity": {},
+        "heatProfile": 2,
+        "recognition": "niche",
+        "counterfeit": {
+          "exists": false,
+          "replicaTiers": []
+        },
+        "vibe": {
+          "sharp": 1,
+          "cool": 1
+        },
+        "motto": "",
+        "lore": "Netrunner suits for people whose chair costs more than your car.",
+        "signaturePieces": [],
+        "homebrew": true
+      },
+      "bodyweight": {
+        "label": "Bodyweight",
+        "tier": "premium",
+        "styleAffinity": {
+          "genericChic": 3,
+          "businesswear": 2
+        },
+        "districtAffinity": {},
+        "heatProfile": 2,
+        "recognition": "known",
+        "counterfeit": {
+          "exists": false,
+          "replicaTiers": []
+        },
+        "vibe": {
+          "cool": 1
+        },
+        "motto": "",
+        "lore": "Second-skin suits with the plumbing built in.",
+        "signaturePieces": [],
+        "homebrew": true
+      },
+      "gibson_battlegear": {
+        "label": "Gibson Battlegear",
+        "tier": "premium",
+        "styleAffinity": {
+          "gangColors": 4,
+          "businesswear": 4
+        },
+        "districtAffinity": {},
+        "heatProfile": 2,
+        "recognition": "iconic",
+        "counterfeit": {
+          "exists": true,
+          "replicaTiers": [
+            "streetKnockoff"
+          ]
+        },
+        "vibe": {
+          "menacing": 1,
+          "rugged": 1
+        },
+        "motto": "",
+        "lore": "Armor for people who want it noticed.",
+        "signaturePieces": [],
+        "homebrew": true
+      }
+    },
+    "archetypes": {
+      "corpo_security": {
+        "description": "Militech service staff, Lazarus contractors, the consortium's guards on Charter Hill. Tactical gear under business-casual layers. These are the people corps send when a problem needs to go away before the evening news."
+      },
+      "gang_booster": {
+        "description": "Combat gangers with their chrome showing. Colors worn loud, armor welcome, subtlety optional: the Mox on a bad night, the Animals on a good one, and every crew that wants to be them."
+      },
+      "gang_poser": {
+        "description": "Identity is the weapon. The Usagi in fur and silk, the DeadWoods in long coats, the Princesses of Justice in full costume. The look is the gang, and the commitment is what frightens people."
+      },
+      "gang_organized": {
+        "description": "Tyger Claws in neon, the Valentinos in gold, the Kimen-Gumi behind demon masks. Structured, territorial, and dressed well enough to do business while carrying a sword."
+      },
+      "gang_cult": {
+        "description": "Belief before territory. The Flickerheads and their static, and whatever preacher set up under the overpass this month. The clothes serve the faith."
+      },
+      "gang_cult_purity": {
+        "description": "Chrome is corruption and flesh is sacred. Austere clothes, no visible augmentation, and the certainty that everyone with a socket is damned. The poverty is deliberate."
+      },
+      "nomad_raider": {
+        "description": "Wraiths and every other pack preying on the highways. Scavenged gear, stolen chrome and the pale patch on the jacket where a family's sign used to be."
+      },
+      "nomad_corpo": {
+        "description": "The Nomad who took the contract: Petrochem escort, Militech convoy, somebody's tanker run. Still wears the leathers, but the patch is a logo. The family thinks they sold out and the corp thinks they're disposable."
+      },
+      "streetrat_squatter": {
+        "description": "People holding ground nobody else wants: West Wind's dead penthouses, a stairwell in Coastview, a floor of an office tower with no lifts. They might not have much, but they'll fight for it. Scrapped-together outfits and improvised armor."
+      },
+      "lawman_deputy": {
+        "description": "The Kimen-Gumi in Kabuki, Lazarus at North Oak, whoever holds the district's security contract this quarter. Better equipped than the NCPD, and answerable to an invoice."
+      }
+    }
+  },
+  "shops": [],
+  "trends": [],
+  "uniforms": [],
+  "items": []
+}

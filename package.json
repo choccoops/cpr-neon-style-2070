@@ -1,0 +1,17 @@
+{
+  "name": "cpr-neon-style-2070",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "gen:content": "node tools/gen-content.mjs",
+    "gen:journal": "node tools/gen-journal.mjs",
+    "build:drops": "node tools/build-drops.mjs",
+    "build:packs": "node tools/build-packs.mjs",
+    "build": "npm run gen:content && npm run build:drops && npm run gen:journal && npm run build:packs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node tools/check.mjs"
+  },
+  "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "^3.0.5"
+  }
+}

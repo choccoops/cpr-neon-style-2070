@@ -1,0 +1,60 @@
+{
+  "_id": "1172ff586d9e9596",
+  "_key": "!items!1172ff586d9e9596",
+  "name": "Secondhand Sun Sail Coat",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/sail-coat.svg",
+  "system": {
+    "description": {
+      "value": "<p>Cut from a racing sail that was never raced. You can still read half a sponsor across the shoulders.</p>"
+    },
+    "type": "jacket",
+    "style": "bagLadyChic",
+    "brand": "Secondhand Sun",
+    "price": {
+      "market": 0
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 2200,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "coat",
+        "iconKind": "coat-duster",
+        "brand": "secondhand_sun",
+        "colors": {
+          "primary": "#c9b48a",
+          "accent": "#d46a3a"
+        },
+        "vibe": {
+          "scrappy": 1,
+          "rugged": 1
+        },
+        "formality": 1,
+        "fit": "loose",
+        "condition": "worn",
+        "layer": 4
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "entropism"
+      }
+    }
+  }
+}

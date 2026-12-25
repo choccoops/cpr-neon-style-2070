@@ -1,0 +1,58 @@
+{
+  "_id": "0af9cef3e9802fb4",
+  "_key": "!items!0af9cef3e9802fb4",
+  "name": "Mile Marker Tire-Tread Jacket",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/tire-tread-jacket.svg",
+  "system": {
+    "description": {
+      "value": "<p>The shoulders are tire rubber, the rest is hide that never met a cow. Slide down a road in it once and you'll understand the rubber. It isn't rated to stop anything faster than a road.</p>"
+    },
+    "type": "jacket",
+    "style": "nomadLeathers",
+    "brand": "Mile Marker",
+    "price": {
+      "market": 0
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 2900,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "jacket",
+        "iconKind": "jacket-biker",
+        "brand": "mile_marker",
+        "colors": {
+          "primary": "#2a2622",
+          "accent": "#8a6a45"
+        },
+        "vibe": {
+          "rugged": 2,
+          "menacing": 1
+        },
+        "formality": 1,
+        "layer": 3
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "nomadLeathers"
+      }
+    }
+  }
+}

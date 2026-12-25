@@ -1,0 +1,80 @@
+{
+  "format": "ncsoa-content-pack",
+  "version": 1,
+  "id": "loudmouth-01",
+  "name": "Loudmouth: Rooftop Season",
+  "release": "1.0.0",
+  "note": "Kabuki rooftop streetwear that started as knock-offs and got better than the originals. The shop is on a different roof every week. Unofficial fan content.",
+  "custom": {
+    "brands": {
+      "loudmouth": {
+        "label": "Loudmouth",
+        "tier": "street",
+        "styleAffinity": {
+          "genericChic": 8,
+          "urbanFlash": 5
+        },
+        "districtAffinity": {
+          "KABUKI": 5,
+          "LITTLE_CHINA": 3
+        },
+        "heatProfile": 4,
+        "recognition": "known",
+        "counterfeit": {
+          "exists": true,
+          "replicaTiers": [
+            "streetKnockoff"
+          ]
+        },
+        "vibe": {
+          "flashy": 2,
+          "cute": 1,
+          "rebel": 2
+        },
+        "motto": "Say it louder.",
+        "lore": "It began as fake Tokyo streetwear, run up on a stolen loom by friends of the G4. Then the fakes got good. Now somebody is faking Loudmouth, and Loudmouth is flattered, then furious.",
+        "signaturePieces": [
+          "the Echo Jacket",
+          "the First Run shell"
+        ],
+        "homebrew": true
+      }
+    }
+  },
+  "shops": [
+    {
+      "id": "loudmouth-roof",
+      "name": "Loudmouth, This Week's Roof",
+      "note": "A tarp, a rail, a speaker and somebody watching the stairs. Finding it is a job in itself. The First Run shell is only here if you put it here: add it by hand. The Big Sister Patch is never for sale.",
+      "priceModifier": 1,
+      "stock": {
+        "count": 6,
+        "manual": [],
+        "query": {
+          "sources": [
+            "cpr-neon-style-2070.clothing-drops-2070"
+          ],
+          "types": [
+            "clothing"
+          ],
+          "styles": [],
+          "brands": [
+            "loudmouth"
+          ],
+          "slots": [
+            "jacket",
+            "overshirt",
+            "shirt",
+            "pants",
+            "shoes",
+            "hat",
+            "glasses"
+          ],
+          "priceMin": null,
+          "priceMax": null,
+          "nameContains": ""
+        }
+      }
+    }
+  ]
+}

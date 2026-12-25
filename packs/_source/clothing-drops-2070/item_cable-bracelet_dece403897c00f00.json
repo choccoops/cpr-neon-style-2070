@@ -1,0 +1,58 @@
+{
+  "_id": "dece403897c00f00",
+  "_key": "!items!dece403897c00f00",
+  "name": "Secondhand Sun Cable Bracelet",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/cable-bracelet.svg",
+  "system": {
+    "description": {
+      "value": "<p>Braided lift cable, burned smooth at the ends. Children make them on the boardwalk and will take a snack for one.</p>"
+    },
+    "type": "jewelry",
+    "style": "bagLadyChic",
+    "brand": "Secondhand Sun",
+    "price": {
+      "market": 0
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 2700,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "wristband",
+        "iconKind": "charm",
+        "brand": "secondhand_sun",
+        "colors": {
+          "primary": "#d46a3a",
+          "accent": "#c9b48a"
+        },
+        "vibe": {
+          "scrappy": 1,
+          "cute": 1
+        },
+        "formality": 1,
+        "layer": 1
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "entropism"
+      }
+    }
+  }
+}

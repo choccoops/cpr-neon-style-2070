@@ -1,0 +1,57 @@
+{
+  "_id": "17daa1e3706b16c1",
+  "_key": "!items!17daa1e3706b16c1",
+  "name": "Mile Marker Shemagh",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/shemagh.svg",
+  "system": {
+    "description": {
+      "value": "<p>Keeps grit out of your teeth. Also a sling, a strainer, a flag and, on one occasion everybody still talks about, a fan belt.</p>"
+    },
+    "type": "hats",
+    "style": "nomadLeathers",
+    "brand": "Mile Marker",
+    "price": {
+      "market": 0
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "scarf",
+        "iconKind": "scarf-shemagh",
+        "brand": "mile_marker",
+        "colors": {
+          "primary": "#b99b6b",
+          "accent": "#7a3b2e"
+        },
+        "vibe": {
+          "rugged": 1
+        },
+        "formality": 1,
+        "layer": 2
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "nomadLeathers"
+      }
+    }
+  }
+}

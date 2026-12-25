@@ -1,0 +1,59 @@
+{
+  "_id": "eb699be85dede904",
+  "_key": "!items!eb699be85dede904",
+  "name": "Network 54 Field Blazer",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/network-54-field-blazer.svg",
+  "system": {
+    "description": {
+      "value": "<p>Broadcast blue, cut to look right from the waist up. There's a mic loop on the lapel and a pocket for the statement you're about to read out.</p>"
+    },
+    "type": "jacket",
+    "style": "urbanFlash",
+    "price": {
+      "market": 500
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 5200,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "jacket",
+        "iconKind": "jacket-blazer",
+        "colors": {
+          "primary": "#1f3a93",
+          "accent": "#f2f2f2"
+        },
+        "vibe": {
+          "sharp": 1,
+          "flashy": 1
+        },
+        "formality": 3,
+        "layer": 3,
+        "faction": {
+          "network54": 55
+        }
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "neoKitsch"
+      }
+    }
+  }
+}

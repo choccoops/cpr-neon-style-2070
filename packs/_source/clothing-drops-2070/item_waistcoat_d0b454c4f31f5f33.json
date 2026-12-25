@@ -1,0 +1,59 @@
+{
+  "_id": "d0b454c4f31f5f33",
+  "_key": "!items!d0b454c4f31f5f33",
+  "name": "Quorum Waistcoat",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/waistcoat.svg",
+  "system": {
+    "description": {
+      "value": "<p>Slate gray, five buttons, a flat inside pocket for a card or something card-shaped. It stops drafts. It doesn't stop bullets.</p>"
+    },
+    "type": "jacket",
+    "style": "businesswear",
+    "brand": "Quorum",
+    "price": {
+      "market": 500
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 1400,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "vest",
+        "iconKind": "vest-waistcoat",
+        "brand": "quorum",
+        "colors": {
+          "primary": "#3a4252",
+          "accent": "#8c96a3"
+        },
+        "vibe": {
+          "sharp": 1,
+          "elegant": 1
+        },
+        "formality": 3,
+        "fit": "tailored",
+        "layer": 2
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "neoMilitarism"
+      }
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "_id": "f0e92dfd11b8317b",
+  "_key": "!items!f0e92dfd11b8317b",
+  "name": "Quorum Minutes Shirt",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/minutes-shirt.svg",
+  "system": {
+    "description": {
+      "value": "<p>White, pressed, forgettable. Made for the person at the end of the table who writes down what everyone else will deny.</p>"
+    },
+    "type": "top",
+    "style": "businesswear",
+    "brand": "Quorum",
+    "price": {
+      "market": 50
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 1000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "shirt",
+        "iconKind": "shirt",
+        "brand": "quorum",
+        "colors": {
+          "primary": "#e8eaed",
+          "accent": "#1c1f26"
+        },
+        "vibe": {
+          "sharp": 1
+        },
+        "formality": 3,
+        "fit": "slim",
+        "layer": 1
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "neoMilitarism"
+      }
+    }
+  }
+}

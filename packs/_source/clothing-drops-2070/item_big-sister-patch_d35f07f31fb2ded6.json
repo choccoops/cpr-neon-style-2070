@@ -1,0 +1,61 @@
+{
+  "_id": "d35f07f31fb2ded6",
+  "_key": "!items!d35f07f31fb2ded6",
+  "name": "Loudmouth Big Sister Patch",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/loudmouth-01/big-sister-patch.svg",
+  "system": {
+    "description": {
+      "value": "<p>Lizzie, winking, with a Loudmouth grin. The Mox hand these over; they never go on the rail. Wear one you didn't earn and somebody will ask who gave it to you, and wait for the answer.</p>"
+    },
+    "type": "hats",
+    "style": "gangColors",
+    "brand": "Loudmouth",
+    "price": {
+      "market": 10
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "8ec744d84ce176b1",
+  "sort": 800,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "loudmouth-01",
+        "scSlot": "patch",
+        "iconKind": "patch",
+        "brand": "loudmouth",
+        "colors": {
+          "primary": "#ff3fa4",
+          "accent": "#111111"
+        },
+        "vibe": {
+          "rebel": 1
+        },
+        "formality": 2,
+        "layer": 1,
+        "faction": {
+          "the_mox": 55
+        }
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "gangColors",
+        "faction": "mox"
+      }
+    }
+  }
+}

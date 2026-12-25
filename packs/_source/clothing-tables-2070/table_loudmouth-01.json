@@ -1,0 +1,166 @@
+{
+  "_id": "1839c8612f169b03",
+  "_key": "!tables!1839c8612f169b03",
+  "name": "What's left on the rack",
+  "img": "icons/svg/d20-black.svg",
+  "description": "<p>Loudmouth, after the crowd has been through it.</p>",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "night-city-style-over-all": {
+      "drop": "loudmouth-01",
+      "release": "1.0.0"
+    }
+  },
+  "results": [
+    {
+      "_id": "d3b7541de557f2e2",
+      "type": "document",
+      "name": "Loudmouth Static Tee",
+      "img": "modules/cpr-neon-style-2070/ncsoa-icons/loudmouth-01/static-tee.svg",
+      "description": "In your size.",
+      "documentUuid": "Compendium.cpr-neon-style-2070.clothing-drops-2070.Item.72a4a3c72e4c404f",
+      "weight": 2,
+      "range": [
+        1,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!1839c8612f169b03.d3b7541de557f2e2"
+    },
+    {
+      "_id": "4c1a95cbe0d253ce",
+      "type": "document",
+      "name": "Loudmouth Shout Hoodie",
+      "img": "modules/cpr-neon-style-2070/ncsoa-icons/loudmouth-01/shout-hoodie.svg",
+      "description": "",
+      "documentUuid": "Compendium.cpr-neon-style-2070.clothing-drops-2070.Item.fe42929e2c6f654c",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!1839c8612f169b03.4c1a95cbe0d253ce"
+    },
+    {
+      "_id": "f3b5e70d427aaef0",
+      "type": "document",
+      "name": "Loudmouth Drop-Crotch Cargos",
+      "img": "modules/cpr-neon-style-2070/ncsoa-icons/loudmouth-01/drop-crotch-cargos.svg",
+      "description": "One pocket is already painted.",
+      "documentUuid": "Compendium.cpr-neon-style-2070.clothing-drops-2070.Item.e25b96dbd2bb0594",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!1839c8612f169b03.f3b5e70d427aaef0"
+    },
+    {
+      "_id": "30678438d636f47b",
+      "type": "document",
+      "name": "Loudmouth Jump Platforms",
+      "img": "modules/cpr-neon-style-2070/ncsoa-icons/loudmouth-01/jump-platforms.svg",
+      "description": "",
+      "documentUuid": "Compendium.cpr-neon-style-2070.clothing-drops-2070.Item.903a0248766a5b5c",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!1839c8612f169b03.30678438d636f47b"
+    },
+    {
+      "_id": "ef11301ac029bbe3",
+      "type": "document",
+      "name": "Loudmouth Cans",
+      "img": "modules/cpr-neon-style-2070/ncsoa-icons/loudmouth-01/cans.svg",
+      "description": "",
+      "documentUuid": "Compendium.cpr-neon-style-2070.clothing-drops-2070.Item.5a372c962fbdec3e",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!1839c8612f169b03.ef11301ac029bbe3"
+    },
+    {
+      "_id": "fd193a49fb279f2c",
+      "type": "document",
+      "name": "Loudmouth Second Face Visor",
+      "img": "modules/cpr-neon-style-2070/ncsoa-icons/loudmouth-01/second-face-visor.svg",
+      "description": "",
+      "documentUuid": "Compendium.cpr-neon-style-2070.clothing-drops-2070.Item.4e2df8d29d623fc3",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!1839c8612f169b03.fd193a49fb279f2c"
+    },
+    {
+      "_id": "6b54d92d50c5ef63",
+      "type": "document",
+      "name": "Loudmouth Echo Jacket",
+      "img": "modules/cpr-neon-style-2070/ncsoa-icons/loudmouth-01/echo-jacket.svg",
+      "description": "Somebody else is reaching for it.",
+      "documentUuid": "Compendium.cpr-neon-style-2070.clothing-drops-2070.Item.7024540fa5b928e6",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!1839c8612f169b03.6b54d92d50c5ef63"
+    },
+    {
+      "_id": "7ad715ae7b546170",
+      "type": "document",
+      "name": "Loudmouth Rooftop Shell, First Run",
+      "img": "modules/cpr-neon-style-2070/ncsoa-icons/loudmouth-01/rooftop-shell.svg",
+      "description": "Numbered. The asking price doubles.",
+      "documentUuid": "Compendium.cpr-neon-style-2070.clothing-drops-2070.Item.e9442c449b576a8d",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!1839c8612f169b03.7ad715ae7b546170"
+    },
+    {
+      "_id": "c95c0f492eb6d3c2",
+      "type": "text",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "description": "Nothing. The Kimen-Gumi are on the stairs.",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!1839c8612f169b03.c95c0f492eb6d3c2"
+    }
+  ]
+}

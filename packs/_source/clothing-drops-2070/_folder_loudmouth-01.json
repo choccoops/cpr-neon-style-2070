@@ -1,0 +1,17 @@
+{
+  "_id": "8ec744d84ce176b1",
+  "_key": "!folders!8ec744d84ce176b1",
+  "name": "Loudmouth: Rooftop Season",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 200,
+  "color": null,
+  "description": "Kabuki rooftop streetwear that started as knock-offs and got better than the originals. The shop is on a different roof every week. Unofficial fan content.",
+  "flags": {
+    "night-city-style-over-all": {
+      "drop": "loudmouth-01",
+      "release": "1.0.0"
+    }
+  }
+}

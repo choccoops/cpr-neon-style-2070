@@ -1,0 +1,58 @@
+{
+  "_id": "df2cfd76ff4cfee4",
+  "_key": "!items!df2cfd76ff4cfee4",
+  "name": "Danger Gal Sensor-Ear Headset",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/danger-gal-sensor-ear-headset.svg",
+  "system": {
+    "description": {
+      "value": "<p>Cat-ear headset, costume copy. The ears swivel. They can't hear anything. The real ones can hear you being disappointed.</p>"
+    },
+    "type": "hats",
+    "style": "businesswear",
+    "price": {
+      "market": 500
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 5000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "hat",
+        "iconKind": "headphones",
+        "colors": {
+          "primary": "#ff5fa2",
+          "accent": "#111111"
+        },
+        "vibe": {
+          "cute": 2
+        },
+        "formality": 2,
+        "layer": 1,
+        "faction": {
+          "danger_gal": 55
+        }
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "neoMilitarism"
+      }
+    }
+  }
+}

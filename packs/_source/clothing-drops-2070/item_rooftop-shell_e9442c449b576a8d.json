@@ -1,0 +1,64 @@
+{
+  "_id": "e9442c449b576a8d",
+  "_key": "!items!e9442c449b576a8d",
+  "name": "Loudmouth Rooftop Shell, First Run",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/loudmouth-01/rooftop-shell.svg",
+  "system": {
+    "description": {
+      "value": "<p>Forty made, numbered inside the collar. The lining is a map of every roof the shop has used, including the ones that have since been demolished.</p>"
+    },
+    "type": "jacket",
+    "style": "urbanFlash",
+    "brand": "Loudmouth",
+    "price": {
+      "market": 500
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "8ec744d84ce176b1",
+  "sort": 900,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "loudmouth-01",
+        "scSlot": "coat",
+        "iconKind": "coat-raincoat",
+        "brand": "loudmouth",
+        "colors": {
+          "primary": "#ff3fa4",
+          "accent": "#ffe14d"
+        },
+        "vibe": {
+          "flashy": 2,
+          "cool": 2
+        },
+        "formality": 2,
+        "fit": "oversized",
+        "material": "ripstop",
+        "layer": 4,
+        "faction": {
+          "g4": 40
+        }
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "neoKitsch",
+        "faction": "mox"
+      }
+    }
+  }
+}

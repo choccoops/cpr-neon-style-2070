@@ -1,0 +1,64 @@
+{
+  "_id": "72a4a3c72e4c404f",
+  "_key": "!items!72a4a3c72e4c404f",
+  "name": "Loudmouth Static Tee",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/loudmouth-01/static-tee.svg",
+  "system": {
+    "description": {
+      "value": "<p>The print is a blur until you move. Then it's a cartoon mouth, mid-swear. Teachers hate it, which is most of the marketing.</p>"
+    },
+    "type": "top",
+    "style": "genericChic",
+    "brand": "Loudmouth",
+    "price": {
+      "market": 20
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "8ec744d84ce176b1",
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "loudmouth-01",
+        "scSlot": "shirt",
+        "iconKind": "tee",
+        "brand": "loudmouth",
+        "colors": {
+          "primary": "#ffe14d",
+          "accent": "#111111"
+        },
+        "vibe": {
+          "flashy": 1,
+          "cute": 1
+        },
+        "formality": 1,
+        "fit": "loose",
+        "pattern": "holo",
+        "layer": 1,
+        "faction": {
+          "g4": 20
+        }
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "kitsch",
+        "faction": "mox"
+      }
+    }
+  }
+}

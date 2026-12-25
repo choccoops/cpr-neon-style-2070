@@ -1,0 +1,1937 @@
+{
+  "format": "ncsoa-drop",
+  "version": 1,
+  "id": "free-city-basics-2070-01",
+  "name": "Free City Basics 2070",
+  "release": "1.0.0",
+  "note": "58 pieces the Free City wears to work, to church and to the next county: six house labels, and one or two honest pieces for the crews and companies that had none. A piece with somebody's mark on it doesn't make you one of them. Unofficial fan content.",
+  "brands": {
+    "dryside": {
+      "label": "Dryside",
+      "tier": "massMarket",
+      "styleAffinity": {
+        "genericChic": 8
+      },
+      "districtAffinity": {
+        "DOWNTOWN": 2,
+        "WELLSPRINGS": 3
+      },
+      "heatProfile": 2,
+      "recognition": "known",
+      "counterfeit": {
+        "exists": false,
+        "replicaTiers": []
+      },
+      "vibe": {
+        "cool": 1,
+        "rugged": 1
+      },
+      "motto": "You'll be fine.",
+      "lore": "Rain gear for a city with acid drizzle, sold in stations, by people who are also waiting for a train.",
+      "signaturePieces": [
+        "the Drizzle Shell"
+      ],
+      "homebrew": true
+    },
+    "quorum": {
+      "label": "Quorum",
+      "tier": "premium",
+      "styleAffinity": {
+        "businesswear": 10
+      },
+      "districtAffinity": {
+        "CORPORATE_PLAZA": 5,
+        "CHARTER_HILL": 4,
+        "THE_GLEN": 4
+      },
+      "heatProfile": 3,
+      "recognition": "known",
+      "counterfeit": {
+        "exists": true,
+        "replicaTiers": [
+          "premiumReplica"
+        ]
+      },
+      "vibe": {
+        "sharp": 2,
+        "elegant": 1
+      },
+      "motto": "You were asked to attend.",
+      "lore": "Suits for people who sit in the meeting and don't speak. The cut is severe and the label is inside, where only your tailor and your mugger will see it.",
+      "signaturePieces": [
+        "the Standing Collar Coat"
+      ],
+      "homebrew": true
+    },
+    "gilt_and_candle": {
+      "label": "Gilt & Candle",
+      "tier": "premium",
+      "styleAffinity": {
+        "urbanFlash": 9
+      },
+      "districtAffinity": {
+        "VISTA_DEL_REY": 5,
+        "THE_GLEN": 3,
+        "WELLSPRINGS": 3
+      },
+      "heatProfile": 4,
+      "recognition": "known",
+      "counterfeit": {
+        "exists": true,
+        "replicaTiers": [
+          "streetKnockoff"
+        ]
+      },
+      "vibe": {
+        "elegant": 2,
+        "flashy": 2
+      },
+      "motto": "Come as you're blessed.",
+      "lore": "A Heywood family workshop that used to embroider altar cloths. They still do. The jackets pay for it.",
+      "signaturePieces": [
+        "the Vigil Jacket"
+      ],
+      "homebrew": true
+    },
+    "secondhand_sun": {
+      "label": "Secondhand Sun",
+      "tier": "street",
+      "styleAffinity": {
+        "bagLadyChic": 9
+      },
+      "districtAffinity": {
+        "COASTVIEW": 5,
+        "WEST_WIND": 5
+      },
+      "heatProfile": 1,
+      "recognition": "niche",
+      "counterfeit": {
+        "exists": false,
+        "replicaTiers": []
+      },
+      "vibe": {
+        "scrappy": 2,
+        "rugged": 1
+      },
+      "motto": "The view was included.",
+      "lore": "A Pacifica co-op that cuts clothes from what the resorts left behind: sails, awnings, banners for a season that never opened.",
+      "signaturePieces": [
+        "the Sail Coat"
+      ],
+      "homebrew": true
+    },
+    "mile_marker": {
+      "label": "Mile Marker",
+      "tier": "street",
+      "styleAffinity": {
+        "nomadLeathers": 10
+      },
+      "districtAffinity": {
+        "BADLANDS": 5,
+        "LAGUNA_BEND": 3
+      },
+      "heatProfile": 1,
+      "recognition": "niche",
+      "counterfeit": {
+        "exists": false,
+        "replicaTiers": []
+      },
+      "vibe": {
+        "rugged": 3
+      },
+      "motto": "Ask how far it's come.",
+      "lore": "Not a company. A stamp, used by a few camps on work they'd sign their name to. It's traded, mended and handed down, and very rarely sold.",
+      "signaturePieces": [
+        "the Dust Coat"
+      ],
+      "homebrew": true
+    },
+    "overlook": {
+      "label": "Overlook",
+      "tier": "luxury",
+      "styleAffinity": {
+        "highFashion": 12
+      },
+      "districtAffinity": {
+        "NORTH_OAK": 5,
+        "CORPORATE_PLAZA": 4,
+        "CHARTER_HILL": 3
+      },
+      "heatProfile": 7,
+      "recognition": "iconic",
+      "counterfeit": {
+        "exists": true,
+        "replicaTiers": [
+          "streetKnockoff",
+          "premiumReplica"
+        ]
+      },
+      "vibe": {
+        "elegant": 3,
+        "cool": 1
+      },
+      "motto": "Seen from above.",
+      "lore": "Eveningwear with no price on the tag. If you turn the tag over to look, a very kind person will help you find the door.",
+      "signaturePieces": [
+        "the Skyline Gown"
+      ],
+      "homebrew": true
+    }
+  },
+  "shops": [
+    {
+      "id": "jinguji-floor",
+      "name": "Jinguji Floor",
+      "note": "Jinguji, Downtown. Staff read your outfit before you speak. Priced for people who don't ask.",
+      "priceModifier": 1.2,
+      "stock": {
+        "count": 6,
+        "manual": [],
+        "query": {
+          "sources": [
+            "cpr-neon-style-2070.clothing-drops-2070",
+            "cpr-neon-hub.fashion-2070"
+          ],
+          "types": [
+            "clothing"
+          ],
+          "styles": [],
+          "brands": [
+            "overlook",
+            "gilt_and_candle",
+            "jinguji"
+          ],
+          "slots": [],
+          "priceMin": null,
+          "priceMax": null,
+          "nameContains": ""
+        }
+      }
+    },
+    {
+      "id": "the-view-atrium",
+      "name": "The View Atrium",
+      "note": "The View, Corporate Plaza. Glass, water features, and guards dressed as concierges.",
+      "priceModifier": 1.1,
+      "stock": {
+        "count": 8,
+        "manual": [],
+        "query": {
+          "sources": [
+            "cpr-neon-style-2070.clothing-drops-2070"
+          ],
+          "types": [
+            "clothing"
+          ],
+          "styles": [],
+          "brands": [
+            "overlook",
+            "quorum"
+          ],
+          "slots": [],
+          "priceMin": null,
+          "priceMax": null,
+          "nameContains": ""
+        }
+      }
+    },
+    {
+      "id": "bulwark-concourse",
+      "name": "Bulwark Concourse",
+      "note": "Bulwark, Wellsprings. The mall your mother means when she says the mall.",
+      "priceModifier": 1,
+      "stock": {
+        "count": 12,
+        "manual": [],
+        "query": {
+          "sources": [
+            "cpr-neon-style-2070.clothing-drops-2070"
+          ],
+          "types": [
+            "clothing"
+          ],
+          "styles": [],
+          "brands": [
+            "dryside",
+            "quorum"
+          ],
+          "slots": [],
+          "priceMin": null,
+          "priceMax": null,
+          "nameContains": ""
+        }
+      }
+    },
+    {
+      "id": "roundabout-stall",
+      "name": "Roundabout Stall",
+      "note": "Kabuki Roundabout. Cash, no receipts, and the Claws have already had their cut.",
+      "priceModifier": 0.9,
+      "stock": {
+        "count": 10,
+        "manual": [],
+        "query": {
+          "sources": [
+            "cpr-neon-style-2070.clothing-drops-2070",
+            "cpr-neon-hub.fashion-2070"
+          ],
+          "types": [
+            "clothing"
+          ],
+          "styles": [
+            "genericChic"
+          ],
+          "brands": [],
+          "slots": [],
+          "priceMin": null,
+          "priceMax": 50,
+          "nameContains": ""
+        }
+      }
+    },
+    {
+      "id": "sonora-sunday",
+      "name": "Sonora Sunday",
+      "note": "Mercado Sonora, Vista del Rey, after the last service. Prices are fair, because the Valentinos check.",
+      "priceModifier": 1,
+      "stock": {
+        "count": 10,
+        "manual": [],
+        "query": {
+          "sources": [
+            "cpr-neon-style-2070.clothing-drops-2070"
+          ],
+          "types": [
+            "clothing"
+          ],
+          "styles": [],
+          "brands": [
+            "gilt_and_candle",
+            "dryside"
+          ],
+          "slots": [],
+          "priceMin": null,
+          "priceMax": null,
+          "nameContains": ""
+        }
+      }
+    },
+    {
+      "id": "eden-plaza-surplus",
+      "name": "Eden Plaza Surplus",
+      "note": "Eden Plaza, Occupied Zone. Sold by the crate, no NUSA marks. Anything with a company's name on it is stolen: take those off the rail if you don't want the players in uniform.",
+      "priceModifier": 0.8,
+      "stock": {
+        "count": 6,
+        "manual": [],
+        "query": {
+          "sources": [
+            "cpr-neon-style-2070.clothing-drops-2070",
+            "cpr-neon-hub.fashion-2070"
+          ],
+          "types": [
+            "clothing"
+          ],
+          "styles": [
+            "businesswear"
+          ],
+          "brands": [],
+          "slots": [],
+          "priceMin": null,
+          "priceMax": 500,
+          "nameContains": ""
+        }
+      }
+    },
+    {
+      "id": "the-commons-swap",
+      "name": "The Commons Swap",
+      "note": "The Commons, Rancho Coronado. Trade accepted. So are apologies.",
+      "priceModifier": 1,
+      "stock": {
+        "count": 8,
+        "manual": [],
+        "query": {
+          "sources": [
+            "cpr-neon-style-2070.clothing-drops-2070",
+            "cpr-neon-hub.fashion-2070"
+          ],
+          "types": [
+            "clothing"
+          ],
+          "styles": [
+            "bagLadyChic",
+            "genericChic"
+          ],
+          "brands": [],
+          "slots": [],
+          "priceMin": null,
+          "priceMax": 50,
+          "nameContains": ""
+        }
+      }
+    },
+    {
+      "id": "camp-tailgate",
+      "name": "Camp Tailgate",
+      "note": "Aldecaldo Camp, off the back of a truck. Only for Nomads, or friends somebody will answer for. Free, or a fair swap.",
+      "priceModifier": 1,
+      "stock": {
+        "count": 6,
+        "manual": [],
+        "query": {
+          "sources": [
+            "cpr-neon-style-2070.clothing-drops-2070"
+          ],
+          "types": [
+            "clothing"
+          ],
+          "styles": [],
+          "brands": [
+            "mile_marker"
+          ],
+          "slots": [],
+          "priceMin": null,
+          "priceMax": null,
+          "nameContains": ""
+        }
+      }
+    }
+  ],
+  "trends": [
+    {
+      "id": "rain-season",
+      "name": "Rain Season",
+      "note": "Three weeks of drizzle. Everyone wants a hood and nobody wants silk.",
+      "active": false,
+      "styles": {
+        "genericChic": 1.1,
+        "highFashion": 0.95
+      }
+    },
+    {
+      "id": "accord-anniversary",
+      "name": "Accord Anniversary",
+      "note": "Uniform cuts sell. Colors stay in the wardrobe while the cameras are out.",
+      "active": false,
+      "styles": {
+        "businesswear": 1.1,
+        "gangColors": 0.9
+      }
+    }
+  ],
+  "uniforms": [
+    {
+      "id": "trauma-team-ground",
+      "name": "Trauma Team ground crew",
+      "note": "Three pieces, at least one of them really theirs. The marked piece does the work; a suit in the right color doesn't.",
+      "group": {
+        "type": "faction",
+        "key": "trauma_team"
+      },
+      "hard": {
+        "items": []
+      },
+      "soft": {
+        "styles": {},
+        "chrome": [],
+        "factionGear": [
+          "trauma_team"
+        ],
+        "minPieces": 3
+      }
+    },
+    {
+      "id": "danger-gal-field",
+      "name": "Danger Gal field kit",
+      "note": "Three pieces, at least one of them really theirs. The marked piece does the work; a suit in the right color doesn't.",
+      "group": {
+        "type": "faction",
+        "key": "danger_gal"
+      },
+      "hard": {
+        "items": []
+      },
+      "soft": {
+        "styles": {},
+        "chrome": [],
+        "factionGear": [
+          "danger_gal"
+        ],
+        "minPieces": 3
+      }
+    },
+    {
+      "id": "barghest-field",
+      "name": "Barghest field dress",
+      "note": "Three pieces, at least one of them really theirs. The marked piece does the work; a suit in the right color doesn't.",
+      "group": {
+        "type": "faction",
+        "key": "barghest"
+      },
+      "hard": {
+        "items": []
+      },
+      "soft": {
+        "styles": {},
+        "chrome": [],
+        "factionGear": [
+          "barghest"
+        ],
+        "minPieces": 3
+      }
+    },
+    {
+      "id": "ncpd-duty",
+      "name": "NCPD duty uniform",
+      "note": "Three pieces, at least one of them really theirs. The marked piece does the work; a suit in the right color doesn't.",
+      "group": {
+        "type": "faction",
+        "key": "ncpd"
+      },
+      "hard": {
+        "items": []
+      },
+      "soft": {
+        "styles": {},
+        "chrome": [],
+        "factionGear": [
+          "ncpd"
+        ],
+        "minPieces": 3
+      }
+    }
+  ],
+  "table2070": {
+    "name": "What's in the bag?",
+    "formula": "1d12",
+    "description": "A bag of clothes from a locker, a back seat or somebody who won't be needing it.",
+    "results": [
+      {
+        "range": [
+          1,
+          1
+        ],
+        "key": "haze-mask"
+      },
+      {
+        "range": [
+          2,
+          2
+        ],
+        "key": "work-gloves"
+      },
+      {
+        "range": [
+          3,
+          3
+        ],
+        "key": "platform-scarf"
+      },
+      {
+        "range": [
+          4,
+          4
+        ],
+        "key": "drizzle-shell"
+      },
+      {
+        "range": [
+          5,
+          5
+        ],
+        "key": "odd-boots"
+      },
+      {
+        "range": [
+          6,
+          6
+        ],
+        "key": "banner-shirt"
+      },
+      {
+        "range": [
+          7,
+          7
+        ],
+        "key": "minutes-shirt"
+      },
+      {
+        "range": [
+          8,
+          8
+        ],
+        "key": "fixie-courier-vest"
+      },
+      {
+        "range": [
+          9,
+          9
+        ],
+        "key": "zetatech-demo-shirt"
+      },
+      {
+        "range": [
+          10,
+          10
+        ],
+        "text": "A piece of some crew's colors. The GM picks whose, and how recently they lost it."
+      },
+      {
+        "range": [
+          11,
+          11
+        ],
+        "key": "offering-chain",
+        "note": "Probably stolen."
+      },
+      {
+        "range": [
+          12,
+          12
+        ],
+        "text": "A corporate jacket with the name tag still on."
+      }
+    ]
+  },
+  "items": [
+    {
+      "key": "drizzle-shell",
+      "name": "Dryside Drizzle Shell",
+      "slot": "coat",
+      "icon": "coat-raincoat",
+      "style": "genericChic",
+      "style2070": "kitsch",
+      "price": 50,
+      "colors": {
+        "primary": "#ffd23f",
+        "accent": "#2b2f36"
+      },
+      "vibe": {
+        "cool": 1
+      },
+      "formality": 1,
+      "layer": 4,
+      "fit": "loose",
+      "material": "ripstop",
+      "description": "<p>A yellow raincoat rated for a decade of Night City weather, or two years of actual Night City weather.</p>",
+      "brand": "dryside"
+    },
+    {
+      "key": "commuter-poncho",
+      "name": "Dryside Commuter Poncho",
+      "slot": "cloak",
+      "icon": "cloak-poncho",
+      "style": "genericChic",
+      "style2070": "kitsch",
+      "price": 50,
+      "colors": {
+        "primary": "#7fd1c7",
+        "accent": "#2b2f36"
+      },
+      "vibe": {
+        "scrappy": 1
+      },
+      "formality": 1,
+      "layer": 4,
+      "fit": "oversized",
+      "material": "ripstop",
+      "description": "<p>One size, meaning too big. It covers you, your bag and most of the person beside you on the platform.</p>",
+      "brand": "dryside"
+    },
+    {
+      "key": "fold-down-hat",
+      "name": "Dryside Fold-Down Hat",
+      "slot": "hat",
+      "icon": "hat-cap",
+      "style": "genericChic",
+      "style2070": "kitsch",
+      "price": 10,
+      "colors": {
+        "primary": "#2b2f36",
+        "accent": "#ffd23f"
+      },
+      "vibe": {
+        "cool": 1
+      },
+      "formality": 1,
+      "layer": 1,
+      "description": "<p>The brim folds down to keep the drizzle out of your collar. It folds back up too, for about a month.</p>",
+      "brand": "dryside"
+    },
+    {
+      "key": "haze-mask",
+      "name": "Dryside Haze Mask",
+      "slot": "respirator",
+      "icon": "respirator",
+      "style": "genericChic",
+      "style2070": "kitsch",
+      "price": 10,
+      "colors": {
+        "primary": "#d9dde2",
+        "accent": "#2b2f36"
+      },
+      "vibe": {
+        "rugged": 1
+      },
+      "formality": 1,
+      "layer": 2,
+      "description": "<p>A paper-and-plastic filter for bad air days. It stops grit and small talk. It won't stop gas: that takes a real one.</p>",
+      "brand": "dryside"
+    },
+    {
+      "key": "puddle-boots",
+      "name": "Dryside Puddle Boots",
+      "slot": "boots",
+      "icon": "boots",
+      "style": "genericChic",
+      "style2070": "kitsch",
+      "price": 20,
+      "colors": {
+        "primary": "#2b2f36",
+        "accent": "#ffd23f"
+      },
+      "vibe": {
+        "rugged": 1
+      },
+      "formality": 1,
+      "layer": 1,
+      "description": "<p>Rubber to the shin. You can walk through whatever that is without having to know.</p>",
+      "brand": "dryside"
+    },
+    {
+      "key": "thermal-under",
+      "name": "Dryside Thermal Under",
+      "slot": "undershirt",
+      "icon": "tank",
+      "style": "genericChic",
+      "style2070": "kitsch",
+      "price": 20,
+      "colors": {
+        "primary": "#8c96a3",
+        "accent": "#d9dde2"
+      },
+      "vibe": {},
+      "formality": 1,
+      "layer": 0,
+      "fit": "slim",
+      "material": "knit",
+      "description": "<p>A gray base layer that keeps you warm in an unheated flat. Nobody has ever complimented one, and everybody owns two.</p>",
+      "brand": "dryside"
+    },
+    {
+      "key": "work-gloves",
+      "name": "Dryside Work Gloves",
+      "slot": "gloves",
+      "icon": "gloves",
+      "style": "genericChic",
+      "style2070": "kitsch",
+      "price": 10,
+      "cprType": "hats",
+      "colors": {
+        "primary": "#6b5b45",
+        "accent": "#2b2f36"
+      },
+      "vibe": {
+        "rugged": 1
+      },
+      "formality": 1,
+      "layer": 1,
+      "description": "<p>Rubber palms, canvas backs. Good for crates and engines. Good for not leaving prints, though the packet doesn't mention it.</p>",
+      "brand": "dryside"
+    },
+    {
+      "key": "platform-scarf",
+      "name": "Dryside Platform Scarf",
+      "slot": "scarf",
+      "icon": "scarf",
+      "style": "genericChic",
+      "style2070": "kitsch",
+      "price": 10,
+      "cprType": "hats",
+      "colors": {
+        "primary": "#c44536",
+        "accent": "#d9dde2"
+      },
+      "vibe": {
+        "cute": 1
+      },
+      "formality": 1,
+      "layer": 2,
+      "material": "knit",
+      "description": "<p>Red, long and scratchy, sold from a cart at the top of the station steps on the first cold day of the year.</p>",
+      "brand": "dryside"
+    },
+    {
+      "key": "standing-collar-coat",
+      "name": "Quorum Standing Collar Coat",
+      "slot": "coat",
+      "icon": "jacket-highcollar",
+      "style": "businesswear",
+      "style2070": "neoMilitarism",
+      "price": 500,
+      "colors": {
+        "primary": "#1c1f26",
+        "accent": "#8c96a3"
+      },
+      "vibe": {
+        "sharp": 2,
+        "menacing": 1
+      },
+      "formality": 3,
+      "layer": 4,
+      "fit": "tailored",
+      "description": "<p>The collar holds your chin up for you. Wear it into a lobby and people assume the meeting can't start yet.</p>",
+      "brand": "quorum"
+    },
+    {
+      "key": "minutes-shirt",
+      "name": "Quorum Minutes Shirt",
+      "slot": "shirt",
+      "icon": "shirt",
+      "style": "businesswear",
+      "style2070": "neoMilitarism",
+      "price": 50,
+      "colors": {
+        "primary": "#e8eaed",
+        "accent": "#1c1f26"
+      },
+      "vibe": {
+        "sharp": 1
+      },
+      "formality": 3,
+      "layer": 1,
+      "fit": "slim",
+      "description": "<p>White, pressed, forgettable. Made for the person at the end of the table who writes down what everyone else will deny.</p>",
+      "brand": "quorum"
+    },
+    {
+      "key": "pressed-trouser",
+      "name": "Quorum Pressed Trouser",
+      "slot": "pants",
+      "icon": "pants-slacks",
+      "style": "businesswear",
+      "style2070": "neoMilitarism",
+      "price": 500,
+      "colors": {
+        "primary": "#1c1f26",
+        "accent": "#3a4252"
+      },
+      "vibe": {
+        "sharp": 1
+      },
+      "formality": 3,
+      "layer": 1,
+      "fit": "tailored",
+      "description": "<p>The crease is woven in and will outlive you. The pockets are sewn shut until you cut them, because Quorum has opinions.</p>",
+      "brand": "quorum"
+    },
+    {
+      "key": "lobby-boot",
+      "name": "Quorum Lobby Boot",
+      "slot": "boots",
+      "icon": "boots",
+      "style": "businesswear",
+      "style2070": "neoMilitarism",
+      "price": 500,
+      "colors": {
+        "primary": "#0d0f13",
+        "accent": "#3a4252"
+      },
+      "vibe": {
+        "sharp": 1,
+        "menacing": 1
+      },
+      "formality": 3,
+      "layer": 1,
+      "material": "leather",
+      "description": "<p>Quiet on marble. The sole was tuned for it. On gravel they sound like anybody's boots.</p>",
+      "brand": "quorum"
+    },
+    {
+      "key": "second-chair-tie",
+      "name": "Quorum Second Chair Tie",
+      "slot": "tie",
+      "icon": "tie",
+      "style": "businesswear",
+      "style2070": "neoMilitarism",
+      "price": 500,
+      "cprType": "hats",
+      "colors": {
+        "primary": "#7a1f2b",
+        "accent": "#1c1f26"
+      },
+      "vibe": {
+        "sharp": 1
+      },
+      "formality": 3,
+      "layer": 1,
+      "material": "silk",
+      "description": "<p>Dark red silk, for whoever sits beside the person who matters. It breaks away under load, after an incident nobody at Quorum will discuss.</p>",
+      "brand": "quorum"
+    },
+    {
+      "key": "waistcoat",
+      "name": "Quorum Waistcoat",
+      "slot": "vest",
+      "icon": "vest-waistcoat",
+      "style": "businesswear",
+      "style2070": "neoMilitarism",
+      "price": 500,
+      "colors": {
+        "primary": "#3a4252",
+        "accent": "#8c96a3"
+      },
+      "vibe": {
+        "sharp": 1,
+        "elegant": 1
+      },
+      "formality": 3,
+      "layer": 2,
+      "fit": "tailored",
+      "description": "<p>Slate gray, five buttons, a flat inside pocket for a card or something card-shaped. It stops drafts. It doesn't stop bullets.</p>",
+      "brand": "quorum"
+    },
+    {
+      "key": "door-gloves",
+      "name": "Quorum Door Gloves",
+      "slot": "gloves",
+      "icon": "gloves",
+      "style": "businesswear",
+      "style2070": "neoMilitarism",
+      "price": 500,
+      "cprType": "hats",
+      "colors": {
+        "primary": "#0d0f13",
+        "accent": "#0d0f13"
+      },
+      "vibe": {
+        "sharp": 1,
+        "menacing": 1
+      },
+      "formality": 3,
+      "layer": 1,
+      "material": "leather",
+      "description": "<p>Thin black gloves for people who open doors for a living, and for people who go through them uninvited.</p>",
+      "brand": "quorum"
+    },
+    {
+      "key": "vigil-jacket",
+      "name": "Gilt & Candle Vigil Jacket",
+      "slot": "jacket",
+      "icon": "jacket-bomber",
+      "style": "urbanFlash",
+      "style2070": "neoKitsch",
+      "price": 500,
+      "colors": {
+        "primary": "#5b1030",
+        "accent": "#d4a53a"
+      },
+      "vibe": {
+        "flashy": 1,
+        "elegant": 1
+      },
+      "formality": 2,
+      "layer": 3,
+      "material": "silk",
+      "description": "<p>A wine-dark bomber with gold thread flames climbing from the cuffs. The embroidery is done by hand, by women who also do your cousin's christening gown.</p>",
+      "brand": "gilt_and_candle"
+    },
+    {
+      "key": "procession-dress",
+      "name": "Gilt & Candle Procession Dress",
+      "slot": "dress",
+      "icon": "dress-wrap",
+      "style": "urbanFlash",
+      "style2070": "neoKitsch",
+      "price": 550,
+      "colors": {
+        "primary": "#8e1b3a",
+        "accent": "#d4a53a"
+      },
+      "vibe": {
+        "elegant": 2,
+        "sexy": 1
+      },
+      "formality": 3,
+      "layer": 1,
+      "fit": "tailored",
+      "material": "silk",
+      "description": "<p>One long wrap of crimson with a gold hem that brushes the floor. You don't walk in it so much as arrive.</p>",
+      "brand": "gilt_and_candle"
+    },
+    {
+      "key": "sunday-shirt",
+      "name": "Gilt & Candle Sunday Shirt",
+      "slot": "shirt",
+      "icon": "shirt",
+      "style": "urbanFlash",
+      "style2070": "neoKitsch",
+      "price": 50,
+      "colors": {
+        "primary": "#f1e3c6",
+        "accent": "#8e1b3a"
+      },
+      "vibe": {
+        "elegant": 1
+      },
+      "formality": 3,
+      "layer": 1,
+      "description": "<p>Cream, pearl buttons, a stitched border at the collar. Good for church, court and meeting her father.</p>",
+      "brand": "gilt_and_candle"
+    },
+    {
+      "key": "wax-drip-heels",
+      "name": "Gilt & Candle Wax-Drip Heels",
+      "slot": "shoes",
+      "icon": "shoes-heels",
+      "style": "urbanFlash",
+      "style2070": "neoKitsch",
+      "price": 500,
+      "colors": {
+        "primary": "#f1e3c6",
+        "accent": "#d4a53a"
+      },
+      "vibe": {
+        "sexy": 1,
+        "flashy": 1
+      },
+      "formality": 3,
+      "layer": 1,
+      "description": "<p>Resin runs down each heel like candle wax caught mid-drip. They look as if they'll melt before midnight. You'll go first.</p>",
+      "brand": "gilt_and_candle"
+    },
+    {
+      "key": "offering-chain",
+      "name": "Gilt & Candle Offering Chain",
+      "slot": "necklace",
+      "icon": "chain",
+      "style": "urbanFlash",
+      "style2070": "neoKitsch",
+      "price": 5000,
+      "colors": {
+        "primary": "#d4a53a",
+        "accent": "#8e1b3a"
+      },
+      "vibe": {
+        "flashy": 2,
+        "elegant": 1
+      },
+      "formality": 3,
+      "layer": 1,
+      "material": "chrome",
+      "description": "<p>Heavy smart-metal links that warm to your skin. Tradition says you give one away before you die. Tradition doesn't say to whom, so sleep lightly.</p>",
+      "brand": "gilt_and_candle"
+    },
+    {
+      "key": "halo-shades",
+      "name": "Gilt & Candle Halo Shades",
+      "slot": "mirrorshades",
+      "icon": "glasses",
+      "style": "urbanFlash",
+      "style2070": "neoKitsch",
+      "price": 500,
+      "colors": {
+        "primary": "#d4a53a",
+        "accent": "#111111"
+      },
+      "vibe": {
+        "cool": 1,
+        "flashy": 1
+      },
+      "formality": 2,
+      "layer": 1,
+      "description": "<p>Round gold mirrors with a thin ring of light behind the rim. In a photograph you look forgiven.</p>",
+      "brand": "gilt_and_candle"
+    },
+    {
+      "key": "sail-coat",
+      "name": "Secondhand Sun Sail Coat",
+      "slot": "coat",
+      "icon": "coat-duster",
+      "style": "bagLadyChic",
+      "style2070": "entropism",
+      "price": 0,
+      "colors": {
+        "primary": "#c9b48a",
+        "accent": "#d46a3a"
+      },
+      "vibe": {
+        "scrappy": 1,
+        "rugged": 1
+      },
+      "formality": 1,
+      "layer": 4,
+      "fit": "loose",
+      "condition": "worn",
+      "description": "<p>Cut from a racing sail that was never raced. You can still read half a sponsor across the shoulders.</p>",
+      "brand": "secondhand_sun"
+    },
+    {
+      "key": "banner-shirt",
+      "name": "Secondhand Sun Banner Shirt",
+      "slot": "shirt",
+      "icon": "shirt",
+      "style": "bagLadyChic",
+      "style2070": "entropism",
+      "price": 0,
+      "colors": {
+        "primary": "#d46a3a",
+        "accent": "#4f7d7a"
+      },
+      "vibe": {
+        "scrappy": 1,
+        "rebel": 1
+      },
+      "formality": 1,
+      "layer": 1,
+      "condition": "worn",
+      "description": "<p>A shirt made out of a resort's opening-day banner. Yours says GRAND OPEN. Somebody else has the ING.</p>",
+      "brand": "secondhand_sun"
+    },
+    {
+      "key": "lifejacket",
+      "name": "Secondhand Sun Lifejacket",
+      "slot": "vest",
+      "icon": "vest-puffer",
+      "style": "bagLadyChic",
+      "style2070": "entropism",
+      "price": 0,
+      "colors": {
+        "primary": "#e07b39",
+        "accent": "#6b6f73"
+      },
+      "vibe": {
+        "scrappy": 1,
+        "rugged": 1
+      },
+      "formality": 1,
+      "layer": 2,
+      "condition": "worn",
+      "description": "<p>Hotel stock, faded orange, foam gone flat. It won't keep you afloat any more. It's still warm.</p>",
+      "brand": "secondhand_sun"
+    },
+    {
+      "key": "patched-trousers",
+      "name": "Secondhand Sun Patched Trousers",
+      "slot": "pants",
+      "icon": "pants-cargo",
+      "style": "bagLadyChic",
+      "style2070": "entropism",
+      "price": 0,
+      "colors": {
+        "primary": "#4f7d7a",
+        "accent": "#6b5b45"
+      },
+      "vibe": {
+        "scrappy": 1
+      },
+      "formality": 1,
+      "layer": 1,
+      "condition": "worn",
+      "fit": "loose",
+      "description": "<p>Awning canvas at the knees, deckchair stripe at the seat. There may be some trousers under there.</p>",
+      "brand": "secondhand_sun"
+    },
+    {
+      "key": "odd-boots",
+      "name": "Secondhand Sun Odd Boots",
+      "slot": "boots",
+      "icon": "boots",
+      "style": "bagLadyChic",
+      "style2070": "entropism",
+      "price": 0,
+      "colors": {
+        "primary": "#6b5b45",
+        "accent": "#4f7d7a"
+      },
+      "vibe": {
+        "scrappy": 1,
+        "rugged": 1
+      },
+      "formality": 1,
+      "layer": 1,
+      "condition": "worn",
+      "description": "<p>A left and a right, from different pairs and arguably different sizes. Matched by someone who tried.</p>",
+      "brand": "secondhand_sun"
+    },
+    {
+      "key": "cable-bracelet",
+      "name": "Secondhand Sun Cable Bracelet",
+      "slot": "wristband",
+      "icon": "charm",
+      "style": "bagLadyChic",
+      "style2070": "entropism",
+      "price": 0,
+      "colors": {
+        "primary": "#d46a3a",
+        "accent": "#c9b48a"
+      },
+      "vibe": {
+        "scrappy": 1,
+        "cute": 1
+      },
+      "formality": 1,
+      "layer": 1,
+      "description": "<p>Braided lift cable, burned smooth at the ends. Children make them on the boardwalk and will take a snack for one.</p>",
+      "brand": "secondhand_sun"
+    },
+    {
+      "key": "dust-coat",
+      "name": "Mile Marker Dust Coat",
+      "slot": "coat",
+      "icon": "coat-duster",
+      "style": "nomadLeathers",
+      "style2070": "nomadLeathers",
+      "price": 0,
+      "colors": {
+        "primary": "#8a6a45",
+        "accent": "#3d3428"
+      },
+      "vibe": {
+        "rugged": 2
+      },
+      "formality": 1,
+      "layer": 4,
+      "fit": "loose",
+      "condition": "worn",
+      "description": "<p>Long enough to sleep in, slit high enough to drive in. The stitching at the hem says which camp, if you know how to read it.</p>",
+      "brand": "mile_marker"
+    },
+    {
+      "key": "tire-tread-jacket",
+      "name": "Mile Marker Tire-Tread Jacket",
+      "slot": "jacket",
+      "icon": "jacket-biker",
+      "style": "nomadLeathers",
+      "style2070": "nomadLeathers",
+      "price": 0,
+      "colors": {
+        "primary": "#2a2622",
+        "accent": "#8a6a45"
+      },
+      "vibe": {
+        "rugged": 2,
+        "menacing": 1
+      },
+      "formality": 1,
+      "layer": 3,
+      "description": "<p>The shoulders are tire rubber, the rest is hide that never met a cow. Slide down a road in it once and you'll understand the rubber. It isn't rated to stop anything faster than a road.</p>",
+      "brand": "mile_marker"
+    },
+    {
+      "key": "shemagh",
+      "name": "Mile Marker Shemagh",
+      "slot": "scarf",
+      "icon": "scarf-shemagh",
+      "style": "nomadLeathers",
+      "style2070": "nomadLeathers",
+      "price": 0,
+      "cprType": "hats",
+      "colors": {
+        "primary": "#b99b6b",
+        "accent": "#7a3b2e"
+      },
+      "vibe": {
+        "rugged": 1
+      },
+      "formality": 1,
+      "layer": 2,
+      "description": "<p>Keeps grit out of your teeth. Also a sling, a strainer, a flag and, on one occasion everybody still talks about, a fan belt.</p>",
+      "brand": "mile_marker"
+    },
+    {
+      "key": "saddle-trousers",
+      "name": "Mile Marker Saddle Trousers",
+      "slot": "pants",
+      "icon": "pants",
+      "style": "nomadLeathers",
+      "style2070": "nomadLeathers",
+      "price": 0,
+      "colors": {
+        "primary": "#5a4632",
+        "accent": "#2a2622"
+      },
+      "vibe": {
+        "rugged": 1
+      },
+      "formality": 1,
+      "layer": 1,
+      "condition": "worn",
+      "description": "<p>Double-seated for long days on a hard bench. They stand up by themselves by the third week.</p>",
+      "brand": "mile_marker"
+    },
+    {
+      "key": "road-goggles",
+      "name": "Mile Marker Road Goggles",
+      "slot": "glasses",
+      "icon": "glasses-goggles",
+      "style": "nomadLeathers",
+      "style2070": "nomadLeathers",
+      "price": 0,
+      "colors": {
+        "primary": "#2a2622",
+        "accent": "#d09a3a"
+      },
+      "vibe": {
+        "rugged": 1,
+        "cool": 1
+      },
+      "formality": 1,
+      "layer": 1,
+      "description": "<p>Amber lenses in a machined frame. They cut the glare and make every sunset look like the end of something.</p>",
+      "brand": "mile_marker"
+    },
+    {
+      "key": "family-belt",
+      "name": "Mile Marker Family Belt",
+      "slot": "belt",
+      "icon": "belt-studded",
+      "style": "nomadLeathers",
+      "style2070": "nomadLeathers",
+      "price": 0,
+      "cprType": "hats",
+      "colors": {
+        "primary": "#5a4632",
+        "accent": "#c0c4c8"
+      },
+      "vibe": {
+        "rugged": 1
+      },
+      "formality": 1,
+      "layer": 1,
+      "description": "<p>One stud for each year on the road. Buying a belt with studs already in it is considered very funny.</p>",
+      "brand": "mile_marker"
+    },
+    {
+      "key": "skyline-gown",
+      "name": "Overlook Skyline Gown",
+      "slot": "dress",
+      "icon": "dress-gown",
+      "style": "highFashion",
+      "style2070": "highFashion",
+      "price": 1500,
+      "colors": {
+        "primary": "#0f1430",
+        "accent": "#c7d3ff"
+      },
+      "vibe": {
+        "elegant": 3,
+        "cool": 1
+      },
+      "formality": 4,
+      "layer": 1,
+      "fit": "tailored",
+      "material": "silk",
+      "description": "<p>Midnight silk scattered with pinpoint lights, in the pattern of the city seen from a North Oak terrace. The dark patches are accurate too.</p>",
+      "brand": "overlook"
+    },
+    {
+      "key": "penthouse-coat",
+      "name": "Overlook Penthouse Coat",
+      "slot": "coat",
+      "icon": "coat",
+      "style": "highFashion",
+      "style2070": "highFashion",
+      "price": 1000,
+      "colors": {
+        "primary": "#f4f1ea",
+        "accent": "#0f1430"
+      },
+      "vibe": {
+        "elegant": 2,
+        "sharp": 1
+      },
+      "formality": 4,
+      "layer": 4,
+      "fit": "tailored",
+      "description": "<p>White, in a city that rains soot. That's the whole message.</p>",
+      "brand": "overlook"
+    },
+    {
+      "key": "quiet-shirt",
+      "name": "Overlook Quiet Shirt",
+      "slot": "shirt",
+      "icon": "shirt",
+      "style": "highFashion",
+      "style2070": "highFashion",
+      "price": 500,
+      "colors": {
+        "primary": "#f4f1ea",
+        "accent": "#c7d3ff"
+      },
+      "vibe": {
+        "elegant": 1,
+        "cool": 1
+      },
+      "formality": 3,
+      "layer": 1,
+      "fit": "tailored",
+      "material": "silk",
+      "description": "<p>No logo, no pattern, no visible seams. People who know will know. People who don't will wonder why you're smiling.</p>",
+      "brand": "overlook"
+    },
+    {
+      "key": "usagi-moon-silver-kimono",
+      "name": "Usagi Moon-Silver Kimono",
+      "slot": "robe",
+      "icon": "robe-kimono",
+      "style": "urbanFlash",
+      "style2070": "neoKitsch",
+      "price": 550,
+      "colors": {
+        "primary": "#c9ced8",
+        "accent": "#6e7480"
+      },
+      "vibe": {
+        "elegant": 2,
+        "eerie": 1
+      },
+      "formality": 4,
+      "layer": 1,
+      "fit": "tailored",
+      "material": "silk",
+      "styleData": {
+        "faction": {
+          "usagi": 55
+        }
+      },
+      "description": "<p>Moon-silver silk, folded and tied without one crease out of place. A white rabbit runs along the hem and always seems to be a step ahead of you.</p>"
+    },
+    {
+      "key": "deadwoods-long-rider-coat",
+      "name": "DeadWoods Long Rider Coat",
+      "slot": "coat",
+      "icon": "coat-duster",
+      "style": "gangColors",
+      "style2070": "gangColors",
+      "price": 50,
+      "colors": {
+        "primary": "#6b4a2f",
+        "accent": "#b22234"
+      },
+      "vibe": {
+        "rugged": 1,
+        "menacing": 1
+      },
+      "formality": 2,
+      "layer": 4,
+      "hubFaction": "sixth-street",
+      "styleData": {
+        "faction": {
+          "deadwoods": 40,
+          "sixth_street": 20
+        }
+      },
+      "description": "<p>Brown oilcloth to the ankle, red lining, slit for a horse the gang doesn't have. It swings beautifully when you turn round slowly, so they do that a lot.</p>"
+    },
+    {
+      "key": "deadwoods-black-hat",
+      "name": "DeadWoods Black Hat",
+      "slot": "hat",
+      "icon": "hat-cowboy",
+      "style": "gangColors",
+      "style2070": "gangColors",
+      "price": 10,
+      "colors": {
+        "primary": "#1a1a1a",
+        "accent": "#b22234"
+      },
+      "vibe": {
+        "menacing": 1,
+        "cool": 1
+      },
+      "formality": 2,
+      "layer": 1,
+      "hubFaction": "sixth-street",
+      "styleData": {
+        "faction": {
+          "deadwoods": 40
+        }
+      },
+      "description": "<p>A black cowboy hat with a red band. Taking one off a DeadWood is a declaration of war, or a proposal.</p>"
+    },
+    {
+      "key": "princess-of-justice-bodice",
+      "name": "Princess of Justice Bodice",
+      "slot": "bodysuit",
+      "icon": "top-corset",
+      "style": "gangColors",
+      "style2070": "gangColors",
+      "price": 70,
+      "colors": {
+        "primary": "#ff8ad8",
+        "accent": "#ffd700"
+      },
+      "vibe": {
+        "cute": 2,
+        "flashy": 1
+      },
+      "formality": 2,
+      "layer": 1,
+      "hubFaction": "valentinos",
+      "styleData": {
+        "faction": {
+          "princesses_of_justice": 55
+        }
+      },
+      "description": "<p>Pink satin, gold braid, and boning you could hang a car door on. The tiara is sold separately. The attitude isn't sold at all.</p>"
+    },
+    {
+      "key": "muse-roller-toga",
+      "name": "Muse Roller Toga",
+      "slot": "robe",
+      "icon": "dress-wrap",
+      "style": "gangColors",
+      "style2070": "gangColors",
+      "price": 70,
+      "colors": {
+        "primary": "#ffffff",
+        "accent": "#d4a53a"
+      },
+      "vibe": {
+        "flashy": 2,
+        "elegant": 1
+      },
+      "formality": 2,
+      "layer": 1,
+      "hubFaction": "animals",
+      "styleData": {
+        "faction": {
+          "the_muses": 55
+        }
+      },
+      "description": "<p>A white toga pinned with gold and cut short enough to skate in. The Muses will tell you which of the nine you are. Don't argue.</p>"
+    },
+    {
+      "key": "hippie-tide-shirt",
+      "name": "Hippie Tide Shirt",
+      "slot": "shirt",
+      "icon": "shirt",
+      "style": "bagLadyChic",
+      "style2070": "entropism",
+      "price": 0,
+      "colors": {
+        "primary": "#7a4fbf",
+        "accent": "#5fbf6a"
+      },
+      "vibe": {
+        "cute": 1,
+        "scrappy": 1
+      },
+      "formality": 1,
+      "layer": 1,
+      "pattern": "tiedye",
+      "fit": "loose",
+      "hubFaction": "voodoo-boys",
+      "styleData": {
+        "faction": {
+          "dirty_hippies": 40
+        }
+      },
+      "description": "<p>Tie-dye done in a bathtub with whatever the tide brought in. No two alike, and no two entirely dry.</p>"
+    },
+    {
+      "key": "fixie-courier-vest",
+      "name": "Fixie Courier Vest",
+      "slot": "vest",
+      "icon": "vest-hivis",
+      "style": "genericChic",
+      "style2070": "kitsch",
+      "price": 50,
+      "colors": {
+        "primary": "#d6ff3f",
+        "accent": "#1a1a1a"
+      },
+      "vibe": {
+        "rugged": 1,
+        "cool": 1
+      },
+      "formality": 1,
+      "layer": 2,
+      "material": "reflective",
+      "styleData": {
+        "faction": {
+          "fixies_couriers": 55
+        }
+      },
+      "description": "<p>Hi-vis yellow with Fixie's wheel on the back. The one badge most turf lets through, because everybody is waiting for a parcel. Couriers take it badly if you use it for anything else.</p>"
+    },
+    {
+      "key": "rust-choir-throat-grille",
+      "name": "Rust Choir Throat Grille",
+      "slot": "choker",
+      "icon": "choker",
+      "style": "gangColors",
+      "style2070": "gangColors",
+      "price": 50,
+      "colors": {
+        "primary": "#8a4b2a",
+        "accent": "#8c8c8c"
+      },
+      "vibe": {
+        "eerie": 2,
+        "menacing": 1
+      },
+      "formality": 2,
+      "layer": 1,
+      "condition": "worn",
+      "hubFaction": "maelstrom",
+      "styleData": {
+        "faction": {
+          "rust_choir": 55,
+          "maelstrom": 20
+        }
+      },
+      "description": "<p>A salvaged speaker grille on a collar, sealed with rust and varnish. This one is only a grille: it hums if you do. The Choir's own are wired in.</p>"
+    },
+    {
+      "key": "red-lantern-bike-jacket",
+      "name": "Red Lantern Bike Jacket",
+      "slot": "jacket",
+      "icon": "jacket-biker",
+      "style": "gangColors",
+      "style2070": "gangColors",
+      "price": 50,
+      "colors": {
+        "primary": "#c8102e",
+        "accent": "#111111"
+      },
+      "vibe": {
+        "rebel": 1,
+        "flashy": 1
+      },
+      "formality": 2,
+      "layer": 3,
+      "material": "leather",
+      "hubFaction": "tyger-claws",
+      "styleData": {
+        "faction": {
+          "red_lanterns": 55,
+          "tyger_claws": 20
+        }
+      },
+      "description": "<p>Red riding leather with a paper lantern across the back that glows when you brake. Real Claws find it sweet.</p>"
+    },
+    {
+      "key": "barghest-pup-cadet-cap",
+      "name": "Barghest Pup Cadet Cap",
+      "slot": "hat",
+      "icon": "hat-cap",
+      "style": "gangColors",
+      "style2070": "gangColors",
+      "price": 10,
+      "colors": {
+        "primary": "#4b5340",
+        "accent": "#111111"
+      },
+      "vibe": {
+        "sharp": 1,
+        "rugged": 1
+      },
+      "formality": 2,
+      "layer": 1,
+      "hubFaction": "barghest",
+      "styleData": {
+        "faction": {
+          "barghest_pups": 55,
+          "barghest": 20
+        }
+      },
+      "description": "<p>An olive cap with a small dog stitched over the peak. Pups get it on the first day of drill and lose it the first time they cry.</p>"
+    },
+    {
+      "key": "calaverita-bone-mask",
+      "name": "Calaverita Bone Mask",
+      "slot": "mask",
+      "icon": "mask",
+      "style": "gangColors",
+      "style2070": "gangColors",
+      "price": 10,
+      "colors": {
+        "primary": "#ffffff",
+        "accent": "#e0457b"
+      },
+      "vibe": {
+        "eerie": 1,
+        "cute": 1
+      },
+      "formality": 2,
+      "layer": 2,
+      "hubFaction": "valentinos",
+      "styleData": {
+        "faction": {
+          "las_calaveritas": 55,
+          "valentinos": 20
+        }
+      },
+      "description": "<p>A white sugar-skull half-mask, painted with pink flowers round the eyes. For when there isn't time to do the face properly, and an apology to the grandmother who'd say there's always time.</p>"
+    },
+    {
+      "key": "flickerhead-noise-hoodie",
+      "name": "Flickerhead Noise Hoodie",
+      "slot": "overshirt",
+      "icon": "hoodie",
+      "style": "gangColors",
+      "style2070": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#e6e6e6",
+        "accent": "#1a1a1a"
+      },
+      "vibe": {
+        "eerie": 2
+      },
+      "formality": 1,
+      "layer": 2,
+      "pattern": "glitch",
+      "fit": "oversized",
+      "styleData": {
+        "faction": {
+          "flickerheads": 55
+        }
+      },
+      "description": "<p>White-noise print, edge to edge. On a cheap camera it crawls. In person it only gives you a headache.</p>"
+    },
+    {
+      "key": "danger-gal-paw-badge",
+      "name": "Danger Gal Paw Badge",
+      "slot": "badge",
+      "icon": "pin",
+      "style": "businesswear",
+      "style2070": "neoMilitarism",
+      "price": 500,
+      "cprType": "hats",
+      "colors": {
+        "primary": "#ff5fa2",
+        "accent": "#111111"
+      },
+      "vibe": {
+        "cute": 1,
+        "sharp": 1
+      },
+      "formality": 2,
+      "layer": 1,
+      "print": "paw",
+      "styleData": {
+        "faction": {
+          "danger_gal": 55
+        }
+      },
+      "description": "<p>An enamel paw in pink and black, with a license number under it. Yours has a number too. It belongs to somebody, and she'd like it back.</p>"
+    },
+    {
+      "key": "danger-gal-sensor-ear-headset",
+      "name": "Danger Gal Sensor-Ear Headset",
+      "slot": "hat",
+      "icon": "headphones",
+      "style": "businesswear",
+      "style2070": "neoMilitarism",
+      "price": 500,
+      "colors": {
+        "primary": "#ff5fa2",
+        "accent": "#111111"
+      },
+      "vibe": {
+        "cute": 2
+      },
+      "formality": 2,
+      "layer": 1,
+      "styleData": {
+        "faction": {
+          "danger_gal": 55
+        }
+      },
+      "description": "<p>Cat-ear headset, costume copy. The ears swivel. They can't hear anything. The real ones can hear you being disappointed.</p>"
+    },
+    {
+      "key": "trauma-team-ground-crew-jacket",
+      "name": "Trauma Team Ground Crew Jacket",
+      "slot": "jacket",
+      "icon": "jacket-military",
+      "style": "businesswear",
+      "style2070": "neoMilitarism",
+      "price": 500,
+      "colors": {
+        "primary": "#e8eaed",
+        "accent": "#2fae66"
+      },
+      "vibe": {
+        "sharp": 1,
+        "rugged": 1
+      },
+      "formality": 2,
+      "layer": 3,
+      "styleData": {
+        "faction": {
+          "trauma_team": 55
+        }
+      },
+      "description": "<p>White with green flashing, for the people who fuel the AV and never fly in it. Not armor: a jacket. People will still get out of your way, and then ask you to save someone.</p>"
+    },
+    {
+      "key": "network-54-field-blazer",
+      "name": "Network 54 Field Blazer",
+      "slot": "jacket",
+      "icon": "jacket-blazer",
+      "style": "urbanFlash",
+      "style2070": "neoKitsch",
+      "price": 500,
+      "colors": {
+        "primary": "#1f3a93",
+        "accent": "#f2f2f2"
+      },
+      "vibe": {
+        "sharp": 1,
+        "flashy": 1
+      },
+      "formality": 3,
+      "layer": 3,
+      "styleData": {
+        "faction": {
+          "network54": 55
+        }
+      },
+      "description": "<p>Broadcast blue, cut to look right from the waist up. There's a mic loop on the lapel and a pocket for the statement you're about to read out.</p>"
+    },
+    {
+      "key": "zetatech-demo-shirt",
+      "name": "Zetatech Demo Shirt",
+      "slot": "shirt",
+      "icon": "shirt",
+      "style": "genericChic",
+      "style2070": "kitsch",
+      "price": 20,
+      "colors": {
+        "primary": "#2dd4bf",
+        "accent": "#111827"
+      },
+      "vibe": {
+        "cute": 1
+      },
+      "formality": 1,
+      "layer": 1,
+      "styleData": {
+        "faction": {
+          "zetatech": 40
+        }
+      },
+      "description": "<p>Teal, soft, printed with the name of a product that was recalled. Zetatech gave away ten thousand. You can't have paid for it, and yet.</p>"
+    },
+    {
+      "key": "kiroshi-showroom-glasses",
+      "name": "Kiroshi Showroom Glasses",
+      "slot": "glasses",
+      "icon": "glasses",
+      "style": "urbanFlash",
+      "style2070": "neoKitsch",
+      "price": 500,
+      "colors": {
+        "primary": "#0ea5e9",
+        "accent": "#e5e7eb"
+      },
+      "vibe": {
+        "cool": 1,
+        "elegant": 1
+      },
+      "formality": 2,
+      "layer": 1,
+      "styleData": {
+        "faction": {
+          "charter_hill_consortium": 40
+        }
+      },
+      "description": "<p>The display frame from a Kiroshi counter, with that shimmer on the glass and no optics behind it. You see exactly as well as you did before.</p>"
+    },
+    {
+      "key": "delamain-guest-umbrella-coat",
+      "name": "Delamain Guest Umbrella Coat",
+      "slot": "coat",
+      "icon": "coat",
+      "style": "businesswear",
+      "style2070": "neoMilitarism",
+      "price": 500,
+      "colors": {
+        "primary": "#111111",
+        "accent": "#7dd3fc"
+      },
+      "vibe": {
+        "elegant": 1,
+        "sharp": 1
+      },
+      "formality": 3,
+      "layer": 4,
+      "styleData": {
+        "faction": {
+          "delamain": 40
+        }
+      },
+      "description": "<p>Black, with a pale blue lining and a hood like a small umbrella. Delamain lends them to stranded fares. It remembers every one, and is too polite to mention it more than twice a year.</p>"
+    },
+    {
+      "key": "maxtac-memorial-patch",
+      "name": "MaxTac Memorial Patch",
+      "slot": "patch",
+      "icon": "patch",
+      "style": "gangColors",
+      "style2070": "gangColors",
+      "price": 10,
+      "cprType": "hats",
+      "colors": {
+        "primary": "#111111",
+        "accent": "#c8102e"
+      },
+      "vibe": {
+        "menacing": 1
+      },
+      "formality": 2,
+      "layer": 1,
+      "description": "<p>A black patch with a red bar and a date. Civilians sell them outside funerals. Cops notice who's wearing one, and don't like most of the answers.</p>"
+    },
+    {
+      "key": "afterlife-coaster-pendant",
+      "name": "Afterlife Coaster Pendant",
+      "slot": "necklace",
+      "icon": "charm",
+      "style": "gangColors",
+      "style2070": "gangColors",
+      "price": 50,
+      "colors": {
+        "primary": "#16a34a",
+        "accent": "#111111"
+      },
+      "vibe": {
+        "cool": 2
+      },
+      "formality": 2,
+      "layer": 1,
+      "hubFaction": "afterlife",
+      "styleData": {
+        "faction": {
+          "afterlife_regulars": 40
+        }
+      },
+      "description": "<p>A corner of an Afterlife coaster, sealed in resin, on a cord. Given, not sold. If you did buy it, don't say so in there.</p>"
+    },
+    {
+      "key": "nc-dam-hi-vis",
+      "name": "NC Dam Hi-Vis",
+      "slot": "vest",
+      "icon": "vest-hivis",
+      "style": "businesswear",
+      "style2070": "neoMilitarism",
+      "price": 500,
+      "colors": {
+        "primary": "#f97316",
+        "accent": "#d1d5db"
+      },
+      "vibe": {
+        "rugged": 1
+      },
+      "formality": 1,
+      "layer": 2,
+      "material": "reflective",
+      "description": "<p>Orange and silver, NC DAM LTD across the back. It gets you through one gate in Laguna Bend, and a lot of silence in every bar out there.</p>"
+    }
+  ]
+}

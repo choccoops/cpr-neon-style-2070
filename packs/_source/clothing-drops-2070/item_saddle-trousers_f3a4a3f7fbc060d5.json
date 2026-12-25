@@ -1,0 +1,58 @@
+{
+  "_id": "f3a4a3f7fbc060d5",
+  "_key": "!items!f3a4a3f7fbc060d5",
+  "name": "Mile Marker Saddle Trousers",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/saddle-trousers.svg",
+  "system": {
+    "description": {
+      "value": "<p>Double-seated for long days on a hard bench. They stand up by themselves by the third week.</p>"
+    },
+    "type": "bottoms",
+    "style": "nomadLeathers",
+    "brand": "Mile Marker",
+    "price": {
+      "market": 0
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 3100,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "pants",
+        "iconKind": "pants",
+        "brand": "mile_marker",
+        "colors": {
+          "primary": "#5a4632",
+          "accent": "#2a2622"
+        },
+        "vibe": {
+          "rugged": 1
+        },
+        "formality": 1,
+        "condition": "worn",
+        "layer": 1
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "nomadLeathers"
+      }
+    }
+  }
+}

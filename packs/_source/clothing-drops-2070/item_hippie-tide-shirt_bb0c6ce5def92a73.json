@@ -1,0 +1,62 @@
+{
+  "_id": "bb0c6ce5def92a73",
+  "_key": "!items!bb0c6ce5def92a73",
+  "name": "Hippie Tide Shirt",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/hippie-tide-shirt.svg",
+  "system": {
+    "description": {
+      "value": "<p>Tie-dye done in a bathtub with whatever the tide brought in. No two alike, and no two entirely dry.</p>"
+    },
+    "type": "top",
+    "style": "bagLadyChic",
+    "price": {
+      "market": 0
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 4200,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "shirt",
+        "iconKind": "shirt",
+        "colors": {
+          "primary": "#7a4fbf",
+          "accent": "#5fbf6a"
+        },
+        "vibe": {
+          "cute": 1,
+          "scrappy": 1
+        },
+        "formality": 1,
+        "fit": "loose",
+        "pattern": "tiedye",
+        "layer": 1,
+        "faction": {
+          "dirty_hippies": 40
+        }
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "entropism",
+        "faction": "voodoo-boys"
+      }
+    }
+  }
+}

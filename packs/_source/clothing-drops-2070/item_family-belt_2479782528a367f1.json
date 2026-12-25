@@ -1,0 +1,57 @@
+{
+  "_id": "2479782528a367f1",
+  "_key": "!items!2479782528a367f1",
+  "name": "Mile Marker Family Belt",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/family-belt.svg",
+  "system": {
+    "description": {
+      "value": "<p>One stud for each year on the road. Buying a belt with studs already in it is considered very funny.</p>"
+    },
+    "type": "hats",
+    "style": "nomadLeathers",
+    "brand": "Mile Marker",
+    "price": {
+      "market": 0
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 3300,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "belt",
+        "iconKind": "belt-studded",
+        "brand": "mile_marker",
+        "colors": {
+          "primary": "#5a4632",
+          "accent": "#c0c4c8"
+        },
+        "vibe": {
+          "rugged": 1
+        },
+        "formality": 1,
+        "layer": 1
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "nomadLeathers"
+      }
+    }
+  }
+}

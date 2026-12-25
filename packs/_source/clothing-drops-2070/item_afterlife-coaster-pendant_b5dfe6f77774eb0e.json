@@ -1,0 +1,59 @@
+{
+  "_id": "b5dfe6f77774eb0e",
+  "_key": "!items!b5dfe6f77774eb0e",
+  "name": "Afterlife Coaster Pendant",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/afterlife-coaster-pendant.svg",
+  "system": {
+    "description": {
+      "value": "<p>A corner of an Afterlife coaster, sealed in resin, on a cord. Given, not sold. If you did buy it, don't say so in there.</p>"
+    },
+    "type": "jewelry",
+    "style": "gangColors",
+    "price": {
+      "market": 50
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 5700,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "necklace",
+        "iconKind": "charm",
+        "colors": {
+          "primary": "#16a34a",
+          "accent": "#111111"
+        },
+        "vibe": {
+          "cool": 2
+        },
+        "formality": 2,
+        "layer": 1,
+        "faction": {
+          "afterlife_regulars": 40
+        }
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "gangColors",
+        "faction": "afterlife"
+      }
+    }
+  }
+}

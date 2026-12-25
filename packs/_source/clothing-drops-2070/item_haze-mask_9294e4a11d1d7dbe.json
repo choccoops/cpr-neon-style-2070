@@ -1,0 +1,57 @@
+{
+  "_id": "9294e4a11d1d7dbe",
+  "_key": "!items!9294e4a11d1d7dbe",
+  "name": "Dryside Haze Mask",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/haze-mask.svg",
+  "system": {
+    "description": {
+      "value": "<p>A paper-and-plastic filter for bad air days. It stops grit and small talk. It won't stop gas: that takes a real one.</p>"
+    },
+    "type": "hats",
+    "style": "genericChic",
+    "brand": "Dryside",
+    "price": {
+      "market": 10
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "respirator",
+        "iconKind": "respirator",
+        "brand": "dryside",
+        "colors": {
+          "primary": "#d9dde2",
+          "accent": "#2b2f36"
+        },
+        "vibe": {
+          "rugged": 1
+        },
+        "formality": 1,
+        "layer": 2
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "kitsch"
+      }
+    }
+  }
+}

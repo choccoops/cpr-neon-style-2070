@@ -1,0 +1,17 @@
+{
+  "_id": "60c5d35a6e27bb86",
+  "_key": "!folders!60c5d35a6e27bb86",
+  "name": "Free City Basics 2070",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 100,
+  "color": null,
+  "description": "58 pieces the Free City wears to work, to church and to the next county: six house labels, and one or two honest pieces for the crews and companies that had none. A piece with somebody's mark on it doesn't make you one of them. Unofficial fan content.",
+  "flags": {
+    "night-city-style-over-all": {
+      "drop": "free-city-basics-2070-01",
+      "release": "1.0.0"
+    }
+  }
+}

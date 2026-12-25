@@ -1,0 +1,60 @@
+{
+  "_id": "184637c717a3042c",
+  "_key": "!items!184637c717a3042c",
+  "name": "Overlook Skyline Gown",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/skyline-gown.svg",
+  "system": {
+    "description": {
+      "value": "<p>Midnight silk scattered with pinpoint lights, in the pattern of the city seen from a North Oak terrace. The dark patches are accurate too.</p>"
+    },
+    "type": "top",
+    "style": "highFashion",
+    "brand": "Overlook",
+    "price": {
+      "market": 1500
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 3400,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "dress",
+        "iconKind": "dress-gown",
+        "brand": "overlook",
+        "colors": {
+          "primary": "#0f1430",
+          "accent": "#c7d3ff"
+        },
+        "vibe": {
+          "elegant": 3,
+          "cool": 1
+        },
+        "formality": 4,
+        "fit": "tailored",
+        "material": "silk",
+        "layer": 1
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "highFashion"
+      }
+    }
+  }
+}

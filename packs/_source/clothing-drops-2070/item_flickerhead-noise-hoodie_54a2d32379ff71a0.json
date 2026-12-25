@@ -1,0 +1,60 @@
+{
+  "_id": "54a2d32379ff71a0",
+  "_key": "!items!54a2d32379ff71a0",
+  "name": "Flickerhead Noise Hoodie",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/flickerhead-noise-hoodie.svg",
+  "system": {
+    "description": {
+      "value": "<p>White-noise print, edge to edge. On a cheap camera it crawls. In person it only gives you a headache.</p>"
+    },
+    "type": "top",
+    "style": "gangColors",
+    "price": {
+      "market": 20
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 4800,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "overshirt",
+        "iconKind": "hoodie",
+        "colors": {
+          "primary": "#e6e6e6",
+          "accent": "#1a1a1a"
+        },
+        "vibe": {
+          "eerie": 2
+        },
+        "formality": 1,
+        "fit": "oversized",
+        "pattern": "glitch",
+        "layer": 2,
+        "faction": {
+          "flickerheads": 55
+        }
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "gangColors"
+      }
+    }
+  }
+}

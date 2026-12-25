@@ -1,0 +1,56 @@
+{
+  "_id": "cbef3d0bd1bde8e1",
+  "_key": "!items!cbef3d0bd1bde8e1",
+  "name": "NC Dam Hi-Vis",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/free-city-basics-2070-01/nc-dam-hi-vis.svg",
+  "system": {
+    "description": {
+      "value": "<p>Orange and silver, NC DAM LTD across the back. It gets you through one gate in Laguna Bend, and a lot of silence in every bar out there.</p>"
+    },
+    "type": "jacket",
+    "style": "businesswear",
+    "price": {
+      "market": 500
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "60c5d35a6e27bb86",
+  "sort": 5800,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "free-city-basics-2070-01",
+        "scSlot": "vest",
+        "iconKind": "vest-hivis",
+        "colors": {
+          "primary": "#f97316",
+          "accent": "#d1d5db"
+        },
+        "vibe": {
+          "rugged": 1
+        },
+        "formality": 1,
+        "material": "reflective",
+        "layer": 2
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "neoMilitarism"
+      }
+    }
+  }
+}

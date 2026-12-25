@@ -1,0 +1,64 @@
+{
+  "_id": "e25b96dbd2bb0594",
+  "_key": "!items!e25b96dbd2bb0594",
+  "name": "Loudmouth Drop-Crotch Cargos",
+  "type": "clothing",
+  "img": "modules/cpr-neon-style-2070/ncsoa-icons/loudmouth-01/drop-crotch-cargos.svg",
+  "system": {
+    "description": {
+      "value": "<p>Six pockets, each cut to hold a spray can without rattling. They also hold magazines, which nobody designed and everybody noticed.</p>"
+    },
+    "type": "bottoms",
+    "style": "genericChic",
+    "brand": "Loudmouth",
+    "price": {
+      "market": 50
+    },
+    "equipped": "owned",
+    "sources": [
+      {
+        "book": "Style Over All in 2070",
+        "page": 0
+      }
+    ]
+  },
+  "folder": "8ec744d84ce176b1",
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "flags": {
+    "night-city-style-over-all": {
+      "styleData": {
+        "schema": 3,
+        "_source": "drop",
+        "drop": "loudmouth-01",
+        "scSlot": "pants",
+        "iconKind": "pants-baggy",
+        "brand": "loudmouth",
+        "colors": {
+          "primary": "#111111",
+          "accent": "#00e5d0"
+        },
+        "vibe": {
+          "rebel": 1,
+          "cool": 1
+        },
+        "formality": 1,
+        "fit": "loose",
+        "material": "ripstop",
+        "layer": 1,
+        "faction": {
+          "g4": 20
+        }
+      }
+    },
+    "cpr-neon-hub": {
+      "fashion": {
+        "style": "kitsch",
+        "faction": "mox"
+      }
+    }
+  }
+}
