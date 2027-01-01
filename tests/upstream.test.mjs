@@ -72,6 +72,20 @@ test("2070 mode through Style Over All's own settings: only 2070 is left, and 20
   assert.deepEqual(w.api.DataStore.get("comments"), feed);
 });
 
+test("restoring the backup gives Style Over All its 2045 back too, later changes dropped", soa, async () => {
+  const w = await boot();
+  const before = structuredClone(w.api.getEngineConfig());
+  const feed = structuredClone(w.api.DataStore.get("comments"));
+  await w.ours.enable();
+  const custom = structuredClone(w.api.DataStore.get("customContent"));
+  custom.districts.later = { ...Object.values(custom.districts)[0], label: "Added in 2070" };
+  await w.api.DataStore.set("customContent", custom);
+  await w.ours.restoreBackup();
+  assert.deepEqual(w.api.getEngineConfig(), before);
+  assert.deepEqual(w.api.DataStore.get("comments"), feed);
+  assert.equal(w.ours.status().on, false);
+});
+
 test("every piece, worn: read by the whole pipeline, in every district and at every door", soa, async () => {
   const w = await boot();
   await w.ours.enable();

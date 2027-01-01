@@ -5,6 +5,7 @@ import { existsSync } from "node:fs";
 import { readFile, readdir } from "node:fs/promises";
 import path from "node:path";
 import { ROOT } from "./sources.mjs";
+import { stoppableArrows } from "./stoppable.mjs";
 
 let failed = 0;
 const fail = (msg) => { failed++; console.error(`x ${msg}`); };
@@ -17,6 +18,7 @@ async function files(dir, ext) {
 const scripts = [...await files("scripts", ".js"), ...await files("tools", ".mjs")];
 for (const file of scripts) {
   try { execFileSync(process.execPath, ["--check", file], { stdio: "pipe" }); } catch (err) { fail(`${path.relative(ROOT, file)}: ${err.stderr?.toString().trim()}`); }
+  for (const { line, hook } of stoppableArrows(await readFile(file, "utf8"))) fail(`${path.relative(ROOT, file)}:${line}: a ${hook} handler without braces can stop the hook for everyone: add braces`);
 }
 const json = [path.join(ROOT, "module.json"), ...(await Promise.all(["lang", "content", "drops-src", "packs/_source"].map((d) => files(d, ".json")))).flat()];
 for (const file of json) {
