@@ -53,8 +53,9 @@ All's *Config Data* tab.
 ## Which module does what
 
 Style Over All reads the clothes: +1 to Conversation, Persuasion, Bribery and Trading when a look fits, and an Acting
-roll for disguises. Neon Hub keeps the consequences: Street Cred, Standing, Heat and shopping. Neon Hub has its own
-district bonus and disguise roll, so until it learns to step aside, use one or the other, not both.
+roll for disguises. Neon Hub keeps the consequences: Street Cred, Standing, Heat and shopping. From Neon
+Hub 1.44.0 the two share a table: with Style Over All active, Hub shows its +1 instead of its own district bonus and
+leaves disguises to it. With an older Hub, use one module's bonus or the other's, not both.
 
 Every piece carries both modules' data, so it works in Hub's Fashion window as well.
 
@@ -86,7 +87,7 @@ Needs Node 22 and, beside this folder, `neonredlanding`, `neoncombatmanager` and
 | `npm run gen:journal` | Turns the rulebook supplement into the journal |
 | `npm run build:packs` | Compiles `packs/_source` (needs `npm ci`) |
 | `node tools/hub-backfill.mjs` | Lists the style data Neon Hub's own 92 pieces need; `--write` adds it to Hub's source |
-| `npm test`, `npm run check` | Tests and release checks |
+| `npm test`, `npm run check` | Tests and release checks. `tests/upstream.test.mjs` starts Style Over All itself on a stand-in for Foundry and feeds it everything here |
 
 Colors, rivals, door rules and district text are in `tools/mapping.mjs`. Never change a piece's `key` in `drops-src/`:
 its item id is made from it.
